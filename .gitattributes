@@ -23,3 +23,10 @@ figure/preview/figure3/*.png binary
 # Keep derived metadata and source-hash evidence identical to the verified package.
 figure/data/figure3/*.json -text
 figure/plotting/figure3/** -text
+
+# Figure 3 integrated reference bytes and document sources.
+figure/preview/figure3/** -text
+figure/docs/figure3/*.docx binary
+figure/docs/figure3/*.txt -text
+figure/docs/figure3/*.json -text
+figure/docs/figure3/** -text

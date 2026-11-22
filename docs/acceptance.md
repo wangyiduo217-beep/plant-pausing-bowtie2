@@ -43,7 +43,7 @@ Require exit code zero and `"passed": true` in `reproducibility/acceptance/summa
 | --- | --- | --- |
 | Figure 1 | Model/workflow, tracks, correlations and ROC/PR | `figure/plotting/figure1/` |
 | Figure 2 | Cross-species radar metrics and tracks | `figure/plotting/figure2/` |
-| Figure 3 | Nucleotide contributions and motif positions; expanded consensus legend | `figure/plotting/figure3/` |
+| Figure 3 | Contributions, motif tree and all JASPAR alignments; two A4 pages | `figure/plotting/figure3/` |
 | Figure S1 | Regional signal and correlations | `figure/plotting/figureS1/` |
 | Figure S2 | CPM decile correlations, grouped strands | `figure/plotting/figureS2/` |
 
@@ -58,7 +58,7 @@ Do not apply the historical acceptance lock here: `pypdf==7.0.1` and `reportlab=
 
 Figure 2 requires R 4.2.1 or later with Cairo and standard R packages. In a shell supporting single quotes, check with `Rscript --vanilla -e 'stopifnot(capabilities("cairo"))'`. Supply `--rscript` when Rscript is not on PATH.
 
-All five final figures require licensed Arial. Provide `arial.ttf`, `arialbd.ttf`, `ariali.ttf` and `arialbi.ttf` via `--font-dir` or `GROSEQ_FONT_DIR` (Figure 3 alone uses the first three). Arial must also be installed and discoverable by R/Cairo for Figure 2: a Python font directory does not install fonts for R. Font binaries are not distributed. Final PDF checks reject font substitution.
+All five final figures require licensed Arial. Provide `arial.ttf`, `arialbd.ttf`, `ariali.ttf` and `arialbi.ttf` via `--font-dir` or `GROSEQ_FONT_DIR`. Arial must also be installed and discoverable by R/Cairo for Figure 2: a Python font directory does not install fonts for R. Font binaries are not distributed. Final PDF checks reject font substitution.
 
 ## Reproduce the final figures without model inference
 
@@ -76,9 +76,9 @@ The default selects Figure 1, Figure 2, Figure 3, Figure S1 and Figure S2. To re
 python figure/plotting/reproduce_all.py --figures figure3 --font-dir /absolute/path/to/Arial
 ```
 
-`--figures` accepts one or more figure directory names. The report records only the requested figures as reproduced. Figure 3 reads 70 saved arrays, 420 position-count records, seven motif PPMs and plot configuration. It redraws 48 raw contribution curves and the support-30 motif distribution, preserving the selected 183 x 190 mm artwork and expanded legend. It does not re-estimate contributions, discover motifs or rerun gene-level statistics. See the [Figure 3 module](../figure/plotting/figure3/README.md) for its reproduction evidence and boundaries.
+`--figures` accepts one or more figure directory names. The report records only requested figures as reproduced. Figure 3 reads 70 saved arrays, 420 count records, seven motif PPMs, the frozen tree and 22 full JASPAR alignments. It outputs the selected two-page A4 result and two 183 x 170 mm vector artwork pages. It does not rerun attribution, motif discovery, class assignment, database matching or gene-level statistics. See the [Figure 3 module](../figure/plotting/figure3/README.md) and [Methods/Results package](../figure/docs/figure3/README.md).
 
-Figure 1 first redraws its numerical source tracks/scatters, then passes the generated source PDF to the assembler. Original vector assets remain authoritative for workflow/model panels; ROC/PR uses saved vertices. The runner also produces Figure 2 and its components, Figure 3, Figure S1, and Figure S2 and its components when selected. Figure 2's rendered values are checked against input summaries. Builders perform their numerical/layout checks. The final check requires nonempty, single-page PDFs with extractable Arial text and the correct figure-specific dimensions: 183 x 190 mm for Figure 3 and A4 for the other four selected reference layouts. Structural checks do not replace visual review or claim pixel equivalence.
+Figure 1 first redraws its numerical source tracks/scatters, then passes the generated source PDF to the assembler. Original vector assets remain authoritative for workflow/model panels; ROC/PR uses saved vertices. The runner also produces Figure 2 and its components, Figure 3, Figure S1, and Figure S2 and its components when selected. Figure 2's rendered values are checked against input summaries. Builders perform their numerical/layout checks. The final check requires nonempty PDFs with extractable embedded Arial text and figure-specific page counts/dimensions: two A4 pages plus both 183 x 170 mm artworks for Figure 3, and single A4 pages for the other four selected reference layouts. Structural checks do not replace visual review or claim pixel equivalence.
 
 Raw-input HiLearn ROC/PR recalculation remains available under `figure/plotting/figure1/roc_pr/plot_publication_roc_pr.py`, with additional HiLearn dependencies described there. It is a separate analysis and is not automatically run.
 
@@ -102,7 +102,7 @@ The combined summary embeds the figure report only after all steps succeed. Mode
 | Predictions and per-species checks | `model/results/pretrained_example/` |
 | Figure 1 and regenerated source panels | `figure/results/figure1/` |
 | Figure 2 and components | `figure/results/figure2/` |
-| Figure 3 and row panels | `figure/results/figure3/` |
+| Figure 3 two-page A4 and artwork pages | `figure/results/figure3/` |
 | Figure S1 and components | `figure/results/figureS1/` |
 | Figure S2 and components | `figure/results/figureS2/` |
 | Standalone figure logs/summary | `figure/results/reproduction_validation/` |

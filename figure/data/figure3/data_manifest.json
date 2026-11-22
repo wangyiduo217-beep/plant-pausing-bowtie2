@@ -1,52 +1,44 @@
 {
-  "schema": "figure3_data_manifest_v1",
-  "paths_relative_to": "repository root",
+  "schema": "figure3_frozen_integrated_inputs_v1",
+  "paths_relative_to": "figure/data/figure3",
   "files": [
     {
-      "path": "figure/data/figure3/consensus_legend.tsv",
+      "file": "aligned_motifs.json",
+      "bytes": 127212,
+      "sha256": "5d517c19205dfd06430e1d4bfae79161950116876946aad4d16b63f4ba9a2c78"
+    },
+    {
+      "file": "classification.json",
+      "bytes": 28422,
+      "sha256": "5bee4c9d510eb3f17ae6aeca8a4a34df17b400968c01d90fb01c0ae4e70af074"
+    },
+    {
+      "file": "consensus_legend.tsv",
       "bytes": 1456,
-      "sha256": "72c8597f4b1c8486796a24cc53b06ba3d224895a86c9a545ee0e7415afc81e3f",
-      "role": "frozen original bytes"
+      "sha256": "72c8597f4b1c8486796a24cc53b06ba3d224895a86c9a545ee0e7415afc81e3f"
     },
     {
-      "path": "figure/data/figure3/motif_ppms.json",
-      "bytes": 15799,
-      "sha256": "3b0a56379300db684a0622412dcef6775b59ceabd687170b6a93275968ee79bf",
-      "role": "lossless selected metadata fields"
+      "file": "plot_config.json",
+      "bytes": 20808,
+      "sha256": "8b0a96b9476dd7fd87568adce19a15dabd71240fbf9ea5df9fec5b02269172e2"
     },
     {
-      "path": "figure/data/figure3/plot_config.json",
-      "bytes": 19008,
-      "sha256": "cbe3f1f8e1d34f74d0d168d56887f6d5ac8acd576df97848ccb74edf2185e89c",
-      "role": "lossless selected metadata fields"
-    },
-    {
-      "path": "figure/data/figure3/plotting_arrays.npz",
+      "file": "plotting_arrays.npz",
       "bytes": 730314,
-      "sha256": "012cf59c2fb32dfb8e68da9567297482bc0c75d5a3334a26d20b4e8c96dfffe0",
-      "role": "frozen original bytes"
+      "sha256": "012cf59c2fb32dfb8e68da9567297482bc0c75d5a3334a26d20b4e8c96dfffe0"
     },
     {
-      "path": "figure/data/figure3/plotting_bars.tsv",
+      "file": "plotting_bars.tsv",
       "bytes": 35663,
-      "sha256": "50f0274c5e9a4069a5536048633dd7fa5b8e6d67e34c91ae6656403f9b24d27f",
-      "role": "frozen original bytes"
+      "sha256": "50f0274c5e9a4069a5536048633dd7fa5b8e6d67e34c91ae6656403f9b24d27f"
     }
   ],
-  "array_count": 70,
-  "bar_table_rows": 420,
-  "motifs": 7,
-  "conversion_sources": [
-    {
-      "source_file": "figure_verification.json",
-      "bytes": 163044,
-      "sha256": "8585646a6518cbb5975d9b8077180a0a3802ab4a82e4671fd1ae9a6ea61a25f7"
-    },
-    {
-      "source_file": "classification_v2.json",
-      "bytes": 210782,
-      "sha256": "2e0587c297ff799a4e558fad9fca82aa46b43410e5c499081ce0a596aa7a72fd"
-    }
-  ],
-  "scientific_reanalysis_performed": false
+  "scientific_scope": "70 frozen arrays, 420 raw bin rows, seven full PPMs and frozen tree, all 22 full JASPAR alignments",
+  "metadata_curation": "Scientific values are exact; machine paths, obsolete no-database status and unrelated history are omitted from plotting JSON views.",
+  "primary_version": {
+    "candidate_pool_strictly_greater_than": 100,
+    "motif_support_at_least": 30,
+    "motifs": 7,
+    "classes": 5
+  }
 }

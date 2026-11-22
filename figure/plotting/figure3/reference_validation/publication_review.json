@@ -1,15 +1,71 @@
 {
-  "schema_version": 1,
-  "date": "2026-11-22",
+  "schema": "figure3_integrated_publication_review_v1",
   "passed": true,
+  "base_commit": "f7941de3014e6cdf1491d48531344e1cd2d935b1",
+  "publication_state": "Verified locally; remote publication is recorded separately after push/readback.",
   "paths_relative_to": "repository root",
-  "base_commit": "56952f456805ecccb152100b0e410b32462f9d36",
-  "figure": "figure3",
-  "publication_status_at_review": "validated locally; publication is recorded separately after remote verification",
-  "selected_reference": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf",
-  "selected_pdf_sha256": "cd86e0e565417337c4196e3d3bb97d8b97c4a5af3269cbd0389d43f4912bc5ca",
-  "scope": "Frozen summaries and their figure only; no model inference, new attribution, motif discovery, classification or gene-level recomputation.",
-  "previous_figure_and_model_paths_unchanged": [
+  "selected_reference": "figure/preview/figure3/GROseq_primary_integrated_two_pages_A4.pdf",
+  "selected_pdf_sha256": "08dc45c40b91b763c39c2b521f9b5685dde2d8c991a3c3a1e528b0494c74e202",
+  "entrypoint": "figure/plotting/figure3/plot_figure3.py",
+  "batch_entrypoint": "figure/plotting/reproduce_all.py",
+  "batch": {
+    "launched_from_outside_repository": true,
+    "figures": [
+      "figure3"
+    ],
+    "steps": [
+      {
+        "name": "figure_environment",
+        "passed": true
+      },
+      {
+        "name": "figure_dependency_consistency",
+        "passed": true
+      },
+      {
+        "name": "selected_input_identities",
+        "passed": true
+      },
+      {
+        "name": "figure3_two_page_integrated",
+        "passed": true
+      },
+      {
+        "name": "figure3_PDF_structure",
+        "passed": true
+      }
+    ],
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.5.4",
+      "matplotlib": "3.11.2",
+      "Pillow": "13.0.0",
+      "pypdf": "6.21.4",
+      "reportlab": "4.4.9"
+    }
+  },
+  "exact_numeric_and_text_mapping": true,
+  "raw_curves": 48,
+  "raw_bar_rows": 420,
+  "motifs": 7,
+  "tree_leaves": 7,
+  "JASPAR_pairs": 22,
+  "unique_reference_profiles": 14,
+  "PDF_pages_pixel_identical": 4,
+  "PDF_comparison_dpi": 180,
+  "PNG_300dpi_pixel_identical": 2,
+  "Methods_Results_docx_txt_source_and_builder_byte_preserved": true,
+  "document_rebuild": {
+    "passed": true,
+    "launched_from_outside_repository": true,
+    "all_docx_zip_payloads_identical": true,
+    "archive_entries_checked": 17,
+    "docx_zip_timestamps_may_differ": true,
+    "plain_text_byte_identical": true,
+    "reference_source_scientific_and_visual_reviews_reused": true,
+    "no_new_document_content_or_layout_change": true
+  },
+  "protected_paths_unchanged": [
     "model",
     "figure/data/figure1",
     "figure/data/figure2",
@@ -25,91 +81,14 @@
     "figure/preview/figureS1",
     "figure/preview/figureS2"
   ],
-  "batch": {
-    "figures": [
-      "figure3"
-    ],
-    "steps": [
-      {
-        "name": "figure_environment",
-        "returncode": 0,
-        "passed": true
-      },
-      {
-        "name": "figure_dependency_consistency",
-        "returncode": 0,
-        "passed": true
-      },
-      {
-        "name": "selected_input_identities",
-        "returncode": 0,
-        "passed": true
-      },
-      {
-        "name": "figure3_contributions_and_motifs",
-        "returncode": 0,
-        "passed": true
-      },
-      {
-        "name": "final_PDF_structure",
-        "returncode": 0,
-        "passed": true
-      }
-    ],
-    "launched_from_outside_repository": true,
-    "R_not_required_for_figure3": true,
-    "drawing_entrypoint_sha256": "33056d50962a3fef33506b7b1432efa095452a91587bfb2fdbfcf3f9af508c8d",
-    "batch_entrypoint_sha256": "9433b61c5be75c90533c7e3d947dff05d26571352a94516193fb29672e5c529e",
-    "python": "3.12.14",
-    "packages": {
-      "numpy": "2.5.4",
-      "matplotlib": "3.11.2",
-      "Pillow": "13.0.0",
-      "pypdf": "6.21.4"
-    }
-  },
-  "pdf_180dpi_pixel_comparison": {
-    "shape": [
-      1347,
-      1297,
-      3
-    ],
-    "identical_pixels": true,
-    "different_pixels": 0,
-    "maximum_channel_difference": 0,
-    "first_sha256": "459f768d9ae06c2c01703255d115e4473a37b1fc228f1acc5f6ddf290d033dce",
-    "second_sha256": "459f768d9ae06c2c01703255d115e4473a37b1fc228f1acc5f6ddf290d033dce"
-  },
-  "png_300dpi_pixel_comparison": {
-    "shape": [
-      2244,
-      2161,
-      3
-    ],
-    "identical_pixels": true,
-    "different_pixels": 0,
-    "maximum_channel_difference": 0,
-    "first_sha256": "bd0b2261454bf7ad4f5380ba5222310334226fb712a96ff5b0587a7ee796863b",
-    "second_sha256": "bd0b2261454bf7ad4f5380ba5222310334226fb712a96ff5b0587a7ee796863b"
-  },
-  "PDF_documents_checked": 6,
-  "root_manual_visual_review": {
-    "full_figure": "passed",
-    "species_rows_a_b_c": "passed",
-    "shared_legend": "passed",
-    "source": "Actual PDF renders from the new batch output"
-  },
-  "independent_review": {
-    "passed": true,
-    "checks": 1164,
-    "source_receipt_sha256": "92bbc9a64478851c372c8d74d9824374eedd42864fbff690825b40a1b43cb068"
-  },
-  "README_local_links_checked": 143,
-  "private_machine_path_scan_files": 17,
-  "five_figure_default_plan": "Checked all five figure commands; previous four scientific workflows were not rerun in this addition.",
-  "historical_validation_preserved": true,
+  "scientific_computations_rerun": false,
+  "server_or_running_task_operations": false,
   "evidence": [
     "figure/plotting/figure3/reference_validation/reproduction_validation.json",
-    "figure/plotting/figure3/reference_validation/visual_review.json"
-  ]
+    "figure/plotting/figure3/reference_validation/visual_review.json",
+    "figure/docs/figure3/verification/scientific_review_summary.json",
+    "figure/docs/figure3/verification/document_visual_review_summary.json"
+  ],
+  "README_local_links_checked": 161,
+  "private_machine_paths_absent_in_public_text_files": 30
 }

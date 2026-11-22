@@ -1,10 +1,6 @@
 {
-  "schema": "figure3_frozen_plot_config_v1",
-  "figure": "Figure 3",
-  "artwork_mm": [
-    183,
-    190
-  ],
+  "numeric_checks_passed": true,
+  "all_plotted_arrays_exact": true,
   "array_catalogue": {
     "a__position_bp": {
       "shape": [
@@ -497,205 +493,281 @@
       "sha256": "3c0a4b85886f6c7d22a3f176ec1e9d9cf9da85c2b33f63bcfb066653b0ebe8b3"
     }
   },
-  "y_bindings": {
-    "arabidopsis": {
-      "y_limits": [
-        -0.002333136486275321,
-        0.0026755321643996055
-      ],
-      "selected": {
-        "TSS": {
-          "n_selected_genes": 4134,
-          "raw_display_n_min": 2415,
-          "raw_display_n_max": 4134
+  "contribution_panel": {
+    "mode": "raw unsmoothed",
+    "positions": [
+      -1000,
+      1000
+    ],
+    "inclusive": true,
+    "y_bindings": {
+      "arabidopsis": {
+        "y_limits": [
+          -0.002333136486275321,
+          0.0026755321643996055
+        ],
+        "extrema": [
+          -0.002105469729426461,
+          0.0024478654075507453
+        ],
+        "selected": {
+          "TSS": {
+            "n_selected_genes": 4134,
+            "n_at_anchor": 4134,
+            "raw_display_n_min": 2415,
+            "raw_display_n_max": 4134,
+            "support_n_min": 2268,
+            "support_n_max": 4134,
+            "full_support_positionwise_equality": true,
+            "gene_ids_sha256": "96c1e6f62a107f0e1e228380bc149da73c00fc8b93fb4e76ce98fe9ba176a264"
+          },
+          "TES": {
+            "n_selected_genes": 4140,
+            "n_at_anchor": 4140,
+            "raw_display_n_min": 2418,
+            "raw_display_n_max": 4140,
+            "support_n_min": 2271,
+            "support_n_max": 4140,
+            "full_support_positionwise_equality": true,
+            "gene_ids_sha256": "a018cb2b2b3b0560d8a9a18217d575393f0bfd01597f5ca30f3f96744142d3b0"
+          }
         },
-        "TES": {
-          "n_selected_genes": 4140,
-          "raw_display_n_min": 2418,
-          "raw_display_n_max": 4140
-        }
+        "margin_fraction": 0.05
+      },
+      "maize": {
+        "y_limits": [
+          -0.0014597829677831166,
+          0.0021385722311379465
+        ],
+        "extrema": [
+          -0.0012962213678321592,
+          0.001975010631186989
+        ],
+        "selected": {
+          "TSS": {
+            "n_selected_genes": 1792,
+            "n_at_anchor": 1792,
+            "raw_display_n_min": 1394,
+            "raw_display_n_max": 1792,
+            "support_n_min": 1363,
+            "support_n_max": 1792,
+            "full_support_positionwise_equality": true,
+            "gene_ids_sha256": "016a73161436f3804f073a2ab62742ecc9b94e0f3ade2438e904f079b6766806"
+          },
+          "TES": {
+            "n_selected_genes": 1795,
+            "n_at_anchor": 1795,
+            "raw_display_n_min": 1398,
+            "raw_display_n_max": 1795,
+            "support_n_min": 1366,
+            "support_n_max": 1795,
+            "full_support_positionwise_equality": true,
+            "gene_ids_sha256": "b8947d084cd0ceb1025e650795c95f7e454955e85fd3fb7c2219992f2aed5e33"
+          }
+        },
+        "margin_fraction": 0.05
+      },
+      "wheat": {
+        "y_limits": [
+          -0.002050673327583796,
+          0.003061577991484335
+        ],
+        "extrema": [
+          -0.0018182982676261535,
+          0.002829202931526693
+        ],
+        "selected": {
+          "TSS": {
+            "n_selected_genes": 4496,
+            "n_at_anchor": 4496,
+            "raw_display_n_min": 3113,
+            "raw_display_n_max": 4496,
+            "support_n_min": 3032,
+            "support_n_max": 4496,
+            "full_support_positionwise_equality": true,
+            "gene_ids_sha256": "92182289756a09de4f03d51a72f48ee6e125949d9be980570c0539be58a8a77c"
+          },
+          "TES": {
+            "n_selected_genes": 4821,
+            "n_at_anchor": 4821,
+            "raw_display_n_min": 3483,
+            "raw_display_n_max": 4821,
+            "support_n_min": 3403,
+            "support_n_max": 4821,
+            "full_support_positionwise_equality": true,
+            "gene_ids_sha256": "8b501fadaa3bbad67156be7b783a8349b2ccf324b7e2f1652d063abb280e9de6"
+          }
+        },
+        "margin_fraction": 0.05
       }
     },
-    "maize": {
-      "y_limits": [
-        -0.0014597829677831166,
-        0.0021385722311379465
+    "prior_base_colors": {
+      "A": "#009E73",
+      "C": "#0072B2",
+      "G": "#D81B60",
+      "T": "#E69F00"
+    },
+    "plotted_base_colors": {
+      "A": "#009E73",
+      "C": "#0072B2",
+      "G": "#D81B60",
+      "T": "#E69F00"
+    },
+    "prior_negative_color_formula": "0.58 * positive RGB + 0.42 * white; alpha=1",
+    "negative_color_formula": "0.58 * positive RGB + 0.42 * white; alpha=1",
+    "linewidth_pt": 0.25
+  },
+  "motif_panel": {
+    "intervals": {
+      "TSS": [
+        -1000,
+        500
       ],
-      "selected": {
-        "TSS": {
-          "n_selected_genes": 1792,
-          "raw_display_n_min": 1394,
-          "raw_display_n_max": 1792
-        },
-        "TES": {
-          "n_selected_genes": 1795,
-          "raw_display_n_min": 1398,
-          "raw_display_n_max": 1795
-        }
+      "TES": [
+        -500,
+        1000
+      ]
+    },
+    "interval_convention": "half-open",
+    "bin_width_bp": 50,
+    "composite_range": [
+      -1000,
+      2000
+    ],
+    "concatenation_boundary": 500,
+    "y_limits": [
+      0,
+      15
+    ],
+    "units": "gene-anchor seqlet instances",
+    "classes": [
+      {
+        "class_id": "C1",
+        "label": "A/T-rich",
+        "color": "#35B879",
+        "members": [
+          "At-M1",
+          "Zm-M2"
+        ],
+        "members_orientations": [
+          {
+            "catalogue_id": "At-M1",
+            "reverse_complement": false,
+            "offset": 0
+          },
+          {
+            "catalogue_id": "Zm-M2",
+            "reverse_complement": true,
+            "offset": 0
+          }
+        ],
+        "label_scope": "Descriptive sequence composition/core label, not a database assignment"
+      },
+      {
+        "class_id": "C2",
+        "label": "ACATCA / A-rich",
+        "color": "#BF8B24",
+        "members": [
+          "At-M2"
+        ],
+        "members_orientations": [
+          {
+            "catalogue_id": "At-M2",
+            "reverse_complement": false,
+            "offset": 0
+          }
+        ],
+        "label_scope": "Descriptive sequence composition/core label, not a database assignment"
+      },
+      {
+        "class_id": "C3",
+        "label": "CT-rich",
+        "color": "#9B4FA2",
+        "members": [
+          "At-M3"
+        ],
+        "members_orientations": [
+          {
+            "catalogue_id": "At-M3",
+            "reverse_complement": false,
+            "offset": 0
+          }
+        ],
+        "label_scope": "Descriptive sequence composition/core label, not a database assignment"
+      },
+      {
+        "class_id": "C4",
+        "label": "CTGTA-core",
+        "color": "#E45252",
+        "members": [
+          "Zm-M1"
+        ],
+        "members_orientations": [
+          {
+            "catalogue_id": "Zm-M1",
+            "reverse_complement": false,
+            "offset": 0
+          }
+        ],
+        "label_scope": "Descriptive sequence composition/core label, not a database assignment"
+      },
+      {
+        "class_id": "C5",
+        "label": "G/C-rich",
+        "color": "#4267E7",
+        "members": [
+          "Zm-M3",
+          "Ta-M1"
+        ],
+        "members_orientations": [
+          {
+            "catalogue_id": "Zm-M3",
+            "reverse_complement": false,
+            "offset": 0
+          },
+          {
+            "catalogue_id": "Ta-M1",
+            "reverse_complement": false,
+            "offset": 0
+          }
+        ],
+        "label_scope": "Descriptive sequence composition/core label, not a database assignment"
+      }
+    ],
+    "prior_plotted_class_colors": {
+      "C1": "#0072B2",
+      "C2": "#E69F00",
+      "C3": "#CC3377",
+      "C4": "#009E73",
+      "C5": "#882255"
+    },
+    "plotted_class_colors": {
+      "C1": "#0072B2",
+      "C2": "#E69F00",
+      "C3": "#CC3377",
+      "C4": "#009E73",
+      "C5": "#882255"
+    },
+    "totals": {
+      "arabidopsis": {
+        "TSS": 63,
+        "TES": 96,
+        "total": 159,
+        "max_bin": 15
+      },
+      "maize": {
+        "TSS": 25,
+        "TES": 44,
+        "total": 69,
+        "max_bin": 5
+      },
+      "wheat": {
+        "TSS": 20,
+        "TES": 8,
+        "total": 28,
+        "max_bin": 6
       }
     },
-    "wheat": {
-      "y_limits": [
-        -0.002050673327583796,
-        0.003061577991484335
-      ],
-      "selected": {
-        "TSS": {
-          "n_selected_genes": 4496,
-          "raw_display_n_min": 3113,
-          "raw_display_n_max": 4496
-        },
-        "TES": {
-          "n_selected_genes": 4821,
-          "raw_display_n_min": 3483,
-          "raw_display_n_max": 4821
-        }
-      }
-    }
-  },
-  "classes": [
-    {
-      "class_id": "C1",
-      "label": "A/T-rich",
-      "members": [
-        "At-M1",
-        "Zm-M2"
-      ],
-      "members_orientations": [
-        {
-          "catalogue_id": "At-M1",
-          "reverse_complement": false,
-          "offset": 0
-        },
-        {
-          "catalogue_id": "Zm-M2",
-          "reverse_complement": true,
-          "offset": 0
-        }
-      ]
-    },
-    {
-      "class_id": "C2",
-      "label": "ACATCA / A-rich",
-      "members": [
-        "At-M2"
-      ],
-      "members_orientations": [
-        {
-          "catalogue_id": "At-M2",
-          "reverse_complement": false,
-          "offset": 0
-        }
-      ]
-    },
-    {
-      "class_id": "C3",
-      "label": "CT-rich",
-      "members": [
-        "At-M3"
-      ],
-      "members_orientations": [
-        {
-          "catalogue_id": "At-M3",
-          "reverse_complement": false,
-          "offset": 0
-        }
-      ]
-    },
-    {
-      "class_id": "C4",
-      "label": "CTGTA-core",
-      "members": [
-        "Zm-M1"
-      ],
-      "members_orientations": [
-        {
-          "catalogue_id": "Zm-M1",
-          "reverse_complement": false,
-          "offset": 0
-        }
-      ]
-    },
-    {
-      "class_id": "C5",
-      "label": "G/C-rich",
-      "members": [
-        "Zm-M3",
-        "Ta-M1"
-      ],
-      "members_orientations": [
-        {
-          "catalogue_id": "Zm-M3",
-          "reverse_complement": false,
-          "offset": 0
-        },
-        {
-          "catalogue_id": "Ta-M1",
-          "reverse_complement": false,
-          "offset": 0
-        }
-      ]
-    }
-  ],
-  "totals": {
-    "arabidopsis": {
-      "TSS": 63,
-      "TES": 96,
-      "total": 159,
-      "max_bin": 15
-    },
-    "maize": {
-      "TSS": 25,
-      "TES": 44,
-      "total": 69,
-      "max_bin": 5
-    },
-    "wheat": {
-      "TSS": 20,
-      "TES": 8,
-      "total": 28,
-      "max_bin": 6
-    }
-  },
-  "base_colors": {
-    "A": "#009E73",
-    "C": "#0072B2",
-    "G": "#D81B60",
-    "T": "#E69F00"
-  },
-  "class_colors": {
-    "C1": "#0072B2",
-    "C2": "#E69F00",
-    "C3": "#CC3377",
-    "C4": "#009E73",
-    "C5": "#882255"
-  },
-  "negative_color_formula": "0.58 * positive RGB + 0.42 * white; alpha=1",
-  "input_sha256": {
-    "plotting_arrays.npz": "012cf59c2fb32dfb8e68da9567297482bc0c75d5a3334a26d20b4e8c96dfffe0",
-    "plotting_bars.tsv": "50f0274c5e9a4069a5536048633dd7fa5b8e6d67e34c91ae6656403f9b24d27f",
-    "consensus_legend.tsv": "72c8597f4b1c8486796a24cc53b06ba3d224895a86c9a545ee0e7415afc81e3f",
-    "motif_ppms.json": "3b0a56379300db684a0622412dcef6775b59ceabd687170b6a93275968ee79bf"
-  },
-  "reference_fonts": {
-    "regular": {
-      "filename": "arial.ttf",
-      "sha256": "baa251526d6862712a58e613ef451d8a2b60482142ec6aab1d47fb8e23e21a7c"
-    },
-    "italic": {
-      "filename": "ariali.ttf",
-      "sha256": "090b89742910172c69e1fd3b1814ad4e482a1c712b87d24e96b377beaac3a6d1"
-    },
-    "bold": {
-      "filename": "arialbd.ttf",
-      "sha256": "8df7a2c69fc4044835814899534e5fee6e72f78285b5a6dcb19531142b51d742"
-    }
-  },
-  "source_metadata": {
-    "source_file": "figure_verification.json",
-    "bytes": 163044,
-    "sha256": "8585646a6518cbb5975d9b8077180a0a3802ab4a82e4671fd1ae9a6ea61a25f7"
-  },
-  "conversion": "Retained only values used in drawing and identity checks. Historical computer paths, repeated receipts and unrelated audit details were omitted.",
-  "reproduction_boundary": "Redraw frozen means and counts; no model inference, DeepLIFT, seqlet discovery, gene-anchor counting or motif classification is repeated."
+    "no_TF_identity_or_homology_inferred": true
+  }
 }

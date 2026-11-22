@@ -1,13 +1,17 @@
-# Figure 3
+# Figure 3: two-page integrated primary result
 
-![Figure 3: base contributions and motif positions, one species per row](GROseq_species_rows_consensus_legend_artwork_300dpi.png)
+[Selected two-page A4 PDF](GROseq_primary_integrated_two_pages_A4.pdf) · [Plotting entry](../../plotting/figure3/README.md) · [Frozen data](../../data/figure3/README.md) · [Methods/Results](../../docs/figure3/README.md)
 
-The selected [183 × 190 mm vector PDF](GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf) and PNG above preserve the original file bytes. Panel a is Arabidopsis, b maize, and c wheat. The complete image retains shared column headings, axis labels, A/C/G/T colors and the five-class legend with seven original-orientation consensus sequences.
+## Page 1: contributions, positions, tree and all seven motifs
 
-- [Portable drawing command and panel map](../../plotting/figure3/README.md)
-- [Frozen input arrays, counts and motif metadata](../../data/figure3/README.md)
-- [Complete figure caption](../../plotting/figure3/figure_caption.txt)
-- [Pixel and structural reproduction checks](../../plotting/figure3/reference_validation/reproduction_validation.json)
-- [Actual-PDF visual review](../../plotting/figure3/reference_validation/visual_review.json)
+[![Figure 3 page 1, full A4 including caption](page1_A4_preview.png)](GROseq_primary_integrated_two_pages_A4.pdf)
 
-The drawing entrypoint exports three vector row crops plus a shared-legend crop to `figure/results/figure3/panels/`. These excerpts share labels and legends with the complete figure; the source complete artwork remains unchanged. Reproduction uses frozen summaries and does not rerun model attribution, seqlet discovery, counting or motif classification.
+[183 x 170 mm vector PDF](GROseq_primary_integrated_page1_artwork_183x170mm.pdf) · [Editable SVG](GROseq_primary_integrated_page1_artwork_183x170mm.svg) · [300-dpi PNG](GROseq_primary_integrated_page1_artwork_183x170mm.png) · [Caption](../../plotting/figure3/page1_figure_caption.txt)
+
+## Page 2: all 22 complete JASPAR alignments
+
+[![Figure 3 page 2, full A4 including caption](page2_A4_preview.png)](GROseq_primary_integrated_two_pages_A4.pdf)
+
+[183 x 170 mm vector PDF](GROseq_primary_integrated_page2_artwork_183x170mm.pdf) · [Editable SVG](GROseq_primary_integrated_page2_artwork_183x170mm.svg) · [300-dpi PNG](GROseq_primary_integrated_page2_artwork_183x170mm.png) · [Caption](../../plotting/figure3/page2_figure_caption.txt)
+
+The PDF bytes, page-specific panel letters (page 1 a-e, page 2 a-c), original review footer and scientific values are preserved exactly from the selected file. The repository assigns this complete two-page result to Figure 3. The former 183 x 190 mm version remains in Git history and the research archive, not as a second current entry.

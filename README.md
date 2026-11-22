@@ -39,7 +39,7 @@ study figure. See the [model methods](model/docs/publication-model.md) and
   assembly identities and archived predictions for checking a new installation.
 - **Reproducible results:** Figures 1, 2, 3, S1 and S2 with panel exports,
   frozen evaluation and plotting inputs, and documented reproduction commands.
-  Figure 3 redraws nucleotide contributions and motif positions from summaries.
+  Figure 3 redraws contributions, motif positions/similarity and all 22 JASPAR alignments from frozen summaries.
 - **Documented training:** source code, selected configurations, sample accessions,
   chromosome splits and methods for preparing labels, training and genome scanning.
 
@@ -177,7 +177,7 @@ individual-panel mapping. `figure/scripts/` contains data checks only.
 |---|---|---|---|
 | **Figure 1** | Workflow, model and evaluation, a–n | [figure1/](figure/plotting/figure1/README.md) | [figure1](figure/data/figure1/) |
 | **Figure 2** | Cross-species radar + tracks, a–f | [figure2/](figure/plotting/figure2/README.md) | [figure2](figure/data/figure2/) |
-| **Figure 3** | Raw nucleotide contributions and motif positions, species rows a–c | [figure3/](figure/plotting/figure3/README.md) | [figure3](figure/data/figure3/) |
+| **Figure 3** | Contributions, motif tree and all JASPAR alignments; two A4 pages | [figure3/](figure/plotting/figure3/README.md) | [figure3](figure/data/figure3/) |
 | **Figure S1** | Regional correlation and mean signal, a–f | [figureS1/](figure/plotting/figureS1/README.md) | [summary](figure/data/figureS1/) + [shared windows](figure/data/regional/) |
 | **Figure S2** | CPM deciles with grouped strands, a–c | [figureS2/](figure/plotting/figureS2/README.md) | [figureS2](figure/data/figureS2/) |
 
@@ -212,13 +212,7 @@ To redraw only Figure 3, without R:
 python figure/plotting/reproduce_all.py --figures figure3 --font-dir "C:/Windows/Fonts"
 ```
 
-Figure 3 is the selected **183 × 190 mm** artwork, with three species rows,
-48 unsmoothed contribution curves and an expanded consensus-sequence legend.
-Its right-hand bars count gene-anchor seqlet instances in 50-bp bins, grouped
-into five descriptive classes from seven motifs with minimum support 30.
-The package redraws frozen summaries; it does not rerun attribution, motif
-discovery, sequence classification or gene-level statistics. This gene-anchor
-cohort is distinct from the 193,508 evaluation windows listed above.
+Figure 3 is the selected **two-page A4 result**, with two 183 x 170 mm vector artwork exports. It combines 48 unsmoothed contribution curves, 420 raw count rows, a frozen seven-leaf motif tree, seven complete PPM logos and all 22 significant JASPAR pairs (14 unique references). The main version uses candidate pools >100 and motif support >=30 (seven motifs/five C classes). It redraws saved values without new attribution, discovery, class assignment or database matching. This gene-anchor cohort is distinct from the 193,508 evaluation windows. [Complete previews](figure/preview/figure3/README.md) and [Methods/Results](figure/docs/figure3/README.md) are included.
 
 The [figure methods](figure/docs/publication-figures.md) define all quantities:
 positive CPM windows are grouped into deciles independently by species and

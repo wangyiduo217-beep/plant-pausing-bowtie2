@@ -1,70 +1,37 @@
 {
   "figure": "Figure 3",
-  "paths_relative_to": "repository root",
-  "complete_artwork": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf",
-  "entrypoint": "figure/plotting/figure3/plot_figure3.py",
-  "drawing_function": "draw",
-  "panels": [
-    {
-      "panel": "a",
-      "species": "arabidopsis",
-      "columns": [
-        "TSS-centred raw attribution means",
-        "TES-centred raw attribution means",
-        "concatenated motif instance counts"
-      ],
-      "array_prefixes": [
-        "a__arabidopsis",
-        "b__arabidopsis"
-      ],
-      "crop_top_bottom_mm": [
-        0,
-        53
-      ],
-      "shared_labels": "Column headings, axis titles and legends are shared in the complete artwork; row crops are contextual excerpts."
-    },
-    {
-      "panel": "b",
-      "species": "maize",
-      "columns": [
-        "TSS-centred raw attribution means",
-        "TES-centred raw attribution means",
-        "concatenated motif instance counts"
-      ],
-      "array_prefixes": [
-        "a__maize",
-        "b__maize"
-      ],
-      "crop_top_bottom_mm": [
-        53,
-        98
-      ],
-      "shared_labels": "Column headings, axis titles and legends are shared in the complete artwork; row crops are contextual excerpts."
-    },
-    {
-      "panel": "c",
-      "species": "wheat",
-      "columns": [
-        "TSS-centred raw attribution means",
-        "TES-centred raw attribution means",
-        "concatenated motif instance counts"
-      ],
-      "array_prefixes": [
-        "a__wheat",
-        "b__wheat"
-      ],
-      "crop_top_bottom_mm": [
-        98,
-        143
-      ],
-      "shared_labels": "Column headings, axis titles and legends are shared in the complete artwork; row crops are contextual excerpts."
+  "selected_pages": 2,
+  "page1": {
+    "size_mm": [
+      183,
+      170
+    ],
+    "panels": {
+      "a": "Arabidopsis TSS/TES curves and raw motif instances",
+      "b": "Maize TSS/TES curves and raw motif instances",
+      "c": "Wheat TSS/TES curves and raw motif instances",
+      "d": "Frozen seven-leaf SW/ALLR distance-profile tree",
+      "e": "Seven complete original-orientation motif logos and consensus strings"
     }
-  ],
-  "inputs": [
-    "figure/data/figure3/plotting_arrays.npz",
-    "figure/data/figure3/plotting_bars.tsv",
+  },
+  "page2": {
+    "size_mm": [
+      183,
+      170
+    ],
+    "panels": {
+      "a": "At-M1: query plus all seven references",
+      "b": "At-M3: query plus all four references",
+      "c": "Zm-M2: query plus all eleven references"
+    }
+  },
+  "numeric_inputs": [
+    "figure/data/figure3/aligned_motifs.json",
+    "figure/data/figure3/classification.json",
+    "figure/data/figure3/consensus_legend.tsv",
     "figure/data/figure3/plot_config.json",
-    "figure/data/figure3/motif_ppms.json"
+    "figure/data/figure3/plotting_arrays.npz",
+    "figure/data/figure3/plotting_bars.tsv"
   ],
-  "filters": "All frozen series are retained. Raw positions -1000..1000 inclusive. Motif TSS[-1000,500) and TES[-500,1000), 50-bp bins; TES composite coordinate = relative + 1000; support >=30 before display crop."
+  "panel_letters": "Retained exactly from selected PDF; letter sequences restart on page 2. No renumbering during publication."
 }

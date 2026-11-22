@@ -1,54 +1,30 @@
-# Figure 3: base contributions and motif positions
+# Figure 3: contributions, motif similarity and JASPAR alignments
 
-This module redraws the selected **183 × 190 mm** Figure 3, with one species per row and three columns: TSS-centred base contributions, TES-centred base contributions, and motif positions. The selected [vector PDF](../../preview/figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf) and [300 dpi preview](../../preview/figure3/GROseq_species_rows_consensus_legend_artwork_300dpi.png) preserve the original bytes. Figure 3 is intentionally not resized to fit a different journal-height convention.
+The current Figure 3 is the author-selected **two-page A4 PDF**. Page 1 has panels a-e; page 2 restarts at a-c. Its original review footer and panel letters are retained byte-for-byte. It replaces the earlier 183 x 190 mm Figure 3; that version remains in Git history and the original research archive.
 
-## Run
+[Complete two-page PDF](../../preview/figure3/GROseq_primary_integrated_two_pages_A4.pdf) · [Full previews](../../preview/figure3/README.md) · [Inputs](../../data/figure3/README.md) · [Panel map](panel_map.json)
 
-From the repository root:
-
-```sh
-python -m pip install -r figure/plotting/figure3/requirements.txt
-python figure/plotting/figure3/plot_figure3.py
-```
-
-The default destination is `figure/results/figure3/`. Paths are resolved from the script location, so an absolute script path also works from any other working directory. `--output` (alias `--output-dir`) selects a different output directory. The packaged data and reference directories are protected from output overwrites.
-
-Arial regular, italic and bold must be installed. Licensed fonts are not redistributed. If needed, provide a directory containing `arial.ttf`, `ariali.ttf` and `arialbd.ttf`:
+## Reproduce from any working directory
 
 ```sh
-python figure/plotting/figure3/plot_figure3.py --font-dir /path/to/Arial --output /path/to/output
+python /path/to/repository/figure/plotting/figure3/plot_figure3.py --font-dir /path/to/Arial
+python /path/to/repository/figure/plotting/figure3/verify_figure3.py --pdftoppm /path/to/pdftoppm
 ```
 
-The drawing, row exports and Figure 3-only batch checks use Python, NumPy, Matplotlib, Pillow and pypdf. The checked environment was Python 3.12.14, NumPy 2.5.4, Matplotlib 3.11.2, Pillow 13.0.0 and pypdf 6.21.4. Arial file hashes are recorded in [plot_config.json](../../data/figure3/plot_config.json); identical font files and rendering versions matter for pixel equivalence. Poppler is only needed for the independent PDF render comparison below. Reproducing other figures through the shared batch command retains those figures' separate dependencies.
+From the repository root, the batch entry is `python figure/plotting/reproduce_all.py --figures figure3 --font-dir /path/to/Arial`. Install `requirements.txt` in a separate plotting environment. Arial regular/bold/italic/bold-italic files are required and are not distributed. `--output` selects a separate generated-results directory; `--data` selects an equivalent input package. Default output is `figure/results/figure3/`, excluded from Git. `provenance/original_build_two_page_figures.py` is a source record, not another current entry point.
 
-Default products are the original artwork PDF/PNG names, three vector row crops and their PNG counterparts under `panels/`, a separate shared-legend crop, and `plot_verification.json`. `--include-a4` additionally creates the captioned A4 review sheet; this optional sheet is not the selected Figure 3 artwork. `--skip-panels` explicitly omits cropped exports.
+## Outputs and exact scope
 
-## Panels and coordinate meanings
+The entry creates the two-page A4 PDF, both 183 x 170 mm artwork pages as PDF/SVG/300-dpi PNG, plain-text captions and numeric/layout validation. All 48 raw curves (2,001 positions each), 420 bin rows, seven original PPMs, the frozen tree and all 22 JASPAR pairs are retained. A4 places each vector artwork at scale 1:1. Ordinary artwork labels use Arial 5.5-7 pt; panel letters are bold 8 pt. Species names are italic and text labels black. The two complete-page artwork exports are the supported separate exports; row-only exports from the superseded version are retired.
 
-| Panel | Species | Frozen array prefixes | Vector crop from full artwork |
-| --- | --- | --- | --- |
-| a | *Arabidopsis thaliana* | `a__arabidopsis`, `b__arabidopsis` | 183 × 53 mm; includes column headings |
-| b | *Zea mays* | `a__maize`, `b__maize` | 183 × 45 mm |
-| c | *Triticum aestivum* | `a__wheat`, `b__wheat` | 183 × 45 mm |
+The primary version uses same-sign candidate pools >100 and support >=30: At3/Zm3/Ta1 motifs and five C classes. All retained motifs are positive, which does not mean negative contributions are absent. Raw bars are gene-anchor seqlet instances, not normalized rates or the motif support count. TSS/TES totals are 63/96, 25/44 and 20/8. The 50-bp bins concatenate TSS [-1000,500) and TES [-500,1000).
 
-All panels use `draw()` in [plot_figure3.py](plot_figure3.py); [panel_map.json](panel_map.json) specifies inputs and crop boundaries. Row crops are contextual excerpts: column headings, axis titles and legends are shared in the complete artwork. The shared-legend crop is 183 × 46 mm. Cropping does not redraw or rescale the original vector chart objects.
+The tree is the frozen **Smith-Waterman/ALLR distance-profile rows -> Euclidean distances -> average linkage** background tree. Its linkage heights, topology and leaf order are unchanged. Ring colors come from separate long-overlap PCC/complete-link classes; the five C colors are **not a cut of this tree**. Logos retain all 14 original-orientation PPM columns. Database matching is separate: all 7/4/11 At-M1/At-M3/Zm-M2 pairs are shown, with 14 unique references, full matrices, actual offsets/RCs, global x=[-6,24] and 0-2 bits. Sequence similarity does not establish TF identity, binding or function.
 
-Left/middle: 2,001 raw, unsmoothed positions from −1,000 to +1,000 bp inclusive around each anchor, in transcriptional orientation. The y-axis is mean DeepLIFT attribution to the pre-sigmoid logit. Positive and negative contributions for each A/C/G/T channel were averaged separately over the same valid-gene denominator. Dark/pale curves indicate attribution sign, not DNA strand. N is selected cohort size; n(x) is the position-specific valid-gene count. Original per-species y-limits are retained, with matching TSS/TES scales within each species.
+No attribution, model inference, discovery, clustering, Tomtom comparison, training or server activity is rerun. The input JSON views omit machine paths and obsolete historical status while retaining every plotted scientific value. [Source identities](source_manifest.json) document this curation; arrays, count tables, consensus tables and reference PDF remain byte-identical.
 
-Right: raw **gene-anchor seqlet instances** in 50-bp bins. TSS [−1,000, 500) and TES [−500, 1,000) are concatenated, with TES composite position = relative position + 1,000. The dotted join at composite 500 is not a continuous gene-body axis. Each species has the same y-range, 0–15. The support ≥30 selection was applied before display cropping; the displayed counts are 159/69/28 for Arabidopsis/maize/wheat. They are not discovery supports, normalized rates or genome-wide motif-scan hits. A physical seqlet can map to more than one eligible gene anchor.
+## Verification and documentation
 
-The five frozen classes are exploratory sequence-similarity groupings, without TF identity, evolutionary homology or shared-function assignments. The source rule required ≥10 bp overlap, ≥0.75 self-information coverage for both motifs and flattened-PPM Pearson ≥0.8 in forward or reverse-complement orientation, with complete linkage. This package preserves those class assignments; it does not rerun alignment, clustering or a significance test. The historical SW tree was not the source of these five classes.
+`verify_figure3.py` compares all four PDF pages at the same renderer/DPI and both 300-dpi PNG arrays, checks vector structure/embedded Arial, and compares normalized numeric mappings with the selected package. [Publication review](reference_validation/publication_review.json) records the actual relocated checks. English captions are [page 1](page1_figure_caption.txt) and [page 2](page2_figure_caption.txt).
 
-The legend shows seven separate 14-bp original-orientation PPM argmax consensuses. C1 and C5 each retain two source motifs; Zm-M2 remains poly-T in the figure and was reverse-complemented only for grouping. A consensus does not imply every contributing seqlet matches it exactly. See [consensus_legend.tsv](../../data/figure3/consensus_legend.tsv) and the [caption](figure_caption.txt).
-
-## Reproduction checks and boundary
-
-```sh
-python figure/plotting/figure3/verify_figure3.py --pdftoppm /path/to/pdftoppm
-```
-
-The default validator requires the complete artwork and exactly three species rows plus the shared legend, in PDF and PNG. It renders the reference and regenerated PDF with identical Poppler settings, compares pixels, compares the direct 300 dpi PNG pixels, and checks one-page dimensions, embedded Arial TrueType fonts and vector content. Use `--results` for a custom output folder. `--skip-panels` explicitly limits validation to the complete figure.
-
-[reference_validation/reproduction_validation.json](reference_validation/reproduction_validation.json) records the actual checks, including zero differing pixels at 180 dpi and unchanged 300 dpi PNG pixels. [reference_validation/visual_review.json](reference_validation/visual_review.json) records inspection of the actual final PDF renders and row crops. PDF hashes may differ after redrawing because of metadata, despite identical rendered pixels.
-
-This package exactly redraws the **frozen summary arrays and counts**. It does not recompute model inference, DeepLIFT references, seqlet discovery/FDR, cohort selection, gene-anchor mappings or motif classification. Source files and selected-field conversions are identified in [source_manifest.json](source_manifest.json) and the [data manifest](../../data/figure3/data_manifest.json), without disclosing private machine paths.
+The accompanying [Methods/Results document package](../../docs/figure3/README.md) records complete contribution and motif methods. It is separate from the plotting entry and does not redefine the background tree or the five classes.

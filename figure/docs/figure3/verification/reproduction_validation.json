@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "launched_from_outside_repository": true,
+  "all_docx_zip_payloads_identical": true,
+  "archive_entries_checked": 17,
+  "docx_zip_timestamps_may_differ": true,
+  "plain_text_byte_identical": true,
+  "reference_source_scientific_and_visual_reviews_reused": true,
+  "no_new_document_content_or_layout_change": true
+}

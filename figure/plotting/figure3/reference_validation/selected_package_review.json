@@ -1,0 +1,33 @@
+{
+  "status": "passed",
+  "source_file_count": 8,
+  "source_copies_exact": true,
+  "frozen_array_count": 70,
+  "exact_curves": 48,
+  "exact_bar_series": 7,
+  "primary_motifs": 7,
+  "classes": 5,
+  "primary_counts": {
+    "arabidopsis": {
+      "TSS": 63,
+      "TES": 96
+    },
+    "maize": {
+      "TSS": 25,
+      "TES": 44
+    },
+    "wheat": {
+      "TSS": 20,
+      "TES": 8
+    }
+  },
+  "frozen_tree_topology_heights_linear_radius_verified": true,
+  "original_primary_logos_verified": 7,
+  "alignment_logos_verified": 25,
+  "significant_pairs": 22,
+  "exact_full_PPMs_offsets_directions_q_labels_verified": true,
+  "source_report_sha256": "9df8e3da266664419c299f01d8213c6899b2a9dd57392d5b6d87c60cc751a72d",
+  "selected_pdf_sha256": "08dc45c40b91b763c39c2b521f9b5685dde2d8c991a3c3a1e528b0494c74e202",
+  "original_actual_four_page_visual_review": "passed; two A4 pages and two standalone 183 x 170 mm vector figures",
+  "scope": "Original selected package check; relocated repository reproduction is checked separately."
+}

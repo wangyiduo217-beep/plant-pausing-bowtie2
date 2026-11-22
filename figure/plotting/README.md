@@ -9,7 +9,7 @@ Each top-level subdirectory is one final manuscript figure.
 |---|---|---|---|
 | **Figure 1** | Workflow/model and evaluation, a–n | [figure1/](figure1/README.md): `build_source_panels.py`, then `build_combined_v2.py` | [figure1](../data/figure1/) |
 | **Figure 2** | Cross-species radar and tracks, a–f | [figure2/](figure2/README.md): `plot_radar_tracks_composite.R`, `plot_components.R` | [figure2](../data/figure2/) |
-| **Figure 3** | Raw nucleotide contributions and motif positions, species rows a–c | [figure3/](figure3/README.md): `plot_figure3.py` | [figure3](../data/figure3/) |
+| **Figure 3** | Contributions, motif tree and all JASPAR alignments; two A4 pages | [figure3/](figure3/README.md): `plot_figure3.py` | [figure3](../data/figure3/) |
 | **Figure S1** | Regional correlation and mean signal, a–f | [figureS1/](figureS1/README.md): `build_region_signal.py` | [summary](../data/figureS1/) + [shared windows](../data/regional/) |
 | **Figure S2** | CPM deciles with grouped strands, a–c | [figureS2/](figureS2/README.md): `run_deciles_final.py` | [figureS2](../data/figureS2/) |
 
@@ -48,8 +48,7 @@ To reproduce Figure 3 alone without R:
 python figure/plotting/reproduce_all.py --figures figure3 --font-dir "C:/Windows/Fonts"
 ```
 
-Figure 3 retains its selected 183 × 190 mm artwork size. Figures 1, 2, S1 and S2
-retain their selected A4 layouts; the batch entry checks each figure's own size.
+Figure 3 retains its selected two-page A4 PDF and two 183 x 170 mm artwork pages. Figures 1, 2, S1 and S2 retain their selected A4 layouts; the batch entry checks each figure's page count and size.
 
 ## Individual figures and panels
 
@@ -64,7 +63,7 @@ python figure/plotting/figure1/build_combined_v2.py --source-figure2 figure/resu
 Rscript --vanilla figure/plotting/figure2/plot_radar_tracks_composite.R
 Rscript --vanilla figure/plotting/figure2/plot_components.R --component all
 
-# Figure 3: complete artwork and species-row panels a–c
+# Figure 3: two A4 pages and two complete vector artwork pages
 python figure/plotting/figure3/plot_figure3.py
 
 # Figure S1: complete figure and all separate panels
@@ -83,25 +82,14 @@ selection flag.
 |---|---|---|
 | 1 | a/b: workflow/model artwork; c/g/k: tracks; d/e, h/i, l/m: scatter; f/j/n: ROC/PR | `figure/results/figure1/`; source redraw in `figure1_source/` |
 | 2 | a/b/c: Arabidopsis/maize/wheat radar; d/e/f: their tracks | `figure/results/figure2/figures/` and `components/` |
-| 3 | a/b/c: Arabidopsis/maize/wheat; each row contains TSS, TES and motif positions | `figure/results/figure3/`; see the [module guide](figure3/README.md) for row exports |
+| 3 | Page 1 a-c species, d tree, e seven logos; page 2 a-c all JASPAR alignments | `figure/results/figure3/`; two A4 pages and two 183 x 170 mm artwork pages |
 | S1 | a/b, c/d, e/f: plus/minus for Arabidopsis, wheat, maize | `figure/results/figureS1/` and `components/` |
 | S2 | a/b/c: Arabidopsis/wheat/maize, strands estimated separately | `figure/results/figureS2/` |
 
 All output directories are excluded from Git. The original PDF filenames remain
 unchanged; the directory identifies the manuscript figure number.
 
-Figure 3 writes `GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf`
-and `GROseq_species_rows_consensus_legend_artwork_300dpi.png` under its results
-directory. Its full figure includes the shared expanded consensus legend;
-separate row panels are interpreted with that legend. The input archive has
-70 arrays, including 48 raw contribution curves, plus 420 frozen motif-bin
-records. Reproduction does not rerun attribution, discovery, class assignment
-or gene-level counting. Install the module's documented dependencies and use
-its font options when Arial is outside the normal system font locations.
-The [panel map](figure3/panel_map.json) records each row's source arrays and
-crop boundaries; row exports and shared legends are written under `panels/`.
-Use `--include-a4` for the optional captioned A4 review sheet, or `--skip-panels`
-to omit the row and shared-legend exports.
+Figure 3 writes `GROseq_primary_integrated_two_pages_A4.pdf`, two 183 x 170 mm artwork PDFs/SVGs/300-dpi PNGs, captions and numeric verification under its results directory. The input archive has 70 arrays, 48 raw curves, 420 count records, seven PPMs, the frozen tree and 22 complete JASPAR pairs. The [panel map](figure3/panel_map.json) records both pages; letters restart on page 2 exactly as in the selected PDF. There are no row-only crop flags in this current entry. Reproduction does not rerun scientific analysis. [Methods/Results](../docs/figure3/README.md) have a separate document-building entry.
 
 ## Supporting sources and checks
 

@@ -30,7 +30,7 @@ for item in json.loads(sys.argv[1]):
     path = pathlib.Path(item['path'])
     assert path.is_file() and path.stat().st_size > 0, str(path)
     with fitz.open(path) as doc:
-        assert len(doc) == 1, str(path)
+        assert len(doc) == item.get('pages',1), str(path)
         page = doc[0]
         mm = [page.rect.width * 25.4 / 72, page.rect.height * 25.4 / 72]
         assert all(abs(a-b) < .1 for a,b in zip(mm,item['page_mm'])), (str(path),mm,item['page_mm'])
@@ -50,7 +50,7 @@ from verify_figure3 import inspect_pdf
 records = []
 for item in json.loads(sys.argv[1]):
     path = pathlib.Path(item['path'])
-    record = inspect_pdf(path, item['page_mm'])
+    record = inspect_pdf(path, item['page_mm'], item.get('pages',1))
     assert PdfReader(path).pages[0].extract_text().strip(), 'No extractable text'
     record.update(figure=item['figure'], path=str(path), bytes=path.stat().st_size)
     records.append(record)
@@ -86,13 +86,15 @@ def main():
     documents = dict(
         figure1=(out1/'GROseq_combined_v2_A4.pdf',[210,297]),
         figure2=(out2/'figures/GROseq_radar_tracks_with_legend_A4.pdf',[210,297]),
-        figure3=(out3/'GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf',[183,190]),
+        figure3=(out3/'GROseq_primary_integrated_two_pages_A4.pdf',[210,297]),
         figureS1=(outs1/'region_signal_six_panels_A4.pdf',[210,297]),
         figureS2=(outs2/'GROseq_CPM_deciles_grouped_strands_A4.pdf',[210,297]))
-    pdf_specs = [dict(figure=name,path=str(documents[name][0]),page_mm=documents[name][1]) for name in selected]
-    packages = ['numpy','matplotlib','Pillow','pypdf']
+    pdf_specs = [dict(figure=name,path=str(documents[name][0]),page_mm=documents[name][1],pages=2 if name=='figure3' else 1) for name in selected]
+    if 'figure3' in selected:
+        pdf_specs += [dict(figure='figure3',path=str(out3/f'GROseq_primary_integrated_page{i}_artwork_183x170mm.pdf'),page_mm=[183,170],pages=1) for i in [1,2]]
+    packages = ['numpy','matplotlib','Pillow','pypdf','reportlab']
     if any(name != 'figure3' for name in selected):
-        packages += ['scipy','reportlab','pdfplumber','PyMuPDF']
+        packages += ['scipy','pdfplumber','PyMuPDF']
     commands = [
         ('figure_environment', [python,'-c',ENVIRONMENT_PROBE,json.dumps(packages)]),
         ('figure_dependency_consistency', [python,'-m','pip','check']),
@@ -113,7 +115,7 @@ def main():
                                     '--rendered-dir',str(out2),'--report',str(report_dir/'figure2_values.json')]),
       ],
       'figure3': [
-        ('figure3_contributions_and_motifs', [python,str(plotting/'figure3/plot_figure3.py'),'--output',str(out3)]+font_args),
+        ('figure3_two_page_integrated', [python,str(plotting/'figure3/plot_figure3.py'),'--output',str(out3)]+font_args),
       ],
       'figureS1': [
         ('figureS1_regional', [python,str(plotting/'figureS1/build_region_signal.py'),'--output-dir',str(outs1)]+font_args),
@@ -125,19 +127,17 @@ def main():
     }
     for name in selected:
         commands.extend(per_figure[name])
-    pdf_command = [python,'-c',PDF_CHECK,json.dumps(pdf_specs)]
-    if selected == ['figure3']:
-        pdf_command = [python,'-c',PDF_CHECK_FIGURE3,json.dumps(pdf_specs),str(plotting/'figure3')]
-    commands.append(('final_PDF_structure', pdf_command))
+    if any(name!='figure3' for name in selected):
+        commands.append(('final_PDF_structure', [python,'-c',PDF_CHECK,json.dumps([x for x in pdf_specs if x['figure']!='figure3'])]))
+    if 'figure3' in selected:
+        commands.append(('figure3_PDF_structure', [python,'-c',PDF_CHECK_FIGURE3,json.dumps([x for x in pdf_specs if x['figure']=='figure3']),str(plotting/'figure3')]))
     if args.dry_run:
         print(json.dumps([{'name':name,'command':command} for name,command in commands],indent=2))
         return 0
     for executable in ([python,rscript] if 'figure2' in selected else [python]):
         if not shutil.which(executable) and not Path(executable).is_file():
             parser.error('Executable not found: '+executable)
-    font_names = ['arial.ttf','arialbd.ttf','ariali.ttf']
-    if any(name != 'figure3' for name in selected):
-        font_names.append('arialbi.ttf')
+    font_names = ['arial.ttf','arialbd.ttf','ariali.ttf','arialbi.ttf']
     for name in font_names:
         if not (font_dir/name).is_file():
             parser.error('Missing licensed Arial font: '+str(font_dir/name))
@@ -167,7 +167,7 @@ def main():
         if result.returncode:
             print('FAIL: '+name+'; see '+str(log),file=sys.stderr)
             return result.returncode
-        if name in ('figure_environment','final_PDF_structure'):
+        if name in ('figure_environment','final_PDF_structure','figure3_PDF_structure'):
             payloads = [line.removeprefix('__GROSEQ_REPORT__') for line in result.stdout.splitlines()
                         if line.startswith('__GROSEQ_REPORT__')]
             if len(payloads) != 1:

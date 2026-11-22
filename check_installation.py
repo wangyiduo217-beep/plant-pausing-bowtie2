@@ -18,7 +18,7 @@ def main():
     parser.add_argument('--root', type=Path, default=Path(__file__).resolve().parent)
     parser.add_argument('--rscript', default='Rscript', help='Rscript executable or absolute path')
     parser.add_argument('--font', default='Arial', help='Legacy option; final figures require Arial when --figures is used')
-    parser.add_argument('--figures', action='store_true', help='Also reproduce Figure 1, Figure 2, Figure 3, Figure S1 and Figure S2')
+    parser.add_argument('--figures', action='store_true', help='Also reproduce Figures 1, 2, two-page Figure 3, S1 and S2 from frozen inputs')
     parser.add_argument('--figure-python', default=sys.executable, help='Python executable for the separate final-figure environment')
     parser.add_argument('--font-dir', type=Path, help='Directory containing licensed Arial TTF files for final figures')
     parser.add_argument('--output-dir', type=Path, help='Default: <root>/reproducibility/acceptance')

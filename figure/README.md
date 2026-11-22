@@ -9,7 +9,7 @@ The manuscript figure number is also the directory name under `plotting/`,
 |---|---|---|---|---|
 | **Figure 1** | Workflow, model, genomic tracks, scatter and ROC/PR; a–n | [figure1/](plotting/figure1/README.md) | [figure1/](data/figure1/) | [A4 PDF](preview/figure1/GROseq_combined_v2_A4.pdf) |
 | **Figure 2** | Cross-species radar and genomic tracks; a–f | [figure2/](plotting/figure2/README.md) | [figure2/](data/figure2/) | [A4 PDF](preview/figure2/GROseq_radar_tracks_with_legend_A4.pdf) |
-| **Figure 3** | Raw nucleotide contributions and motif positions; species rows a–c | [figure3/](plotting/figure3/README.md) | [figure3/](data/figure3/) | [183 × 190 mm PDF](preview/figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf) |
+| **Figure 3** | Contributions, motif tree and all JASPAR alignments; two A4 pages | [figure3/](plotting/figure3/README.md) | [figure3/](data/figure3/) | [Two-page A4 PDF](preview/figure3/GROseq_primary_integrated_two_pages_A4.pdf) |
 | **Figure S1** | Regional correlation and mean experimental signal; a–f | [figureS1/](plotting/figureS1/README.md) | [summary](data/figureS1/) + [shared windows](data/regional/) | [A4 PDF](preview/figureS1/region_signal_six_panels_A4.pdf) |
 | **Figure S2** | CPM deciles with separately estimated strands; a–c | [figureS2/](plotting/figureS2/README.md) | [figureS2/](data/figureS2/) | [A4 PDF](preview/figureS2/reference/GROseq_CPM_deciles_grouped_strands_A4.pdf) |
 
@@ -46,7 +46,7 @@ Plotting does not need model weights, FASTQ/BAM files, a genome FASTA or a GPU.
 
 Figure 3 contains 48 raw contribution curves (70 stored arrays in total) and
 420 original motif-bin records. Its seven support-30 motifs are grouped into
-five descriptive sequence classes; the displayed bars contain 159 / 69 / 28
+five descriptive sequence classes, plus the frozen background tree and all 22 JASPAR pairs (14 unique references). The displayed bars contain 159 / 69 / 28
 gene-anchor instances for Arabidopsis / maize / wheat. These are raw counts,
 not normalized rates or genome-wide motif-scan hits. The package reproduces
 the frozen summaries and figure, without rebuilding gene-level statistics or
@@ -71,8 +71,7 @@ in each module README. Generated files go to `figure/results/`, leaving the
 versioned inputs and original previews unchanged.
 
 For Figure 3 alone, use `--figures figure3`; this selection does not require R.
-Figure 3 uses the selected 183 × 190 mm artwork size; the other four complete
-figures retain their A4 layouts.
+Figure 3 uses a selected two-page A4 PDF and two 183 x 170 mm vector artwork pages; the other four complete figures retain their A4 layouts.
 
 ## Check the data
 

@@ -35,40 +35,15 @@ The module exports all 14 panels separately.
 Panels a–c combine pooled Pearson r, micro AUROC and P85 micro Jaccard without
 normalization. Panels d–f show the three selected 100-kb genomic examples.
 
-## Figure 3 — Nucleotide contributions and motif positions
+## Figure 3 — Contributions, motif similarity and JASPAR alignments
 
-[![Complete Figure 3: three species rows a–c with TSS and TES contributions, motif positions and the expanded consensus-sequence legend](figure3/GROseq_species_rows_consensus_legend_artwork_300dpi.png)](figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf)
+[![Figure 3 page 1 including complete caption](figure3/page1_A4_preview.png)](figure3/GROseq_primary_integrated_two_pages_A4.pdf)
 
-[Original 183 × 190 mm artwork PDF](figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf) ·
-[Complete 300-dpi PNG](figure3/GROseq_species_rows_consensus_legend_artwork_300dpi.png) ·
-[Drawing scripts and panels a–c](../plotting/figure3/README.md) ·
-[Full caption](../plotting/figure3/figure_caption.txt) ·
-[Plot data](../data/figure3/) ·
-[Statistical definitions](../docs/publication-figures.md#figure-3-nucleotide-contributions-and-motif-positions)
+[![Figure 3 page 2 including complete caption](figure3/page2_A4_preview.png)](figure3/GROseq_primary_integrated_two_pages_A4.pdf)
 
-**Figure 3. Model contributions and motif positions across three plant species.**
-Rows a–c show Arabidopsis, maize and wheat, respectively. Left and middle:
-unsmoothed nucleotide contributions around the annotated TSS and gene end
-(TES), averaged over 25 dinucleotide-shuffled references. Positive and negative
-contributions share the denominator of all genes valid at each position;
-dark and pale curves distinguish their signs. Both regions span ±1,000 bp
-in transcriptional orientation.
+[Selected two-page A4 PDF](figure3/GROseq_primary_integrated_two_pages_A4.pdf) · [Standalone artwork and full gallery](figure3/README.md) · [Drawing entry](../plotting/figure3/README.md) · [Frozen data](../data/figure3/README.md) · [Methods/Results](../docs/figure3/README.md)
 
-Right: raw gene-anchor seqlet-instance counts in 50-bp bins, coloured by five
-descriptive classes from seven motifs with minimum final support 30, before
-display cropping. The TSS segment [−1,000, 500) and TES segment [−500, 1,000)
-are concatenated at the dotted line; this is not a continuous gene-body axis.
-The three rows contain 159, 69 and 28 displayed instances. A physical seqlet
-may map to multiple eligible gene anchors. These counts are neither normalized
-rates nor genome-wide motif-scan hits; all retained motifs have positive
-contributions.
-
-The expanded legend gives the most probable base at each of the 14 PPM positions
-in the original motif orientation. Individual seqlets need not match that
-consensus exactly. Zm-M2 remains poly-T in the legend and was reverse-complemented
-when grouped with At-M1. C1 and C5 each retain two distinct source motifs.
-The classes describe exploratory sequence similarity, without TF identity,
-evolutionary homology or shared-function assignments.
+The primary >100/at-least-30 catalogue contains seven motifs and five C classes. Page 1 shows all 48 contribution curves, raw 50-bp motif instances, the frozen background tree and seven original logos. Page 2 shows all 22 significant JASPAR pairs with complete matrices and actual offsets/RCs. These are sequence similarities, not direct TF binding or function evidence. Both captions and the original page-specific panel letters are preserved.
 
 ## Figure S1 — Regional correlation and mean signal
 

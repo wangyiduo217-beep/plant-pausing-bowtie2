@@ -1,79 +1,71 @@
 {
-  "schema": "figure3_source_manifest_v1",
-  "paths_relative_to": "repository root",
-  "selected_figure": "Figure 3",
-  "original_script": {
-    "source_file": "plot_consensus_legend.py",
-    "bytes": 28167,
-    "sha256": "4597cea6267b8c48f8117112eae718d66c581780fd14d8f6d3e04af318829ba8"
-  },
-  "original_verification": {
-    "source_file": "figure_verification.json",
-    "bytes": 163044,
-    "sha256": "8585646a6518cbb5975d9b8077180a0a3802ab4a82e4671fd1ae9a6ea61a25f7"
-  },
-  "original_caption": {
-    "source_file": "figure_caption.txt",
-    "bytes": 1922,
-    "sha256": "e89f59d83e3aeadaf5c03f48d7d32694a9f6086508ac3dfadf6eb43d5d15805a"
-  },
-  "classification_source": {
-    "source_file": "classification_v2.json",
-    "bytes": 210782,
-    "sha256": "2e0587c297ff799a4e558fad9fca82aa46b43410e5c499081ce0a596aa7a72fd"
-  },
-  "reference_files": [
+  "paths_relative_to": "repository root for repository_path; original project for source_project_relative",
+  "original_source_manifest_sha256": "afd5643efba989daa15f4dc34e85b800b743cfc780e2c5893d9d14fdb3bf7771",
+  "original_source_files": [
     {
-      "path": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf",
-      "bytes": 914902,
-      "sha256": "cd86e0e565417337c4196e3d3bb97d8b97c4a5af3269cbd0389d43f4912bc5ca",
-      "byte_preserved": true
+      "source_project_relative": "outputs/GROseq_motif图例序列展开_20261122/plotting_arrays.npz",
+      "copy": "plotting_arrays.npz",
+      "bytes": 730314,
+      "sha256": "012cf59c2fb32dfb8e68da9567297482bc0c75d5a3334a26d20b4e8c96dfffe0"
     },
     {
-      "path": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_300dpi.png",
-      "bytes": 718097,
-      "sha256": "bd0b2261454bf7ad4f5380ba5222310334226fb712a96ff5b0587a7ee796863b",
-      "byte_preserved": true
+      "source_project_relative": "outputs/GROseq_motif图例序列展开_20261122/plotting_bars.tsv",
+      "copy": "plotting_bars.tsv",
+      "bytes": 35663,
+      "sha256": "50f0274c5e9a4069a5536048633dd7fa5b8e6d67e34c91ae6656403f9b24d27f"
+    },
+    {
+      "source_project_relative": "outputs/GROseq_motif图例序列展开_20261122/figure_verification.json",
+      "copy": "figure_verification.json",
+      "bytes": 163044,
+      "sha256": "8585646a6518cbb5975d9b8077180a0a3802ab4a82e4671fd1ae9a6ea61a25f7"
+    },
+    {
+      "source_project_relative": "outputs/GROseq_motif图例序列展开_20261122/consensus_legend.tsv",
+      "copy": "consensus_legend.tsv",
+      "bytes": 1456,
+      "sha256": "72c8597f4b1c8486796a24cc53b06ba3d224895a86c9a545ee0e7415afc81e3f"
+    },
+    {
+      "source_project_relative": "outputs/GROseq_motif环形相似性树_支持30_20261122/data/classification_v2.json",
+      "copy": "classification_v2.json",
+      "bytes": 210782,
+      "sha256": "2e0587c297ff799a4e558fad9fca82aa46b43410e5c499081ce0a596aa7a72fd"
+    },
+    {
+      "source_project_relative": "outputs/GROseq_motif环形相似性树_支持30_20261122/plot_verification.json",
+      "copy": "tree_plot_verification.json",
+      "bytes": 25688,
+      "sha256": "1849420aeb817533aee70bc002e52569e12041aed6c37e87c62a783dabc9b906"
+    },
+    {
+      "source_project_relative": "outputs/GROseq_motif与JASPAR对齐展示_20261122/data/aligned_motifs.json",
+      "copy": "aligned_motifs.json",
+      "bytes": 134968,
+      "sha256": "019042012091ce5c9743e2b49062dea2a9d410d5b0b0359282ec2069c29ae93b"
+    },
+    {
+      "source_project_relative": "GROseq_motif_当前采用版本.json",
+      "copy": "selected_primary_version.json",
+      "bytes": 1747,
+      "sha256": "f4acb883367dd323de6ccca7009c0b100906f2b583644b40c1986701c3a757b2"
     }
   ],
-  "source_conversion": "draw() and caption_columns() retained; I/O adapted to portable selected-field config and frozen input files. Original metadata is identified by hash without publishing private computer paths.",
-  "coordinate_and_count_scope": "Figure 3 reuses existing model attribution means and grouped gene-anchor seqlet instances; this package does not claim raw-data recomputation.",
-  "portable_files": [
+  "original_plot_script_sha256": "8386735984e6aa5a9e4d13cd0f02305ade80191632e8781061ccfcf4cbd08d1c",
+  "selected_pdf_sha256": "08dc45c40b91b763c39c2b521f9b5685dde2d8c991a3c3a1e528b0494c74e202",
+  "curated_views": [
     {
-      "path": "figure/plotting/figure3/plot_figure3.py",
-      "bytes": 25986,
-      "sha256": "33056d50962a3fef33506b7b1432efa095452a91587bfb2fdbfcf3f9af508c8d"
+      "repository_path": "figure/data/figure3/plot_config.json",
+      "sha256": "8b0a96b9476dd7fd87568adce19a15dabd71240fbf9ea5df9fec5b02269172e2"
     },
     {
-      "path": "figure/plotting/figure3/verify_figure3.py",
-      "bytes": 6152,
-      "sha256": "30587e1fe06e136c50d299d2b6ee30ecd8ccf89c8f3fd953b1a2995a1244536b"
+      "repository_path": "figure/data/figure3/classification.json",
+      "sha256": "5bee4c9d510eb3f17ae6aeca8a4a34df17b400968c01d90fb01c0ae4e70af074"
     },
     {
-      "path": "figure/plotting/figure3/figure_caption.txt",
-      "bytes": 1922,
-      "sha256": "e89f59d83e3aeadaf5c03f48d7d32694a9f6086508ac3dfadf6eb43d5d15805a"
-    },
-    {
-      "path": "figure/plotting/figure3/panel_map.json",
-      "bytes": 2269,
-      "sha256": "e15ffb08448b9ebd548bf16bf583414c403bf1617ea97f670de8c8c98c5cd329"
-    },
-    {
-      "path": "figure/plotting/figure3/requirements.txt",
-      "bytes": 65,
-      "sha256": "c92f76c91f2b56c217ef960e1b6dd7850a8ca8233db1836333c43d77c1a5beb2"
+      "repository_path": "figure/data/figure3/aligned_motifs.json",
+      "sha256": "5d517c19205dfd06430e1d4bfae79161950116876946aad4d16b63f4ba9a2c78"
     }
   ],
-  "reference_validation": [
-    {
-      "path": "figure/plotting/figure3/reference_validation/reproduction_validation.json",
-      "sha256": "7319130014f559959116f584968664dc1d8460e0bc24856d02747821efb07f3f"
-    },
-    {
-      "path": "figure/plotting/figure3/reference_validation/visual_review.json",
-      "sha256": "efe0bbc810cadc01cec89535d7ab48d3daa91e1274efeb6f347cd8443cd5507b"
-    }
-  ],
-  "draw_and_caption_function_AST_unchanged": true
+  "curation": "Only scientific fields required for plotting and interpreting the selected figure were retained; no numeric or sequence values were changed. Original project archives remain untouched."
 }

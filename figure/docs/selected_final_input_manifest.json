@@ -260,61 +260,158 @@
       "kind": "reference"
     },
     {
+      "path": "figure/data/figure3/aligned_motifs.json",
+      "bytes": 127212,
+      "sha256": "5d517c19205dfd06430e1d4bfae79161950116876946aad4d16b63f4ba9a2c78",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/data/figure3/classification.json",
+      "bytes": 28422,
+      "sha256": "5bee4c9d510eb3f17ae6aeca8a4a34df17b400968c01d90fb01c0ae4e70af074",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
       "path": "figure/data/figure3/consensus_legend.tsv",
-      "sha256": "72c8597f4b1c8486796a24cc53b06ba3d224895a86c9a545ee0e7415afc81e3f",
       "bytes": 1456,
-      "kind": "figure3_frozen_plot_input"
+      "sha256": "72c8597f4b1c8486796a24cc53b06ba3d224895a86c9a545ee0e7415afc81e3f",
+      "kind": "figure3_current_reference_or_frozen_input"
     },
     {
       "path": "figure/data/figure3/data_manifest.json",
-      "sha256": "2817353d8c04f57f7e1bf7d23e8c54eedfdea1997fcc9b14dc62242ccb559255",
-      "bytes": 1709,
-      "kind": "figure3_frozen_plot_input"
-    },
-    {
-      "path": "figure/data/figure3/motif_ppms.json",
-      "sha256": "3b0a56379300db684a0622412dcef6775b59ceabd687170b6a93275968ee79bf",
-      "bytes": 15799,
-      "kind": "figure3_frozen_plot_input"
+      "bytes": 1471,
+      "sha256": "a2d747e1ddd9ad6204675a93e6151a063e4ce22843659980bf5ee962227f25e6",
+      "kind": "figure3_current_reference_or_frozen_input"
     },
     {
       "path": "figure/data/figure3/plot_config.json",
-      "sha256": "cbe3f1f8e1d34f74d0d168d56887f6d5ac8acd576df97848ccb74edf2185e89c",
-      "bytes": 19008,
-      "kind": "figure3_frozen_plot_input"
+      "bytes": 20808,
+      "sha256": "8b0a96b9476dd7fd87568adce19a15dabd71240fbf9ea5df9fec5b02269172e2",
+      "kind": "figure3_current_reference_or_frozen_input"
     },
     {
       "path": "figure/data/figure3/plotting_arrays.npz",
-      "sha256": "012cf59c2fb32dfb8e68da9567297482bc0c75d5a3334a26d20b4e8c96dfffe0",
       "bytes": 730314,
-      "kind": "figure3_frozen_plot_input"
+      "sha256": "012cf59c2fb32dfb8e68da9567297482bc0c75d5a3334a26d20b4e8c96dfffe0",
+      "kind": "figure3_current_reference_or_frozen_input"
     },
     {
       "path": "figure/data/figure3/plotting_bars.tsv",
-      "sha256": "50f0274c5e9a4069a5536048633dd7fa5b8e6d67e34c91ae6656403f9b24d27f",
       "bytes": 35663,
-      "kind": "figure3_frozen_plot_input"
+      "sha256": "50f0274c5e9a4069a5536048633dd7fa5b8e6d67e34c91ae6656403f9b24d27f",
+      "kind": "figure3_current_reference_or_frozen_input"
     },
     {
-      "path": "figure/plotting/figure3/figure_caption.txt",
-      "sha256": "e89f59d83e3aeadaf5c03f48d7d32694a9f6086508ac3dfadf6eb43d5d15805a",
-      "bytes": 1922,
-      "kind": "figure3_frozen_plot_input"
+      "path": "figure/docs/figure3/GROseq_attribution_and_motif_Methods_Results.docx",
+      "bytes": 43727,
+      "sha256": "7ab2d7eafaf63280e3035384475758bb3d8f73fc5243ee47e2006adca1c9bffa",
+      "kind": "figure3_current_reference_or_frozen_input"
     },
     {
-      "path": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf",
-      "sha256": "cd86e0e565417337c4196e3d3bb97d8b97c4a5af3269cbd0389d43f4912bc5ca",
-      "bytes": 914902,
-      "kind": "reference"
+      "path": "figure/docs/figure3/GROseq_attribution_and_motif_Methods_Results.txt",
+      "bytes": 16701,
+      "sha256": "2eb3f790ae8ff187679d41a5965cb1c75b04cf9733e7a147e191359f13c7b016",
+      "kind": "figure3_current_reference_or_frozen_input"
     },
     {
-      "path": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_300dpi.png",
-      "sha256": "bd0b2261454bf7ad4f5380ba5222310334226fb712a96ff5b0587a7ee796863b",
-      "bytes": 718097,
-      "kind": "reference"
+      "path": "figure/docs/figure3/source/manuscript_content.json",
+      "bytes": 17686,
+      "sha256": "efd79c8e205ee229a13daa4c8059f77b1bcd43d28ff838204af2a0789e157cdf",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/docs/figure3/source_manifest.json",
+      "bytes": 2253,
+      "sha256": "efec03beae829f1d80bdc5ad3e86c0c593a4fa4f4be4c41dfa443dfd7616de42",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/docs/figure3/verification/document_visual_review_summary.json",
+      "bytes": 4322,
+      "sha256": "aa545a6cf7cf660fefdb4cfdde14a3e24a4daa41699a5606b50bd49be31d650a",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/docs/figure3/verification/reproduction_validation.json",
+      "bytes": 347,
+      "sha256": "c9ec9cd765377efa957df7f02aab7beb46da3ee1e1db7fea142e7afa352111c1",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/docs/figure3/verification/scientific_review_summary.json",
+      "bytes": 2988,
+      "sha256": "23bfce7037a9e16c983d0a91d27ae347f3cc6bc807af030882a568e5ae0258ec",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/plotting/figure3/page1_figure_caption.txt",
+      "bytes": 1594,
+      "sha256": "e6723b66f3b07e787068c111650d908316420ecfaa6ca3e77d7c5396c9b88f48",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/plotting/figure3/page2_figure_caption.txt",
+      "bytes": 1403,
+      "sha256": "dfd3a6afc75629401c3cace29c9d96d270286839f510d077a84bee6661d7607b",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_primary_integrated_page1_artwork_183x170mm.pdf",
+      "bytes": 1000686,
+      "sha256": "74d11e648513f4a6c5bdd60078f35088c7cbbc27625cbec86b49446f93710e3d",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_primary_integrated_page1_artwork_183x170mm.png",
+      "bytes": 727733,
+      "sha256": "25ee99cb5a76ca650934dec48f7a9614f43f9359c50a272e2ba0ddce0a6c6ed5",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_primary_integrated_page1_artwork_183x170mm.svg",
+      "bytes": 2849115,
+      "sha256": "0d8080815a5e672ef9f0dcd8a833ae3722dc951013f277600dc73c521496352b",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_primary_integrated_page2_artwork_183x170mm.pdf",
+      "bytes": 482034,
+      "sha256": "bf6bd6f85d8195969f0c345a9ecbcd34167bc3f8a3886b1cde086c864afcfdf3",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_primary_integrated_page2_artwork_183x170mm.png",
+      "bytes": 515843,
+      "sha256": "721ea0384c068329d721049d46bcc27ce183de87b1e1102c74fde9a56476a82d",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_primary_integrated_page2_artwork_183x170mm.svg",
+      "bytes": 1132116,
+      "sha256": "295831fe4f498c116d704cd9549d0a52826ebd93fcc6f11a9b4b6ad562b2bf6e",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_primary_integrated_two_pages_A4.pdf",
+      "bytes": 4422928,
+      "sha256": "08dc45c40b91b763c39c2b521f9b5685dde2d8c991a3c3a1e528b0494c74e202",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/preview/figure3/page1_A4_preview.png",
+      "bytes": 535441,
+      "sha256": "33ff395b5a47d33d0e65938362226b1c064b4e917d0a429d10a72fea22c8ef56",
+      "kind": "figure3_current_reference_or_frozen_input"
+    },
+    {
+      "path": "figure/preview/figure3/page2_A4_preview.png",
+      "bytes": 426332,
+      "sha256": "6faf46de4163bcfe5400ca8e7444807589fa03be3937f2d1bdde88aed273df8d",
+      "kind": "figure3_current_reference_or_frozen_input"
     }
   ],
   "paths_relative_to": "repository root",
   "figure3_added_date": "2026-11-22",
-  "figure3_reproduction_boundary": "Frozen mean curves, binned counts and motif PPM metadata only; no raw attribution/discovery rerun."
+  "figure3_reproduction_boundary": "Two-page primary >100/support30 display from frozen arrays, counts, seven PPMs/tree and all 22 JASPAR pairs; no scientific recalculation. Accompanying reviewed Methods/Results are byte-preserved.",
+  "figure3_replaced_date": "2026-11-22"
 }

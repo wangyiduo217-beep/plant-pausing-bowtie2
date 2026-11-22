@@ -1,0 +1,61 @@
+{
+  "schema": "independent_integrated_methods_results_claims_review_v1",
+  "status": "passed",
+  "reviewed_utc": "2026-11-22T13:31:03.484749+00:00",
+  "reviewed_paragraphs": 15,
+  "new_attribution_paragraphs": 6,
+  "old_results_preserved_verbatim": true,
+  "downstream_changes": "Prior attribution/cohort introduction moved to the expanded sections; duplicate input-length/stride sentence removed. Other scientific wording unchanged; reference numbers updated.",
+  "topic_checks": [
+    {
+      "topic": "Independent gene-feature/strand-peak cohorts, native input eligibility and held-out chromosomes",
+      "status": "passed"
+    },
+    {
+      "topic": "Full 1024-bp context, stride 128, central [448,576), per-base display, exact floor gene-half mask",
+      "status": "passed"
+    },
+    {
+      "topic": "Reference-forward attribution followed by transcriptional reversal/complement; contribution signs retained",
+      "status": "passed"
+    },
+    {
+      "topic": "Captum Rescale multipliers, 25 dinucleotide-shuffled references, sequence-hash seed, 10/10/5 batching and FP32",
+      "status": "passed"
+    },
+    {
+      "topic": "Correct reference-weighted hypothetical formula and observed-one-hot projection to actual contributions",
+      "status": "passed"
+    },
+    {
+      "topic": "Shared all-valid-gene n(x) denominator, opposite-sign/unobserved channels zero, genuinely missing positions excluded",
+      "status": "passed"
+    },
+    {
+      "topic": "Six exact N and n(x) ranges, 2001 positions, no smoothing, logit units and non-additive stitched-window interpretation",
+      "status": "passed"
+    },
+    {
+      "topic": "Primary >100 candidate-pool and >=30 motif support, exploratory history, retained 7 motifs and 5 descriptive classes",
+      "status": "passed_inherited_and_preserved"
+    },
+    {
+      "topic": "Tomtom 17-query execution, 927-reference database, actual overlap/q thresholds and 22 significant pairs",
+      "status": "passed_inherited_and_preserved"
+    },
+    {
+      "topic": "No TF identity/binding/causal activation claims; no inference of absence of negative motifs or independent motif validation",
+      "status": "passed"
+    },
+    {
+      "topic": "DeepLIFT/Captum and downstream reference numbering matches cited sources",
+      "status": "passed"
+    }
+  ],
+  "issues": [],
+  "pending": [],
+  "scope": "Source-level scientific wording review, including literal preservation comparison. No scientific recomputation, remote access or old artifact changes. Word/PDF layout review is separate.",
+  "original_review_sha256": "4da969cee5fd18761dad7eda2e9a28dbe060d23bddf0da0b243c2872b136de11",
+  "manuscript_source_sha256": "efd79c8e205ee229a13daa4c8059f77b1bcd43d28ff838204af2a0789e157cdf",
+  "review_scope": "Scientific review content preserved in this summary; original machine-path identity fields are represented by original review hash and publication mapping."
+}

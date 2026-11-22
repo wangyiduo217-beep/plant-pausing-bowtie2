@@ -1,0 +1,121 @@
+{
+  "schema": "groseq_motif_manuscript_visual_qa_v1",
+  "status": "passed",
+  "docx_sha256": "7ab2d7eafaf63280e3035384475758bb3d8f73fc5243ee47e2006adca1c9bffa",
+  "txt_sha256": "2eb3f790ae8ff187679d41a5965cb1c75b04cf9733e7a147e191359f13c7b016",
+  "internal_qa_pdf_sha256": "7fd23464052527fae93c114f2c20e961c0df7ea042dbcc60d46f1b7b5bf6d40b",
+  "all_docx_paragraphs_present_in_rendered_pdf": true,
+  "docx_txt_text_identical": true,
+  "all_pages_letter": true,
+  "scientific_body_editable": true,
+  "actual_all_page_visual_review_completed": true,
+  "visual_findings": [
+    "All pages inspected from the actual Word-exported PDF render.",
+    "Black Times New Roman text, headings and Latin species italics are consistent.",
+    "No clipping, overlap, missing glyphs, or stranded headings observed.",
+    "Paragraph flow, references and page breaks are readable."
+  ],
+  "delivery": "DOCX and TXT only. PDF and page PNGs are internal QA artifacts.",
+  "final_page_allocation": {
+    "Methods": [
+      1,
+      2,
+      3
+    ],
+    "Results": [
+      4
+    ],
+    "References": [
+      5
+    ]
+  },
+  "independent_root_visual_review": {
+    "status": "passed",
+    "pages_reviewed": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "statement": "Root independently inspected all five final_layout_110 page PNGs; no clipping, overlap or missing glyphs; new cohort, n(x), and actual/hypothetical attribution paragraphs read clearly.",
+    "docx_sha256": "7ab2d7eafaf63280e3035384475758bb3d8f73fc5243ee47e2006adca1c9bffa",
+    "actual_pdf_sha256": "7fd23464052527fae93c114f2c20e961c0df7ea042dbcc60d46f1b7b5bf6d40b"
+  },
+  "pages": [
+    {
+      "page": 1,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "fonts": [
+        "/BCDEEE+TimesNewRomanPS-BoldMT",
+        "/BCDFEE+TimesNewRomanPS-BoldMT",
+        "/BCDGEE+TimesNewRomanPSMT",
+        "/BCDHEE+TimesNewRomanPS-ItalicMT",
+        "/BCDIEE+TimesNewRomanPSMT"
+      ],
+      "minimum_font_size_pt": 11.04,
+      "n_extracted_characters": 3926,
+      "png_sha256": "a70f9d0f8e294e5341dad74c7eaa5978187a8e89b8289c4ad94919263359807d"
+    },
+    {
+      "page": 2,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "fonts": [
+        "/BCDFEE+TimesNewRomanPS-BoldMT",
+        "/BCDGEE+TimesNewRomanPSMT",
+        "/BCDHEE+TimesNewRomanPS-ItalicMT",
+        "/BCDIEE+TimesNewRomanPSMT"
+      ],
+      "minimum_font_size_pt": 11.04,
+      "n_extracted_characters": 4137,
+      "png_sha256": "bef60d9bdaf7c6a5f48900ca021cb60d1f55195db5c9790e9990d9b872f133fc"
+    },
+    {
+      "page": 3,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "fonts": [
+        "/BCDFEE+TimesNewRomanPS-BoldMT",
+        "/BCDGEE+TimesNewRomanPSMT",
+        "/BCDIEE+TimesNewRomanPSMT"
+      ],
+      "minimum_font_size_pt": 11.04,
+      "n_extracted_characters": 4135,
+      "png_sha256": "923d5b5517bc032e848245e479c8b1fd973431bb3af90fc6fc061e69e37a8676"
+    },
+    {
+      "page": 4,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "fonts": [
+        "/BCDFEE+TimesNewRomanPS-BoldMT",
+        "/BCDGEE+TimesNewRomanPSMT",
+        "/BCDHEE+TimesNewRomanPS-ItalicMT",
+        "/BCDIEE+TimesNewRomanPSMT"
+      ],
+      "minimum_font_size_pt": 11.04,
+      "n_extracted_characters": 3433,
+      "png_sha256": "d311a29b5d0a463345760148bccead3119ca844b31e6cdee2e67c2091c952dfa"
+    },
+    {
+      "page": 5,
+      "width_pt": 612.0,
+      "height_pt": 792.0,
+      "fonts": [
+        "/BCDFEE+TimesNewRomanPS-BoldMT",
+        "/BCDGEE+TimesNewRomanPSMT",
+        "/BCDIEE+TimesNewRomanPSMT"
+      ],
+      "minimum_font_size_pt": 11.04,
+      "n_extracted_characters": 1093,
+      "png_sha256": "f7cc152eb1fd1deaf6e324aaa6ef248bfc50e8c5da5e330e998e73e78178dcad"
+    }
+  ],
+  "docx_path": "figure/docs/figure3/GROseq_attribution_and_motif_Methods_Results.docx",
+  "txt_path": "figure/docs/figure3/GROseq_attribution_and_motif_Methods_Results.txt",
+  "paths_relative_to": "repository root",
+  "original_review_sha256": "3959705cc5a9ed986b04743171ce86ec22aa74aa04a95f81ff35bb50fac8b5a9",
+  "internal_render_archive": "Original project review package; QA PDF/PNGs are not manuscript deliverables and are not duplicated in this repository."
+}

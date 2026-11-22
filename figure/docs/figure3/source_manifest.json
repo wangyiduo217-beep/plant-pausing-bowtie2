@@ -1,0 +1,38 @@
+{
+  "paths_relative_to": "repository root for repository_path; original project for source_project_relative",
+  "files": [
+    {
+      "source_project_relative": "outputs/GROseq_贡献与motif完整Methods_Results_20261122/GROseq_attribution_and_motif_Methods_Results.docx",
+      "repository_path": "figure/docs/figure3/GROseq_attribution_and_motif_Methods_Results.docx",
+      "bytes": 43727,
+      "sha256": "7ab2d7eafaf63280e3035384475758bb3d8f73fc5243ee47e2006adca1c9bffa",
+      "original_bytes_preserved": true
+    },
+    {
+      "source_project_relative": "outputs/GROseq_贡献与motif完整Methods_Results_20261122/GROseq_attribution_and_motif_Methods_Results.txt",
+      "repository_path": "figure/docs/figure3/GROseq_attribution_and_motif_Methods_Results.txt",
+      "bytes": 16701,
+      "sha256": "2eb3f790ae8ff187679d41a5965cb1c75b04cf9733e7a147e191359f13c7b016",
+      "original_bytes_preserved": true
+    },
+    {
+      "source_project_relative": "outputs/GROseq_贡献与motif完整Methods_Results_20261122/source/manuscript_content.json",
+      "repository_path": "figure/docs/figure3/source/manuscript_content.json",
+      "bytes": 17686,
+      "sha256": "efd79c8e205ee229a13daa4c8059f77b1bcd43d28ff838204af2a0789e157cdf",
+      "original_bytes_preserved": true
+    },
+    {
+      "source_project_relative": "outputs/GROseq_贡献与motif完整Methods_Results_20261122/scripts/build_manuscript.py",
+      "repository_path": "figure/plotting/figure3/build_manuscript.py",
+      "bytes": 8710,
+      "sha256": "e466ccc2bbb6177d1aa671ebf82af78ab93f565896021ed291386aff682658ec",
+      "original_bytes_preserved": true
+    }
+  ],
+  "source_delivery_manifest_sha256": "c31350d85cbbe59950df8333647055ef5158ccd4807f5f28f605f75c9a3a8ae1",
+  "source_integration_change_record_sha256": "694cad7749df7bc06e95ef1fb06005b9fb0535e62aba9c4ee250484660363797",
+  "scientific_review_sha256": "4da969cee5fd18761dad7eda2e9a28dbe060d23bddf0da0b243c2872b136de11",
+  "visual_review_sha256": "3959705cc5a9ed986b04743171ce86ec22aa74aa04a95f81ff35bb50fac8b5a9",
+  "scientific_scope": "Six expanded attribution paragraphs plus inherited motif Methods; Results preserved verbatim. No scientific calculations were rerun."
+}

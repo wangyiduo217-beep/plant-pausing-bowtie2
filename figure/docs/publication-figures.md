@@ -36,7 +36,7 @@ The ROC chance reference is the grey diagonal. The native HiLearn PR diagonal op
 
 ## Runtime and fonts
 
-Figure 2 requires standard R and Cairo; Figures 1, 3, S1 and S2 use their documented Python environments. Arial is required for the selected typography. The Python ROC/PR dependencies are in `figure/requirements.txt`; `--font-family` and `--font-file` allow an installed font choice for that module. Fonts are not redistributed. The actual family is written in the reproduction record. Typography follows each selected source figure; Figure 3 retains its 183 × 190 mm artwork rather than an A4 page. PDF/SVG exports preserve editable vector elements; inspect the regenerated output at its final publication size.
+Figure 2 requires standard R and Cairo; Figures 1, 3, S1 and S2 use their documented Python environments. Arial is required for the selected typography. The Python ROC/PR dependencies are in `figure/requirements.txt`; `--font-family` and `--font-file` allow an installed font choice for that module. Fonts are not redistributed. The actual family is written in the reproduction record. Typography follows each selected source figure; Figure 3 uses two A4 pages, each containing a 183 x 170 mm vector artwork at physical scale 1:1. PDF/SVG exports preserve editable vector elements; inspect the regenerated output at its final publication size.
 
 ## CPM deciles
 
@@ -59,7 +59,7 @@ training/library-selection uncertainty. Range restriction affects within-group r
 
 ## Figure 3: nucleotide contributions and motif positions
 
-[Figure 3](../plotting/figure3/README.md) contains three species rows:
+[Figure 3](../plotting/figure3/README.md) now spans two A4 pages. Page 1 contains three species rows:
 a, Arabidopsis; b, maize; c, wheat. The supplied summaries contain 48 raw
 contribution curves, 70 stored arrays in total and 420 original motif-bin
 records. Reproduction redraws these frozen inputs and their recorded classes;
@@ -93,7 +93,7 @@ selected cohort. The curves span ±1,000 bp and are unsmoothed.
 ### Seqlets, motif support and plotted counts
 
 Discovery used a 21-bp core plus 5-bp flanks, a target seqlet FDR of 0.01 and
-modiscolite 2.5.2. The selected display uses minimum final support 30; support
+modiscolite 2.5.2. The primary catalogue requires same-sign candidate pools >100 and minimum final support 30; support
 counts the complete motif membership before display cropping, not genes,
 biological replicates or a minimum count in each bin. Support 30 was selected
 after exploratory 20/30/40 comparisons; the frozen support-60 baseline was
@@ -148,3 +148,12 @@ patterns are low complexity. The display is informed by
 but its model, cohort, discovery and explicitly recorded 50-bp counting rules
 are project-specific. The original paper's exact Figure 3b bin and coordinate
 conventions have not been established, so raw heights are not directly matched.
+
+
+### Frozen tree and JASPAR comparison in the current two-page Figure 3
+
+Page 1 d shows the original background tree: Smith-Waterman/ALLR-derived pairwise distances form distance-profile rows; Euclidean distances between these rows were clustered by average linkage. The saved six linkage merges, heights and seven-leaf order are reused exactly. This is not a direct precomputed-distance linkage or an evolutionary tree. The five long-PCC C classes provide ring colors and are not a cut of this tree. Page 1 e contains every complete original-orientation 14-bp PPM and its argmax consensus.
+
+Page 2 contains every existing significant JASPAR 2026 CORE plants match meeting q below 0.05 and overlap of at least 6 bp: At-M1 7, At-M3 4 and Zm-M2 11 pairs (22 pairs, 14 unique reference profiles). Full original/oriented target PPMs and actual Tomtom offsets are retained. The shared domain is [-6,24] bp; gray marks query [0,14). All logos use 0-2 bits, probability times column information under a uniform background, without display pseudocount or small-sample correction. The source retains exact q values; labels use three significant digits. These annotations do not uniquely identify a TF or demonstrate binding/function.
+
+The [complete Methods/Results document package](figure3/README.md) covers both nucleotide attribution and motif analysis. Current reproduction remains display-only: it does not repeat attribution, seqlet discovery, class inference, database matching or gene-level mapping.
