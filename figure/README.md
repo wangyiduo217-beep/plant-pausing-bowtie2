@@ -9,6 +9,7 @@ The manuscript figure number is also the directory name under `plotting/`,
 |---|---|---|---|---|
 | **Figure 1** | Workflow, model, genomic tracks, scatter and ROC/PR; a–n | [figure1/](plotting/figure1/README.md) | [figure1/](data/figure1/) | [A4 PDF](preview/figure1/GROseq_combined_v2_A4.pdf) |
 | **Figure 2** | Cross-species radar and genomic tracks; a–f | [figure2/](plotting/figure2/README.md) | [figure2/](data/figure2/) | [A4 PDF](preview/figure2/GROseq_radar_tracks_with_legend_A4.pdf) |
+| **Figure 3** | Raw nucleotide contributions and motif positions; species rows a–c | [figure3/](plotting/figure3/README.md) | [figure3/](data/figure3/) | [183 × 190 mm PDF](preview/figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf) |
 | **Figure S1** | Regional correlation and mean experimental signal; a–f | [figureS1/](plotting/figureS1/README.md) | [summary](data/figureS1/) + [shared windows](data/regional/) | [A4 PDF](preview/figureS1/region_signal_six_panels_A4.pdf) |
 | **Figure S2** | CPM deciles with separately estimated strands; a–c | [figureS2/](plotting/figureS2/README.md) | [figureS2/](data/figureS2/) | [A4 PDF](preview/figureS2/reference/GROseq_CPM_deciles_grouped_strands_A4.pdf) |
 
@@ -24,10 +25,10 @@ original program that created those schematic primitives was not recovered.
 
 | Location | Contents |
 |---|---|
-| `plotting/figure1, figure2, figureS1, figureS2/` | The four final drawing modules, settings and panel mappings |
-| `data/figure1, figure2, figureS1, figureS2/` | Corresponding frozen plotting inputs |
+| `plotting/figure1, figure2, figure3, figureS1, figureS2/` | The five final drawing modules, settings and panel mappings |
+| `data/figure1, figure2, figure3, figureS1, figureS2/` | Corresponding frozen plotting inputs |
 | `data/regional/` | Shared full-window data for S1/S2 and consistency checks; not an extra figure |
-| `preview/figure1, figure2, figureS1, figureS2/` | Original PDFs, complete previews and reference records |
+| `preview/figure1, figure2, figure3, figureS1, figureS2/` | Original PDFs, complete previews and reference records |
 | `scripts/` | Input-verification tools only |
 | `docs/` | Quantity definitions and statistical conventions |
 | `reproducibility/` | Recorded software environment |
@@ -35,11 +36,22 @@ original program that created those schematic primitives was not recovered.
 
 Figure 1 also retains [ROC/PR reconstruction](plotting/figure1/roc_pr/README.md)
 from [complete truth labels and scores](data/figure1/roc_inputs/). This is a
-supporting numerical check within Figure 1, not a fifth figure.
+supporting numerical check within Figure 1, not an additional figure.
 
 These results use **`strand_seiplant_v1`**, repeats retained, Arabidopsis /
-wheat / maize = **14 / 5 / 3 SRX**, covering **193,508** held-out test windows.
+wheat / maize = **14 / 5 / 3 SRX**. The evaluation inputs cover **193,508**
+held-out test windows. Figure 3 instead uses a gene-anchor cohort on the same
+held-out chromosomes, selected by nearby same-strand experimental peaks.
 Plotting does not need model weights, FASTQ/BAM files, a genome FASTA or a GPU.
+
+Figure 3 contains 48 raw contribution curves (70 stored arrays in total) and
+420 original motif-bin records. Its seven support-30 motifs are grouped into
+five descriptive sequence classes; the displayed bars contain 159 / 69 / 28
+gene-anchor instances for Arabidopsis / maize / wheat. These are raw counts,
+not normalized rates or genome-wide motif-scan hits. The package reproduces
+the frozen summaries and figure, without rebuilding gene-level statistics or
+rerunning attribution, motif discovery or class assignment. See the
+[quantity definitions and limits](docs/publication-figures.md#figure-3-nucleotide-contributions-and-motif-positions).
 
 ## Reproduce
 
@@ -48,7 +60,7 @@ Python 3.12 plotting environment. Figure 2 also uses standard R with Cairo.
 Install the module requirements and locally available Arial fonts as documented;
 font binaries are not redistributed.
 
-To draw all four final figures after setup, run from the repository root:
+To draw all five final figures after setup, run from the repository root:
 
 ```sh
 python figure/plotting/reproduce_all.py --font-dir "C:/Windows/Fonts"
@@ -57,6 +69,10 @@ python figure/plotting/reproduce_all.py --font-dir "C:/Windows/Fonts"
 Use `--rscript` if Rscript is not on PATH. Individual entries remain available
 in each module README. Generated files go to `figure/results/`, leaving the
 versioned inputs and original previews unchanged.
+
+For Figure 3 alone, use `--figures figure3`; this selection does not require R.
+Figure 3 uses the selected 183 × 190 mm artwork size; the other four complete
+figures retain their A4 layouts.
 
 ## Check the data
 

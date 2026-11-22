@@ -1,0 +1,79 @@
+{
+  "schema": "figure3_source_manifest_v1",
+  "paths_relative_to": "repository root",
+  "selected_figure": "Figure 3",
+  "original_script": {
+    "source_file": "plot_consensus_legend.py",
+    "bytes": 28167,
+    "sha256": "4597cea6267b8c48f8117112eae718d66c581780fd14d8f6d3e04af318829ba8"
+  },
+  "original_verification": {
+    "source_file": "figure_verification.json",
+    "bytes": 163044,
+    "sha256": "8585646a6518cbb5975d9b8077180a0a3802ab4a82e4671fd1ae9a6ea61a25f7"
+  },
+  "original_caption": {
+    "source_file": "figure_caption.txt",
+    "bytes": 1922,
+    "sha256": "e89f59d83e3aeadaf5c03f48d7d32694a9f6086508ac3dfadf6eb43d5d15805a"
+  },
+  "classification_source": {
+    "source_file": "classification_v2.json",
+    "bytes": 210782,
+    "sha256": "2e0587c297ff799a4e558fad9fca82aa46b43410e5c499081ce0a596aa7a72fd"
+  },
+  "reference_files": [
+    {
+      "path": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf",
+      "bytes": 914902,
+      "sha256": "cd86e0e565417337c4196e3d3bb97d8b97c4a5af3269cbd0389d43f4912bc5ca",
+      "byte_preserved": true
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_300dpi.png",
+      "bytes": 718097,
+      "sha256": "bd0b2261454bf7ad4f5380ba5222310334226fb712a96ff5b0587a7ee796863b",
+      "byte_preserved": true
+    }
+  ],
+  "source_conversion": "draw() and caption_columns() retained; I/O adapted to portable selected-field config and frozen input files. Original metadata is identified by hash without publishing private computer paths.",
+  "coordinate_and_count_scope": "Figure 3 reuses existing model attribution means and grouped gene-anchor seqlet instances; this package does not claim raw-data recomputation.",
+  "portable_files": [
+    {
+      "path": "figure/plotting/figure3/plot_figure3.py",
+      "bytes": 25986,
+      "sha256": "33056d50962a3fef33506b7b1432efa095452a91587bfb2fdbfcf3f9af508c8d"
+    },
+    {
+      "path": "figure/plotting/figure3/verify_figure3.py",
+      "bytes": 6152,
+      "sha256": "30587e1fe06e136c50d299d2b6ee30ecd8ccf89c8f3fd953b1a2995a1244536b"
+    },
+    {
+      "path": "figure/plotting/figure3/figure_caption.txt",
+      "bytes": 1922,
+      "sha256": "e89f59d83e3aeadaf5c03f48d7d32694a9f6086508ac3dfadf6eb43d5d15805a"
+    },
+    {
+      "path": "figure/plotting/figure3/panel_map.json",
+      "bytes": 2269,
+      "sha256": "e15ffb08448b9ebd548bf16bf583414c403bf1617ea97f670de8c8c98c5cd329"
+    },
+    {
+      "path": "figure/plotting/figure3/requirements.txt",
+      "bytes": 65,
+      "sha256": "c92f76c91f2b56c217ef960e1b6dd7850a8ca8233db1836333c43d77c1a5beb2"
+    }
+  ],
+  "reference_validation": [
+    {
+      "path": "figure/plotting/figure3/reference_validation/reproduction_validation.json",
+      "sha256": "7319130014f559959116f584968664dc1d8460e0bc24856d02747821efb07f3f"
+    },
+    {
+      "path": "figure/plotting/figure3/reference_validation/visual_review.json",
+      "sha256": "efe0bbc810cadc01cec89535d7ab48d3daa91e1274efeb6f347cd8443cd5507b"
+    }
+  ],
+  "draw_and_caption_function_AST_unchanged": true
+}

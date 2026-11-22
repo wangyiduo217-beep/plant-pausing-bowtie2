@@ -258,6 +258,63 @@
       "sha256": "21f991f26c78a23c79e87fa7a90ffa93d10b1ca4cf3c67643b5f95e862c836a1",
       "bytes": 211792,
       "kind": "reference"
+    },
+    {
+      "path": "figure/data/figure3/consensus_legend.tsv",
+      "sha256": "72c8597f4b1c8486796a24cc53b06ba3d224895a86c9a545ee0e7415afc81e3f",
+      "bytes": 1456,
+      "kind": "figure3_frozen_plot_input"
+    },
+    {
+      "path": "figure/data/figure3/data_manifest.json",
+      "sha256": "2817353d8c04f57f7e1bf7d23e8c54eedfdea1997fcc9b14dc62242ccb559255",
+      "bytes": 1709,
+      "kind": "figure3_frozen_plot_input"
+    },
+    {
+      "path": "figure/data/figure3/motif_ppms.json",
+      "sha256": "3b0a56379300db684a0622412dcef6775b59ceabd687170b6a93275968ee79bf",
+      "bytes": 15799,
+      "kind": "figure3_frozen_plot_input"
+    },
+    {
+      "path": "figure/data/figure3/plot_config.json",
+      "sha256": "cbe3f1f8e1d34f74d0d168d56887f6d5ac8acd576df97848ccb74edf2185e89c",
+      "bytes": 19008,
+      "kind": "figure3_frozen_plot_input"
+    },
+    {
+      "path": "figure/data/figure3/plotting_arrays.npz",
+      "sha256": "012cf59c2fb32dfb8e68da9567297482bc0c75d5a3334a26d20b4e8c96dfffe0",
+      "bytes": 730314,
+      "kind": "figure3_frozen_plot_input"
+    },
+    {
+      "path": "figure/data/figure3/plotting_bars.tsv",
+      "sha256": "50f0274c5e9a4069a5536048633dd7fa5b8e6d67e34c91ae6656403f9b24d27f",
+      "bytes": 35663,
+      "kind": "figure3_frozen_plot_input"
+    },
+    {
+      "path": "figure/plotting/figure3/figure_caption.txt",
+      "sha256": "e89f59d83e3aeadaf5c03f48d7d32694a9f6086508ac3dfadf6eb43d5d15805a",
+      "bytes": 1922,
+      "kind": "figure3_frozen_plot_input"
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf",
+      "sha256": "cd86e0e565417337c4196e3d3bb97d8b97c4a5af3269cbd0389d43f4912bc5ca",
+      "bytes": 914902,
+      "kind": "reference"
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_300dpi.png",
+      "sha256": "bd0b2261454bf7ad4f5380ba5222310334226fb712a96ff5b0587a7ee796863b",
+      "bytes": 718097,
+      "kind": "reference"
     }
-  ]
+  ],
+  "paths_relative_to": "repository root",
+  "figure3_added_date": "2026-11-22",
+  "figure3_reproduction_boundary": "Frozen mean curves, binned counts and motif PPM metadata only; no raw attribution/discovery rerun."
 }

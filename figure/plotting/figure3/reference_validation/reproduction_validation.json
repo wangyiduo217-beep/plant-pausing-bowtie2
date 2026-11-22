@@ -1,0 +1,138 @@
+{
+  "schema": "figure3_reproduction_validation_v1",
+  "passed": true,
+  "paths_relative_to": "reproduction output directory",
+  "render_engine": "Poppler pdftoppm",
+  "render_dpi": 180,
+  "input_identity_and_artist_arrays_passed": true,
+  "array_count": 70,
+  "bar_table_rows": 420,
+  "font_bytes_match_reference": true,
+  "actual_pdf_render_comparison": {
+    "shape": [
+      1347,
+      1297,
+      3
+    ],
+    "identical_pixels": true,
+    "different_pixels": 0,
+    "maximum_channel_difference": 0,
+    "first_sha256": "459f768d9ae06c2c01703255d115e4473a37b1fc228f1acc5f6ddf290d033dce",
+    "second_sha256": "459f768d9ae06c2c01703255d115e4473a37b1fc228f1acc5f6ddf290d033dce"
+  },
+  "direct_300dpi_png_comparison": {
+    "shape": [
+      2244,
+      2161,
+      3
+    ],
+    "identical_pixels": true,
+    "different_pixels": 0,
+    "maximum_channel_difference": 0,
+    "first_sha256": "bd0b2261454bf7ad4f5380ba5222310334226fb712a96ff5b0587a7ee796863b",
+    "second_sha256": "bd0b2261454bf7ad4f5380ba5222310334226fb712a96ff5b0587a7ee796863b"
+  },
+  "documents": {
+    "reference": {
+      "pages": 1,
+      "dimensions_mm": [
+        182.9999999999947,
+        190.0000000000161
+      ],
+      "embedded_truetype_fonts": [
+        "/EPTJKQ+ArialMT",
+        "/BIAWPX+Arial-BoldMT",
+        "/DDQKPB+Arial-ItalicMT"
+      ],
+      "raster_image_count": 0,
+      "sha256": "cd86e0e565417337c4196e3d3bb97d8b97c4a5af3269cbd0389d43f4912bc5ca",
+      "render": "rendered/reference.png",
+      "render_sha256": "459f768d9ae06c2c01703255d115e4473a37b1fc228f1acc5f6ddf290d033dce"
+    },
+    "reproduced": {
+      "pages": 1,
+      "dimensions_mm": [
+        182.9999999999947,
+        190.0000000000161
+      ],
+      "embedded_truetype_fonts": [
+        "/EPTJKQ+ArialMT",
+        "/BIAWPX+Arial-BoldMT",
+        "/DDQKPB+Arial-ItalicMT"
+      ],
+      "raster_image_count": 0,
+      "sha256": "16e39c03b0c358409cf37707d9fb075854baf66c28a12efc3d3c6d4bd431ddcf",
+      "render": "rendered/reproduced.png",
+      "render_sha256": "459f768d9ae06c2c01703255d115e4473a37b1fc228f1acc5f6ddf290d033dce"
+    },
+    "panel_a_arabidopsis": {
+      "pages": 1,
+      "dimensions_mm": [
+        182.99999983055554,
+        52.999999833333334
+      ],
+      "embedded_truetype_fonts": [
+        "/EPTJKQ+ArialMT",
+        "/BIAWPX+Arial-BoldMT",
+        "/DDQKPB+Arial-ItalicMT"
+      ],
+      "raster_image_count": 0,
+      "sha256": "a72da2faee0aaee2936662e19d0107aafdec2a23592f01c4cebe713352fce652",
+      "render": "rendered/panel_a_arabidopsis.png",
+      "render_sha256": "c5b1735cdde688975d66d28909831858b016715d9a34e152af72fe96df243f2a"
+    },
+    "panel_b_maize": {
+      "pages": 1,
+      "dimensions_mm": [
+        182.99999983055554,
+        44.99999995833333
+      ],
+      "embedded_truetype_fonts": [
+        "/EPTJKQ+ArialMT",
+        "/BIAWPX+Arial-BoldMT",
+        "/DDQKPB+Arial-ItalicMT"
+      ],
+      "raster_image_count": 0,
+      "sha256": "1e10bd7800ddaa7040824a656f77f70b984425fddc963f60211b04ad6f62f1c0",
+      "render": "rendered/panel_b_maize.png",
+      "render_sha256": "23b9ff05d16a1072e3ee538b19b15fa9b3fd40334799f980210a276b1162250b"
+    },
+    "panel_c_wheat": {
+      "pages": 1,
+      "dimensions_mm": [
+        182.99999983055554,
+        45.00000031111111
+      ],
+      "embedded_truetype_fonts": [
+        "/EPTJKQ+ArialMT",
+        "/BIAWPX+Arial-BoldMT",
+        "/DDQKPB+Arial-ItalicMT"
+      ],
+      "raster_image_count": 0,
+      "sha256": "cac9302f6c112458fadd3c6d1e9258952225a38098eff78d900c94181b323af8",
+      "render": "rendered/panel_c_wheat.png",
+      "render_sha256": "0187215662e4715151503be8bc0b4af468cca77d803657d57f285b09c112564a"
+    },
+    "panel_shared_legend_legend": {
+      "pages": 1,
+      "dimensions_mm": [
+        182.99999983055554,
+        46.000000074999996
+      ],
+      "embedded_truetype_fonts": [
+        "/EPTJKQ+ArialMT",
+        "/BIAWPX+Arial-BoldMT",
+        "/DDQKPB+Arial-ItalicMT"
+      ],
+      "raster_image_count": 0,
+      "sha256": "b608c735edbb2fe3c5ae1d541214beaebae9c84fd3923ee0e8c7eae78c44ee1a",
+      "render": "rendered/panel_shared_legend_legend.png",
+      "render_sha256": "d6dacde77680453d97ddbc454dd5f171a277e5534408e3dc2b97900397bf7d37"
+    }
+  },
+  "drawing_entrypoint_sha256": "33056d50962a3fef33506b7b1432efa095452a91587bfb2fdbfcf3f9af508c8d",
+  "verification_entrypoint_sha256": "30587e1fe06e136c50d299d2b6ee30ecd8ccf89c8f3fd953b1a2995a1244536b",
+  "panel_scope": "exactly three species rows and one shared legend, PDF and PNG",
+  "visual_review": "Numeric/pixel/structure checks only. The release record separately documents manual inspection of actual rendered pages.",
+  "scope": "Frozen data redraw; no scientific analysis or raw-data inference was rerun."
+}

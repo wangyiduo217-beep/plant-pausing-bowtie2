@@ -1,0 +1,70 @@
+{
+  "figure": "Figure 3",
+  "paths_relative_to": "repository root",
+  "complete_artwork": "figure/preview/figure3/GROseq_species_rows_consensus_legend_artwork_183x190mm.pdf",
+  "entrypoint": "figure/plotting/figure3/plot_figure3.py",
+  "drawing_function": "draw",
+  "panels": [
+    {
+      "panel": "a",
+      "species": "arabidopsis",
+      "columns": [
+        "TSS-centred raw attribution means",
+        "TES-centred raw attribution means",
+        "concatenated motif instance counts"
+      ],
+      "array_prefixes": [
+        "a__arabidopsis",
+        "b__arabidopsis"
+      ],
+      "crop_top_bottom_mm": [
+        0,
+        53
+      ],
+      "shared_labels": "Column headings, axis titles and legends are shared in the complete artwork; row crops are contextual excerpts."
+    },
+    {
+      "panel": "b",
+      "species": "maize",
+      "columns": [
+        "TSS-centred raw attribution means",
+        "TES-centred raw attribution means",
+        "concatenated motif instance counts"
+      ],
+      "array_prefixes": [
+        "a__maize",
+        "b__maize"
+      ],
+      "crop_top_bottom_mm": [
+        53,
+        98
+      ],
+      "shared_labels": "Column headings, axis titles and legends are shared in the complete artwork; row crops are contextual excerpts."
+    },
+    {
+      "panel": "c",
+      "species": "wheat",
+      "columns": [
+        "TSS-centred raw attribution means",
+        "TES-centred raw attribution means",
+        "concatenated motif instance counts"
+      ],
+      "array_prefixes": [
+        "a__wheat",
+        "b__wheat"
+      ],
+      "crop_top_bottom_mm": [
+        98,
+        143
+      ],
+      "shared_labels": "Column headings, axis titles and legends are shared in the complete artwork; row crops are contextual excerpts."
+    }
+  ],
+  "inputs": [
+    "figure/data/figure3/plotting_arrays.npz",
+    "figure/data/figure3/plotting_bars.tsv",
+    "figure/data/figure3/plot_config.json",
+    "figure/data/figure3/motif_ppms.json"
+  ],
+  "filters": "All frozen series are retained. Raw positions -1000..1000 inclusive. Motif TSS[-1000,500) and TES[-500,1000), 50-bp bins; TES composite coordinate = relative + 1000; support >=30 before display crop."
+}

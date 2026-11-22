@@ -1,0 +1,52 @@
+{
+  "schema": "figure3_data_manifest_v1",
+  "paths_relative_to": "repository root",
+  "files": [
+    {
+      "path": "figure/data/figure3/consensus_legend.tsv",
+      "bytes": 1456,
+      "sha256": "72c8597f4b1c8486796a24cc53b06ba3d224895a86c9a545ee0e7415afc81e3f",
+      "role": "frozen original bytes"
+    },
+    {
+      "path": "figure/data/figure3/motif_ppms.json",
+      "bytes": 15799,
+      "sha256": "3b0a56379300db684a0622412dcef6775b59ceabd687170b6a93275968ee79bf",
+      "role": "lossless selected metadata fields"
+    },
+    {
+      "path": "figure/data/figure3/plot_config.json",
+      "bytes": 19008,
+      "sha256": "cbe3f1f8e1d34f74d0d168d56887f6d5ac8acd576df97848ccb74edf2185e89c",
+      "role": "lossless selected metadata fields"
+    },
+    {
+      "path": "figure/data/figure3/plotting_arrays.npz",
+      "bytes": 730314,
+      "sha256": "012cf59c2fb32dfb8e68da9567297482bc0c75d5a3334a26d20b4e8c96dfffe0",
+      "role": "frozen original bytes"
+    },
+    {
+      "path": "figure/data/figure3/plotting_bars.tsv",
+      "bytes": 35663,
+      "sha256": "50f0274c5e9a4069a5536048633dd7fa5b8e6d67e34c91ae6656403f9b24d27f",
+      "role": "frozen original bytes"
+    }
+  ],
+  "array_count": 70,
+  "bar_table_rows": 420,
+  "motifs": 7,
+  "conversion_sources": [
+    {
+      "source_file": "figure_verification.json",
+      "bytes": 163044,
+      "sha256": "8585646a6518cbb5975d9b8077180a0a3802ab4a82e4671fd1ae9a6ea61a25f7"
+    },
+    {
+      "source_file": "classification_v2.json",
+      "bytes": 210782,
+      "sha256": "2e0587c297ff799a4e558fad9fca82aa46b43410e5c499081ce0a596aa7a72fd"
+    }
+  ],
+  "scientific_reanalysis_performed": false
+}

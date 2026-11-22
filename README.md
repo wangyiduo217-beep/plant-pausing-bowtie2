@@ -37,8 +37,9 @@ study figure. See the [model methods](model/docs/publication-model.md) and
   plus/minus scores learned from experimental-consensus overlap targets.
 - **A runnable real DNA test:** 72 sequences, genomic coordinates, reference
   assembly identities and archived predictions for checking a new installation.
-- **Reproducible results:** Figures 1, 2, S1 and S2 with panel exports,
-  complete held-out evaluation inputs and documented reproduction commands.
+- **Reproducible results:** Figures 1, 2, 3, S1 and S2 with panel exports,
+  frozen evaluation and plotting inputs, and documented reproduction commands.
+  Figure 3 redraws nucleotide contributions and motif positions from summaries.
 - **Documented training:** source code, selected configurations, sample accessions,
   chromosome splits and methods for preparing labels, training and genome scanning.
 
@@ -176,6 +177,7 @@ individual-panel mapping. `figure/scripts/` contains data checks only.
 |---|---|---|---|
 | **Figure 1** | Workflow, model and evaluation, a–n | [figure1/](figure/plotting/figure1/README.md) | [figure1](figure/data/figure1/) |
 | **Figure 2** | Cross-species radar + tracks, a–f | [figure2/](figure/plotting/figure2/README.md) | [figure2](figure/data/figure2/) |
+| **Figure 3** | Raw nucleotide contributions and motif positions, species rows a–c | [figure3/](figure/plotting/figure3/README.md) | [figure3](figure/data/figure3/) |
 | **Figure S1** | Regional correlation and mean signal, a–f | [figureS1/](figure/plotting/figureS1/README.md) | [summary](figure/data/figureS1/) + [shared windows](figure/data/regional/) |
 | **Figure S2** | CPM deciles with grouped strands, a–c | [figureS2/](figure/plotting/figureS2/README.md) | [figureS2](figure/data/figureS2/) |
 
@@ -199,10 +201,24 @@ python figure/plotting/reproduce_all.py --font-dir "C:/Windows/Fonts"
 ```
 
 Use the directory containing your Arial fonts on other systems, and supply
-`--rscript` if needed. The command generates the four final layouts and their
+`--rscript` if needed. The command generates the five final layouts and their
 individual panels under **`figure/results/`**. It uses the supplied inputs
 without model inference or weight downloads. The original PDF filenames are
 preserved; the containing directory identifies the manuscript figure number.
+
+To redraw only Figure 3, without R:
+
+```bash
+python figure/plotting/reproduce_all.py --figures figure3 --font-dir "C:/Windows/Fonts"
+```
+
+Figure 3 is the selected **183 × 190 mm** artwork, with three species rows,
+48 unsmoothed contribution curves and an expanded consensus-sequence legend.
+Its right-hand bars count gene-anchor seqlet instances in 50-bp bins, grouped
+into five descriptive classes from seven motifs with minimum support 30.
+The package redraws frozen summaries; it does not rerun attribution, motif
+discovery, sequence classification or gene-level statistics. This gene-anchor
+cohort is distinct from the 193,508 evaluation windows listed above.
 
 The [figure methods](figure/docs/publication-figures.md) define all quantities:
 positive CPM windows are grouped into deciles independently by species and
@@ -254,7 +270,7 @@ weights, and runs the 72 real DNA examples. A first run downloads approximately
 **930 MB** of weights.
 
 Figure drawing is optional: add `--figures --figure-python /path/to/plotting/python`
-and `--font-dir /path/to/Arial/fonts` to also regenerate Figures 1, 2, S1 and S2.
+and `--font-dir /path/to/Arial/fonts` to also regenerate Figures 1, 2, 3, S1 and S2.
 The separate plotting interpreter avoids mixing the model validation lock with
 the final-figure dependencies. To draw figures only, use the plotting command
 above.

@@ -1,6 +1,6 @@
 # Installation and reproduction checks for GROPlant
 
-`check_installation.py` checks pretrained CPU inference and bundled figure inputs. Reproducing the four selected final figures is optional (`--figures`). Neither mode trains a model or processes original FASTQ/BAM collections. Use a fresh clone/archive and record its source revision.
+`check_installation.py` checks pretrained CPU inference and bundled figure inputs. Reproducing the five selected final figures is optional (`--figures`). Neither mode trains a model or processes original FASTQ/BAM collections. Use a fresh clone/archive and record its source revision.
 
 ## Model environment and default check
 
@@ -21,13 +21,13 @@ python -m pip check
 python check_installation.py --require-isolated-env
 ```
 
-The unchanged lock records the historical Python 3.10/Linux CPU environment, not the four final-figure workflows. The installation commands target Windows/Linux; historical acceptance does not claim native macOS validation.
+The unchanged lock records the historical Python 3.10/Linux CPU environment, not the final-figure workflows. The installation commands target Windows/Linux; historical acceptance does not claim native macOS validation.
 
 The default check requires no R, Cairo, Arial or PDF plotting packages. It stops at the first failed step:
 
 1. Dependency consistency (`pip check`) and model unit tests.
 2. Published file identities and consistency of all 193,508 test windows.
-3. Selected final input/reference identities, Figure 2 radar/track checks, Figure S1's 48 regional summaries, and Figure S2's 60 nonzero decile estimates and saved bootstrap intervals.
+3. Selected final input/reference identities (including Figure 3's frozen exports), Figure 2 radar/track checks, Figure S1's 48 regional summaries, and Figure S2's 60 nonzero decile estimates and saved bootstrap intervals. Figure 3 attribution, seqlet discovery and clustering are not rerun.
 4. Download or verify the three published checkpoints.
 5. Predict all 72 real DNA sequences (144 strand scores) on CPU and compare with historical answers.
 
@@ -43,13 +43,14 @@ Require exit code zero and `"passed": true` in `reproducibility/acceptance/summa
 | --- | --- | --- |
 | Figure 1 | Model/workflow, tracks, correlations and ROC/PR | `figure/plotting/figure1/` |
 | Figure 2 | Cross-species radar metrics and tracks | `figure/plotting/figure2/` |
+| Figure 3 | Nucleotide contributions and motif positions; expanded consensus legend | `figure/plotting/figure3/` |
 | Figure S1 | Regional signal and correlations | `figure/plotting/figureS1/` |
 | Figure S2 | CPM decile correlations, grouped strands | `figure/plotting/figureS2/` |
 
 Use a separate Python 3.12 plotting environment: `python3.12 -m venv .venv-figures` on Linux, or `py -3.12 -m venv .venv-figures` on Windows. Activate it, then install existing module requirements together:
 
 ```bash
-python -m pip install -r figure/plotting/figure1/requirements-source.txt -r figure/plotting/figure1/requirements-layout.txt -r figure/plotting/figureS1/requirements.txt -r figure/plotting/figureS2/requirements.txt
+python -m pip install -r figure/plotting/figure1/requirements-source.txt -r figure/plotting/figure1/requirements-layout.txt -r figure/plotting/figure3/requirements.txt -r figure/plotting/figureS1/requirements.txt -r figure/plotting/figureS2/requirements.txt
 python -m pip check
 ```
 
@@ -57,9 +58,9 @@ Do not apply the historical acceptance lock here: `pypdf==7.0.1` and `reportlab=
 
 Figure 2 requires R 4.2.1 or later with Cairo and standard R packages. In a shell supporting single quotes, check with `Rscript --vanilla -e 'stopifnot(capabilities("cairo"))'`. Supply `--rscript` when Rscript is not on PATH.
 
-All four final figures require licensed Arial. Provide `arial.ttf`, `arialbd.ttf`, `ariali.ttf` and `arialbi.ttf` via `--font-dir` or `GROSEQ_FONT_DIR`. Arial must also be installed and discoverable by R/Cairo: a Python font directory does not install fonts for R. Font binaries are not distributed. Final A4 checks reject font substitution.
+All five final figures require licensed Arial. Provide `arial.ttf`, `arialbd.ttf`, `ariali.ttf` and `arialbi.ttf` via `--font-dir` or `GROSEQ_FONT_DIR` (Figure 3 alone uses the first three). Arial must also be installed and discoverable by R/Cairo for Figure 2: a Python font directory does not install fonts for R. Font binaries are not distributed. Final PDF checks reject font substitution.
 
-## Reproduce only the four final figures
+## Reproduce the final figures without model inference
 
 From the plotting environment:
 
@@ -69,11 +70,19 @@ python figure/plotting/reproduce_all.py --rscript /absolute/path/to/Rscript --fo
 
 This entry performs no model download or inference. It can also be launched from another environment with `--python /absolute/path/to/plotting/python`. Inputs resolve from the script location, so launch from outside the repository is supported. `--dry-run` prints commands without execution or file creation.
 
-Figure 1 first redraws its numerical source tracks/scatters, then passes the generated source PDF to the assembler. Original vector assets remain authoritative for workflow/model panels; ROC/PR uses saved vertices. The runner then produces Figure 2 and its components, Figure S1, and Figure S2 and its components. Figure 2's rendered values are checked against input summaries. Builders perform their numerical/layout checks. The final check requires four nonempty, single-page A4 PDFs with extractable Arial text. Structural checks do not replace visual review or claim pixel equivalence.
+The default selects Figure 1, Figure 2, Figure 3, Figure S1 and Figure S2. To reproduce only Figure 3, without R/Cairo:
 
-Raw-input HiLearn ROC/PR recalculation remains available under `figure/plotting/figure1/roc_pr/plot_publication_roc_pr.py`, with additional HiLearn dependencies described there. It is not a fifth final-figure workflow and is not automatically run.
+```bash
+python figure/plotting/reproduce_all.py --figures figure3 --font-dir /absolute/path/to/Arial
+```
 
-## Model check plus all four figures
+`--figures` accepts one or more figure directory names. The report records only the requested figures as reproduced. Figure 3 reads 70 saved arrays, 420 position-count records, seven motif PPMs and plot configuration. It redraws 48 raw contribution curves and the support-30 motif distribution, preserving the selected 183 x 190 mm artwork and expanded legend. It does not re-estimate contributions, discover motifs or rerun gene-level statistics. See the [Figure 3 module](../figure/plotting/figure3/README.md) for its reproduction evidence and boundaries.
+
+Figure 1 first redraws its numerical source tracks/scatters, then passes the generated source PDF to the assembler. Original vector assets remain authoritative for workflow/model panels; ROC/PR uses saved vertices. The runner also produces Figure 2 and its components, Figure 3, Figure S1, and Figure S2 and its components when selected. Figure 2's rendered values are checked against input summaries. Builders perform their numerical/layout checks. The final check requires nonempty, single-page PDFs with extractable Arial text and the correct figure-specific dimensions: 183 x 190 mm for Figure 3 and A4 for the other four selected reference layouts. Structural checks do not replace visual review or claim pixel equivalence.
+
+Raw-input HiLearn ROC/PR recalculation remains available under `figure/plotting/figure1/roc_pr/plot_publication_roc_pr.py`, with additional HiLearn dependencies described there. It is a separate analysis and is not automatically run.
+
+## Model check plus all five figures
 
 From the model environment, select the plotting interpreter:
 
@@ -93,6 +102,7 @@ The combined summary embeds the figure report only after all steps succeed. Mode
 | Predictions and per-species checks | `model/results/pretrained_example/` |
 | Figure 1 and regenerated source panels | `figure/results/figure1/` |
 | Figure 2 and components | `figure/results/figure2/` |
+| Figure 3 and row panels | `figure/results/figure3/` |
 | Figure S1 and components | `figure/results/figureS1/` |
 | Figure S2 and components | `figure/results/figureS2/` |
 | Standalone figure logs/summary | `figure/results/reproduction_validation/` |
@@ -101,4 +111,4 @@ The combined summary embeds the figure report only after all steps succeed. Mode
 
 The figure runner accepts `--output-dir` and `--report-dir`. The model checker accepts `--output-dir` for its acceptance logs.
 
-The [v0.4.0 release](https://github.com/wangyiduo217-beep/plant-pausing-bowtie2/releases/tag/groplant-v0.4.0-20261112) and [v0.3.3 release](https://github.com/wangyiduo217-beep/plant-pausing-bowtie2/releases/tag/groplant-v0.3.3-20261112) preserve historical installation/download/inference evidence for their exact revisions. They do not certify this later four-figure runner or its separate plotting environment. Current-run logs establish which checks actually ran on the current source.
+The [v0.4.0 release](https://github.com/wangyiduo217-beep/plant-pausing-bowtie2/releases/tag/groplant-v0.4.0-20261112) and [v0.3.3 release](https://github.com/wangyiduo217-beep/plant-pausing-bowtie2/releases/tag/groplant-v0.3.3-20261112) preserve historical installation/download/inference evidence for their exact revisions. They do not certify this later figure runner or its separate plotting environment. Current-run logs establish which checks actually ran on the current source. The Figure 3 addition preserves the previous four modules and records Figure 3 reproduction separately; it does not imply a new run of all historical model checks.

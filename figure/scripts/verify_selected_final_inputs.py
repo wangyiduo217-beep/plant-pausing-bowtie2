@@ -1,4 +1,4 @@
-"""Check exact input/reference bytes for the three selected final layouts."""
+"""Check exact input/reference bytes for the selected final figures."""
 from pathlib import Path
 import hashlib,json
 

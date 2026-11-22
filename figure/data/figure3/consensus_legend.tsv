@@ -1,0 +1,8 @@
+class_id	class_label	plotted_color	catalogue_id	species	consensus_5prime_to_3prime_original	width_bp	n_seqlets	reverse_complemented_for_grouping	consensus_method	interpretation
+C1	A/T-rich	#0072B2	At-M1	arabidopsis	AACAAAACAAAAAA	14	122	False	position-wise argmax of original PPM in A,C,G,T channel order	Consensus is not an exact sequence shared by every seqlet
+C1	A/T-rich	#0072B2	Zm-M2	maize	TTTTTTTTTTTTTT	14	38	True	position-wise argmax of original PPM in A,C,G,T channel order	Consensus is not an exact sequence shared by every seqlet
+C2	ACATCA / A-rich	#E69F00	At-M2	arabidopsis	ACATCAGAAACAAA	14	59	False	position-wise argmax of original PPM in A,C,G,T channel order	Consensus is not an exact sequence shared by every seqlet
+C3	CT-rich	#CC3377	At-M3	arabidopsis	TCTCCTTCTTTTTC	14	30	False	position-wise argmax of original PPM in A,C,G,T channel order	Consensus is not an exact sequence shared by every seqlet
+C4	CTGTA-core	#009E73	Zm-M1	maize	CTTTTTACTGTAGC	14	40	False	position-wise argmax of original PPM in A,C,G,T channel order	Consensus is not an exact sequence shared by every seqlet
+C5	G/C-rich	#882255	Zm-M3	maize	GGGGGGGGGGGGGG	14	30	False	position-wise argmax of original PPM in A,C,G,T channel order	Consensus is not an exact sequence shared by every seqlet
+C5	G/C-rich	#882255	Ta-M1	wheat	GGGGGAGAGGAGGG	14	30	False	position-wise argmax of original PPM in A,C,G,T channel order	Consensus is not an exact sequence shared by every seqlet

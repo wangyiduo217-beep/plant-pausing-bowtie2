@@ -1,6 +1,6 @@
-# Definitions for Figures 1, 2, S1 and S2
+# Definitions for Figures 1, 2, 3, S1 and S2
 
-All primary figures refer to repeat-retained `strand_seiplant_v1`, with 14 Arabidopsis, **5 wheat**, and 3 maize SRX libraries. The complete formal held-out test windows contain 45,066 / 98,656 / 49,786 records. The two prediction columns always retain genomic plus/minus order.
+All primary figures refer to repeat-retained `strand_seiplant_v1`, with 14 Arabidopsis, **5 wheat**, and 3 maize SRX libraries. The complete formal held-out evaluation windows contain 45,066 / 98,656 / 49,786 records. The two prediction columns always retain genomic plus/minus order. Figure 3 uses a separately constructed gene-anchor cohort on the held-out chromosomes; its gene and seqlet counts are not counts of these evaluation windows.
 
 The experimental libraries also supplied training labels. Figures 1, S1 and S2 evaluate each species' own model on held-out genomic windows/chromosomes; this is not independent-library validation. Figure 2 additionally evaluates cross-species model transfer; see its [methods and input definitions](../plotting/figure2/README.md).
 
@@ -36,7 +36,7 @@ The ROC chance reference is the grey diagonal. The native HiLearn PR diagonal op
 
 ## Runtime and fonts
 
-Figure 2 requires standard R and Cairo; Figures 1, S1 and S2 use their documented Python environments. Arial is required for the selected typography. The Python ROC/PR dependencies are in `figure/requirements.txt`; `--font-family` and `--font-file` allow an installed font choice. Fonts are not redistributed. The actual family is written in the reproduction record. Default ordinary text is 7 pt and panel letters are 8 pt. PDF/SVG exports preserve editable vector elements; inspect the regenerated output at its final publication size.
+Figure 2 requires standard R and Cairo; Figures 1, 3, S1 and S2 use their documented Python environments. Arial is required for the selected typography. The Python ROC/PR dependencies are in `figure/requirements.txt`; `--font-family` and `--font-file` allow an installed font choice for that module. Fonts are not redistributed. The actual family is written in the reproduction record. Typography follows each selected source figure; Figure 3 retains its 183 × 190 mm artwork rather than an A4 page. PDF/SVG exports preserve editable vector elements; inspect the regenerated output at its final publication size.
 
 ## CPM deciles
 
@@ -56,3 +56,95 @@ The grouped layout keeps strands separate; Q1 in opposite strands need not
 cover the same absolute CPM interval. Bootstrap intervals describe uncertainty
 conditional on the fixed model/test population, not biological replicates or
 training/library-selection uncertainty. Range restriction affects within-group r.
+
+## Figure 3: nucleotide contributions and motif positions
+
+[Figure 3](../plotting/figure3/README.md) contains three species rows:
+a, Arabidopsis; b, maize; c, wheat. The supplied summaries contain 48 raw
+contribution curves, 70 stored arrays in total and 420 original motif-bin
+records. Reproduction redraws these frozen inputs and their recorded classes;
+it does not rerun model inference, attribution, motif discovery, class assignment
+or gene-level statistics.
+
+### Gene-anchor cohort and contribution means
+
+The source analysis used protein-coding gene features on held-out chromosomes
+3 (Arabidopsis), 6 (maize) and 3A/3B/3D (wheat). TSS and TES are the annotated
+gene start and end in transcriptional orientation; TES is not an experimentally
+measured termination site. Each anchor cohort required a same-strand final
+experimental peak overlapping the anchor ±2-kb search region. TSS and TES
+were selected separately, without filtering on prediction correctness.
+Their cohort sizes are 4,134/4,140, 1,792/1,795 and 4,496/4,821, respectively.
+These regions were held out during model training and selection, but their use
+for motif discovery does not constitute independent validation of those motifs.
+
+Frozen contributions came from Captum DeepLIFT Rescale to the matching-strand
+pre-sigmoid logit, averaged over 25 dinucleotide-shuffled references under strict
+FP32. Each intact model input was 1,024 bp, with its central 128 bp assigned to
+the displayed profile. Gene-internal half-length and valid-DNA constraints were
+retained; unavailable positions were not replaced with zeros. Negative-strand
+genes were oriented by reverse complementation without reversing contribution
+signs. For each base and position, the positive part and negative part were
+summed separately and divided by the same count of all valid genes, n(x),
+including genes with a zero contribution for that base/sign. The denominator
+is not restricted to genes carrying that base or that sign. N denotes the
+selected cohort. The curves span ±1,000 bp and are unsmoothed.
+
+### Seqlets, motif support and plotted counts
+
+Discovery used a 21-bp core plus 5-bp flanks, a target seqlet FDR of 0.01 and
+modiscolite 2.5.2. The selected display uses minimum final support 30; support
+counts the complete motif membership before display cropping, not genes,
+biological replicates or a minimum count in each bin. Support 30 was selected
+after exploratory 20/30/40 comparisons; the frozen support-60 baseline was
+retained. The target seqlet FDR is not a final motif-significance p value.
+
+The positions are the original 31-bp candidate centers, not the centers of the
+subsequently aligned 14-bp motifs. Within a motif, mappings are deduplicated by
+model, chromosome, strand head, physical center, gene and anchor. One physical
+member can still map to several eligible gene anchors. Each mapped instance
+contributes once to its 50-bp bin. The TSS segment [−1,000, 500) and TES segment
+[−500, 1,000) are concatenated for display, not joined into a continuous gene
+body. Cropping affects display only; it does not repeat discovery.
+
+| Species | Source motifs | Physical motif members | Displayed TSS instances | Displayed TES instances | Total displayed instances |
+|---|---:|---:|---:|---:|---:|
+| Arabidopsis | 3 | 211 | 63 | 96 | 159 |
+| Maize | 3 | 108 | 25 | 44 | 69 |
+| Wheat | 1 | 30 | 20 | 8 | 28 |
+
+The stacked bars show raw gene-anchor instances, not genomic motif-scan hits,
+contribution amplitudes, independent genes or opportunity-normalized rates.
+Different cohort sizes and observable sequence opportunities preclude treating
+raw count differences as differences in species-wide motif density. All seven
+retained motifs have positive contributions; this sign is not genomic strand.
+
+### Descriptive classes and consensus sequences
+
+The seven source motifs form five exploratory sequence-similarity classes.
+Eligible ungapped forward/reverse-complement alignments have at least 10 bp
+overlap and cover at least 75% of each motif's self-information. The best eligible
+flattened-PPM Pearson correlation must reach 0.80, with complete-link grouping.
+These are project-specific descriptive rules chosen after inspecting results,
+not significance thresholds or a recovery of the original DeepCRE grouping
+parameters. The five classes are not a cut of the separate Smith–Waterman
+background tree.
+
+| Class | Source motifs and original-orientation 5′→3′ consensus |
+|---|---|
+| C1, A/T-rich | At-M1: `AACAAAACAAAAAA`; Zm-M2: `TTTTTTTTTTTTTT` |
+| C2, ACATCA / A-rich | At-M2: `ACATCAGAAACAAA` |
+| C3, CT-rich | At-M3: `TCTCCTTCTTTTTC` |
+| C4, CTGTA-core | Zm-M1: `CTTTTTACTGTAGC` |
+| C5, G/C-rich | Zm-M3: `GGGGGGGGGGGGGG`; Ta-M1: `GGGGGAGAGGAGGG` |
+
+Each 14-bp consensus takes the highest-probability base at each PPM position;
+it is not an exact sequence shared by every member. Zm-M2 was reverse-complemented
+for grouping with At-M1 but retains its original poly-T orientation in the
+legend. C1 and C5 each contain two distinct motifs. The frozen class labels do
+not establish TF identity, evolutionary homology or shared function; several
+patterns are low complexity. The display is informed by
+[DeepCRE Figure 3](https://www.nature.com/articles/s41467-024-47744-0/figures/3),
+but its model, cohort, discovery and explicitly recorded 50-bp counting rules
+are project-specific. The original paper's exact Figure 3b bin and coordinate
+conventions have not been established, so raw heights are not directly matched.
