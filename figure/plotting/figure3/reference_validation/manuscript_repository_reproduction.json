@@ -1,0 +1,15 @@
+{
+  "schema": "figure3_manuscript_reproduction_v1",
+  "completed_utc": "2026-11-27T02:41:30.418103+00:00",
+  "status": "passed",
+  "DOCX_payloads_equal": 17,
+  "paragraphs_equal": 53,
+  "TXT_byte_identical": true,
+  "DOCX_byte_identical": true,
+  "DOCX_sha256": "a97a1a695d2ac0971c9733eb2f4f67f37ff0c02ffbf0cab93f1f21b0bc61f287",
+  "source_DOCX_sha256": "a97a1a695d2ac0971c9733eb2f4f67f37ff0c02ffbf0cab93f1f21b0bc61f287",
+  "scientific_computation_performed": false,
+  "author_approval": "pending",
+  "new_visual_render_performed": false,
+  "layout_basis": "All rebuilt XML/style/asset ZIP payloads equal the already rendered eight-page selected DOCX."
+}

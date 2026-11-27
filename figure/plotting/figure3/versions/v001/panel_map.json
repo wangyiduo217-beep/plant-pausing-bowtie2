@@ -1,0 +1,37 @@
+{
+  "figure": "Figure 3",
+  "selected_pages": 2,
+  "page1": {
+    "size_mm": [
+      183,
+      170
+    ],
+    "panels": {
+      "a": "Arabidopsis TSS/TES curves and raw motif instances",
+      "b": "Maize TSS/TES curves and raw motif instances",
+      "c": "Wheat TSS/TES curves and raw motif instances",
+      "d": "Frozen seven-leaf SW/ALLR distance-profile tree",
+      "e": "Seven complete original-orientation motif logos and consensus strings"
+    }
+  },
+  "page2": {
+    "size_mm": [
+      183,
+      170
+    ],
+    "panels": {
+      "a": "At-M1: query plus all seven references",
+      "b": "At-M3: query plus all four references",
+      "c": "Zm-M2: query plus all eleven references"
+    }
+  },
+  "numeric_inputs": [
+    "figure/data/figure3/aligned_motifs.json",
+    "figure/data/figure3/classification.json",
+    "figure/data/figure3/consensus_legend.tsv",
+    "figure/data/figure3/plot_config.json",
+    "figure/data/figure3/plotting_arrays.npz",
+    "figure/data/figure3/plotting_bars.tsv"
+  ],
+  "panel_letters": "Retained exactly from selected PDF; letter sequences restart on page 2. No renumbering during publication."
+}

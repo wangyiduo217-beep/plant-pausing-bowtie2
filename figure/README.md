@@ -9,7 +9,7 @@ The manuscript figure number is also the directory name under `plotting/`,
 |---|---|---|---|---|
 | **Figure 1** | Workflow, model, genomic tracks, scatter and ROC/PR; a–n | [figure1/](plotting/figure1/README.md) | [figure1/](data/figure1/) | [A4 PDF](preview/figure1/GROseq_combined_v2_A4.pdf) |
 | **Figure 2** | Cross-species radar and genomic tracks; a–f | [figure2/](plotting/figure2/README.md) | [figure2/](data/figure2/) | [A4 PDF](preview/figure2/GROseq_radar_tracks_with_legend_A4.pdf) |
-| **Figure 3** | Contributions, motif tree and all JASPAR alignments; two A4 pages | [figure3/](plotting/figure3/README.md) | [figure3/](data/figure3/) | [Two-page A4 PDF](preview/figure3/GROseq_primary_integrated_two_pages_A4.pdf) |
+| **Figure 3** | Support-60: 111 motifs, 494 JASPAR pairs; overview and complete appendices | [figure3/](plotting/figure3/README.md) | [figure3/](data/figure3/) | [Two-page overview](preview/figure3/TSS_TES_Arial_readability_two_pages_A4.pdf) · [All 149 pages](preview/figure3/README.md) |
 | **Figure S1** | Regional correlation and mean experimental signal; a–f | [figureS1/](plotting/figureS1/README.md) | [summary](data/figureS1/) + [shared windows](data/regional/) | [A4 PDF](preview/figureS1/region_signal_six_panels_A4.pdf) |
 | **Figure S2** | CPM deciles with separately estimated strands; a–c | [figureS2/](plotting/figureS2/README.md) | [figureS2/](data/figureS2/) | [A4 PDF](preview/figureS2/reference/GROseq_CPM_deciles_grouped_strands_A4.pdf) |
 
@@ -44,14 +44,9 @@ held-out test windows. Figure 3 instead uses a gene-anchor cohort on the same
 held-out chromosomes, selected by nearby same-strand experimental peaks.
 Plotting does not need model weights, FASTQ/BAM files, a genome FASTA or a GPU.
 
-Figure 3 contains 48 raw contribution curves (70 stored arrays in total) and
-420 original motif-bin records. Its seven support-30 motifs are grouped into
-five descriptive sequence classes, plus the frozen background tree and all 22 JASPAR pairs (14 unique references). The displayed bars contain 159 / 69 / 28
-gene-anchor instances for Arabidopsis / maize / wheat. These are raw counts,
-not normalized rates or genome-wide motif-scan hits. The package reproduces
-the frozen summaries and figure, without rebuilding gene-level statistics or
-rerunning attribution, motif discovery or class assignment. See the
-[quantity definitions and limits](docs/publication-figures.md#figure-3-nucleotide-contributions-and-motif-positions).
+Figure 3 contains 48 unsmoothed contribution curves, six signed positional count summaries, 111 original-orientation motif profiles and a frozen similarity tree. The support-60 catalogue has 73,869 supporting seqlets. Its database comparison retains all 494 qualifying pairs (q <0.05 and overlap >=6 bp), involving 25 matched queries and 117 distinct reference profiles. The two-page overview shows six representative pairs; the companion 16- and 124-page books preserve the complete results. All 149 full-page previews are included. The 111 motifs form 68 descriptive sequence-similarity classes using the documented complete-link long-overlap PPM Pearson rule. Positional bars use shared class colours across species and contribution signs. The main view shows the 12 classes with the most displayed gene-anchor instances (33,230/60,328; 55.1%); grey Other sums the remaining 56 separate classes. This display selection is not a significance or biological-importance ranking. A full-width positional sheet, a six-page atlas containing every class, and complete membership/count tables accompany the main view. These descriptive classes do not establish TF families or shared regulatory function.
+
+The bars count initial-seqlet-centre–gene-anchor instances in 50-bp bins. The negative half mirrors counts for negative model contributions; these are raw counts, not negative counts, DNA strand, normalized rates or ordinary genome-wide PWM-scan hits. Motif logos summarize sequence probabilities in bits. Drawing does not repeat attribution, seqlet extraction, TF-MoDISco motif discovery, gene mapping or Tomtom. The separately recorded descriptive PPM classification is distinct from motif discovery and from the saved similarity tree. See the [quantity definitions](docs/publication-figures.md#figure-3-nucleotide-contributions-and-motif-positions) and [preserved v001](preview/figure3/versions/v001/README.md).
 
 ## Reproduce
 
@@ -71,7 +66,7 @@ in each module README. Generated files go to `figure/results/`, leaving the
 versioned inputs and original previews unchanged.
 
 For Figure 3 alone, use `--figures figure3`; this selection does not require R.
-Figure 3 uses a selected two-page A4 PDF and two 183 x 170 mm vector artwork pages; the other four complete figures retain their A4 layouts.
+Figure 3 writes five A4 PDFs with 2, 16, 124, 1 and 6 pages (149 pages total). The other four complete figures retain their selected A4 layouts.
 
 ## Check the data
 

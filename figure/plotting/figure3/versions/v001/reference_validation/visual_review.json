@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "actual_reference_four_page_review_passed": true,
+  "root_independent_reference_visual_review_passed": true,
+  "relocated_pdf_pages_pixel_identical_to_reviewed_references": 4,
+  "render_dpi": 180,
+  "standalone_300dpi_PNGs_pixel_identical": 2,
+  "original_visual_review_sha256": "5a6b454a2ff4b79d47289ae7d7a5b8fe0c5627367a8236e344ade946c3cc39ad",
+  "original_independent_numeric_review_sha256": "9df8e3da266664419c299f01d8213c6899b2a9dd57392d5b6d87c60cc751a72d",
+  "review_scope": "Original selected four actual PDF pages were visually inspected; all four relocated actual PDF renderings are pixel-identical. No scientific or layout change during repository migration."
+}

@@ -67,6 +67,8 @@ def main():
     parser.add_argument('--rscript', default='Rscript', help='Rscript executable; R with Cairo is required for Figure 2')
     parser.add_argument('--font-dir', type=Path, default=Path(os.environ.get('GROSEQ_FONT_DIR', 'C:/Windows/Fonts')),
                         help='Licensed Arial TTF directory; Arial must also be installed for R/Cairo')
+    parser.add_argument('--pdftoppm', default=os.environ.get('PDFTOPPM','pdftoppm'),
+                        help='Poppler pdftoppm executable for complete Figure 3 preview and pixel checks')
     parser.add_argument('--output-dir', type=Path, help='Parent directory for the selected figures; default figure/results')
     parser.add_argument('--report-dir', type=Path, help='Default: <output-dir>/reproduction_validation')
     parser.add_argument('--dry-run', action='store_true', help='Print commands without executing or creating files')
@@ -86,15 +88,18 @@ def main():
     documents = dict(
         figure1=(out1/'GROseq_combined_v2_A4.pdf',[210,297]),
         figure2=(out2/'figures/GROseq_radar_tracks_with_legend_A4.pdf',[210,297]),
-        figure3=(out3/'GROseq_primary_integrated_two_pages_A4.pdf',[210,297]),
+        figure3=(out3/'TSS_TES_Arial_readability_two_pages_A4.pdf',[210,297]),
         figureS1=(outs1/'region_signal_six_panels_A4.pdf',[210,297]),
         figureS2=(outs2/'GROseq_CPM_deciles_grouped_strands_A4.pdf',[210,297]))
     pdf_specs = [dict(figure=name,path=str(documents[name][0]),page_mm=documents[name][1],pages=2 if name=='figure3' else 1) for name in selected]
     if 'figure3' in selected:
-        pdf_specs += [dict(figure='figure3',path=str(out3/f'GROseq_primary_integrated_page{i}_artwork_183x170mm.pdf'),page_mm=[183,170],pages=1) for i in [1,2]]
-    packages = ['numpy','matplotlib','Pillow','pypdf','reportlab']
+        pdf_specs += [dict(figure='figure3',path=str(out3/name),page_mm=[210,297],pages=pages) for name,pages in [('TSS_TES_full_tree_and_all_logos_Arial_A4.pdf',16),('GROseq_JASPAR_all_significant_pairs.pdf',124),('motif_sequence_class_positions_A4.pdf',1),('all68_sequence_class_positions_A4.pdf',6)]]
+    packages = ['numpy','matplotlib','Pillow','pypdf']
+    if 'figure3' in selected:
+        packages += ['scipy']
     if any(name != 'figure3' for name in selected):
-        packages += ['scipy','pdfplumber','PyMuPDF']
+        packages += ['reportlab','scipy','pdfplumber','PyMuPDF']
+    packages = list(dict.fromkeys(packages))
     commands = [
         ('figure_environment', [python,'-c',ENVIRONMENT_PROBE,json.dumps(packages)]),
         ('figure_dependency_consistency', [python,'-m','pip','check']),
@@ -115,7 +120,10 @@ def main():
                                     '--rendered-dir',str(out2),'--report',str(report_dir/'figure2_values.json')]),
       ],
       'figure3': [
-        ('figure3_two_page_integrated', [python,str(plotting/'figure3/plot_figure3.py'),'--output',str(out3)]+font_args),
+        ('figure3_complete_vector_books', [python,str(plotting/'figure3/plot_figure3.py'),
+                                          '--output',str(out3),'--skip-previews']+font_args),
+        ('figure3_numeric_all_pages_and_pixels', [python,str(plotting/'figure3/verify_figure3.py'),
+                                                '--results',str(out3),'--pdftoppm',args.pdftoppm]),
       ],
       'figureS1': [
         ('figureS1_regional', [python,str(plotting/'figureS1/build_region_signal.py'),'--output-dir',str(outs1)]+font_args),
@@ -129,8 +137,6 @@ def main():
         commands.extend(per_figure[name])
     if any(name!='figure3' for name in selected):
         commands.append(('final_PDF_structure', [python,'-c',PDF_CHECK,json.dumps([x for x in pdf_specs if x['figure']!='figure3'])]))
-    if 'figure3' in selected:
-        commands.append(('figure3_PDF_structure', [python,'-c',PDF_CHECK_FIGURE3,json.dumps([x for x in pdf_specs if x['figure']=='figure3']),str(plotting/'figure3')]))
     if args.dry_run:
         print(json.dumps([{'name':name,'command':command} for name,command in commands],indent=2))
         return 0
@@ -167,7 +173,7 @@ def main():
         if result.returncode:
             print('FAIL: '+name+'; see '+str(log),file=sys.stderr)
             return result.returncode
-        if name in ('figure_environment','final_PDF_structure','figure3_PDF_structure'):
+        if name in ('figure_environment','final_PDF_structure'):
             payloads = [line.removeprefix('__GROSEQ_REPORT__') for line in result.stdout.splitlines()
                         if line.startswith('__GROSEQ_REPORT__')]
             if len(payloads) != 1:
@@ -177,6 +183,14 @@ def main():
                 return 1
             report[name] = json.loads(payloads[0])
         print('PASS: '+name,flush=True)
+    if 'figure3' in selected:
+        checked = json.loads((out3/'reproduction_validation.json').read_text(encoding='utf-8'))
+        assert checked['passed'] and checked['all_pages_pixel_identical'] and checked['total_pages']==149
+        assert [d['generated']['pages'] for d in checked['documents']] == [2,16,124,1,6]
+        report['figure3_complete_validation'] = dict(
+            report=str(out3/'reproduction_validation.json'),
+            pages=[2,16,124,1,6], total_pages=149, all_pages_pixel_identical=True,
+            scope='Frozen numerical inputs and 68 descriptive PPM display classes, all vector PDF pages/fonts and same-renderer pixel comparison; no new attribution, seqlet extraction, TF-MoDISco motif discovery or Tomtom.')
     report['seconds'] = round(time.monotonic()-started_all,3)
     report['passed'] = True
     save()

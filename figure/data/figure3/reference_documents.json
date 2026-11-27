@@ -1,0 +1,60 @@
+{
+  "paths_relative_to": "repository root",
+  "documents": [
+    {
+      "role": "overview",
+      "file": "figure/preview/figure3/TSS_TES_Arial_readability_two_pages_A4.pdf",
+      "bytes": 1150475,
+      "pages": 2,
+      "page_mm": [
+        210,
+        297
+      ],
+      "sha256": "4d72e64518bcd95ddadedc70d57aa809ce322a91742f3d24f82c8a4b33cdfeea"
+    },
+    {
+      "role": "tree_and_logos",
+      "file": "figure/preview/figure3/TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "bytes": 1925227,
+      "pages": 16,
+      "page_mm": [
+        210,
+        297
+      ],
+      "sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "file": "figure/preview/figure3/GROseq_JASPAR_all_significant_pairs.pdf",
+      "bytes": 15227929,
+      "pages": 124,
+      "page_mm": [
+        210,
+        297
+      ],
+      "sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f"
+    },
+    {
+      "role": "class_positions",
+      "file": "figure/preview/figure3/motif_sequence_class_positions_A4.pdf",
+      "bytes": 95305,
+      "pages": 1,
+      "page_mm": [
+        210,
+        297
+      ],
+      "sha256": "fce92124fceb0a9dd29de50b7652ae2801ef6704b6d959e415ccac2c5b797c3d"
+    },
+    {
+      "role": "all_sequence_classes",
+      "file": "figure/preview/figure3/all68_sequence_class_positions_A4.pdf",
+      "bytes": 189656,
+      "pages": 6,
+      "page_mm": [
+        210,
+        297
+      ],
+      "sha256": "c3ac964391b4abef1d871c59095dc54afde87e8c8c4e3630cc4a9e290a99489d"
+    }
+  ]
+}

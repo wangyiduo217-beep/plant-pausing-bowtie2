@@ -1,0 +1,658 @@
+{
+  "schema": "shared_sequence_class_colour_LUT_v1",
+  "status": "root_selected_top12_palette_and_stable_complete68_LUT",
+  "same_class_same_colour_across_species_and_signs": true,
+  "classes": [
+    {
+      "class_id": "SC01",
+      "main_top12": true,
+      "rank": 4,
+      "representative_id": "Ta-P12",
+      "representative_sequence_display": "AACAGCAACAGCAA",
+      "hex": "#117733"
+    },
+    {
+      "class_id": "SC02",
+      "main_top12": true,
+      "rank": 5,
+      "representative_id": "At-P2",
+      "representative_sequence_display": "AAAAAAACAAAAAA",
+      "hex": "#999933"
+    },
+    {
+      "class_id": "SC03",
+      "main_top12": true,
+      "rank": 6,
+      "representative_id": "At-P3",
+      "representative_sequence_display": "ATCAGCAGCTGCAA",
+      "hex": "#DDCC77"
+    },
+    {
+      "class_id": "SC04",
+      "main_top12": false,
+      "rank": 17,
+      "representative_id": "At-P4",
+      "representative_sequence_display": "GAATCACCGGAGAC",
+      "hex": "#C24A4A"
+    },
+    {
+      "class_id": "SC05",
+      "main_top12": true,
+      "rank": 9,
+      "representative_id": "At-P5",
+      "representative_sequence_display": "AGAAGAAGAAGAAG",
+      "hex": "#AA4499"
+    },
+    {
+      "class_id": "SC06",
+      "main_top12": false,
+      "rank": 13,
+      "representative_id": "At-P6",
+      "representative_sequence_display": "AAAAAAACAGAAAA",
+      "hex": "#32C25C"
+    },
+    {
+      "class_id": "SC07",
+      "main_top12": true,
+      "rank": 11,
+      "representative_id": "At-P9",
+      "representative_sequence_display": "AGAGAGAGAGAGAG",
+      "hex": "#EE7733"
+    },
+    {
+      "class_id": "SC08",
+      "main_top12": false,
+      "rank": 33,
+      "representative_id": "At-P11",
+      "representative_sequence_display": "GAAGAGAGAGAAGA",
+      "hex": "#7C1BC2"
+    },
+    {
+      "class_id": "SC09",
+      "main_top12": false,
+      "rank": 51,
+      "representative_id": "At-P12",
+      "representative_sequence_display": "AAAAACAGAGAAAA",
+      "hex": "#DBCA53"
+    },
+    {
+      "class_id": "SC10",
+      "main_top12": false,
+      "rank": 55,
+      "representative_id": "At-P13",
+      "representative_sequence_display": "CAGAGCTGCAACAG",
+      "hex": "#39C0DB"
+    },
+    {
+      "class_id": "SC11",
+      "main_top12": false,
+      "rank": 26,
+      "representative_id": "At-P15",
+      "representative_sequence_display": "GAGGAGGAGGAGGA",
+      "hex": "#DB1F85"
+    },
+    {
+      "class_id": "SC12",
+      "main_top12": false,
+      "rank": 14,
+      "representative_id": "At-N1",
+      "representative_sequence_display": "AATTTTTTTGGGTG",
+      "hex": "#80F05B"
+    },
+    {
+      "class_id": "SC13",
+      "main_top12": true,
+      "rank": 2,
+      "representative_id": "Zm-P1",
+      "representative_sequence_display": "AAAAAAAAAAAACA",
+      "hex": "#88CCEE"
+    },
+    {
+      "class_id": "SC14",
+      "main_top12": false,
+      "rank": 18,
+      "representative_id": "At-N3",
+      "representative_sequence_display": "GGTGATGATGGTGA",
+      "hex": "#463EF0"
+    },
+    {
+      "class_id": "SC15",
+      "main_top12": false,
+      "rank": 40,
+      "representative_id": "At-N4",
+      "representative_sequence_display": "TAAAATATATTATA",
+      "hex": "#F06622"
+    },
+    {
+      "class_id": "SC16",
+      "main_top12": false,
+      "rank": 30,
+      "representative_id": "At-N5",
+      "representative_sequence_display": "ATGTGGTCGAGCAA",
+      "hex": "#4AC295"
+    },
+    {
+      "class_id": "SC17",
+      "main_top12": false,
+      "rank": 46,
+      "representative_id": "At-N6",
+      "representative_sequence_display": "ATTTGGTCGACTAC",
+      "hex": "#B632C2"
+    },
+    {
+      "class_id": "SC18",
+      "main_top12": false,
+      "rank": 44,
+      "representative_id": "At-N7",
+      "representative_sequence_display": "ATATATATATATAT",
+      "hex": "#9FC21B"
+    },
+    {
+      "class_id": "SC19",
+      "main_top12": false,
+      "rank": 50,
+      "representative_id": "At-N9",
+      "representative_sequence_display": "TAGAGCGCCCAACA",
+      "hex": "#5397DB"
+    },
+    {
+      "class_id": "SC20",
+      "main_top12": false,
+      "rank": 53,
+      "representative_id": "At-N10",
+      "representative_sequence_display": "GTGGTGGAGGCCAA",
+      "hex": "#DB395B"
+    },
+    {
+      "class_id": "SC21",
+      "main_top12": false,
+      "rank": 59,
+      "representative_id": "At-N11",
+      "representative_sequence_display": "GAGCCCCACCATAA",
+      "hex": "#1FDB2F"
+    },
+    {
+      "class_id": "SC22",
+      "main_top12": false,
+      "rank": 60,
+      "representative_id": "At-N12",
+      "representative_sequence_display": "TTGCTCGCCAACAA",
+      "hex": "#935BF0"
+    },
+    {
+      "class_id": "SC23",
+      "main_top12": false,
+      "rank": 62,
+      "representative_id": "At-N14",
+      "representative_sequence_display": "ATTAGGTCGATCGA",
+      "hex": "#F0B53E"
+    },
+    {
+      "class_id": "SC24",
+      "main_top12": true,
+      "rank": 1,
+      "representative_id": "Zm-P2",
+      "representative_sequence_display": "TTTACAGCAAAAAA",
+      "hex": "#332288"
+    },
+    {
+      "class_id": "SC25",
+      "main_top12": true,
+      "rank": 12,
+      "representative_id": "Zm-P4",
+      "representative_sequence_display": "CGCCTCCGCCTCCG",
+      "hex": "#EE3377"
+    },
+    {
+      "class_id": "SC26",
+      "main_top12": false,
+      "rank": 32,
+      "representative_id": "Zm-P5",
+      "representative_sequence_display": "ACGACGTTGACGAC",
+      "hex": "#22F0E8"
+    },
+    {
+      "class_id": "SC27",
+      "main_top12": true,
+      "rank": 3,
+      "representative_id": "Ta-P2",
+      "representative_sequence_display": "ACCACCAGCAGCAG",
+      "hex": "#44AA99"
+    },
+    {
+      "class_id": "SC28",
+      "main_top12": false,
+      "rank": 38,
+      "representative_id": "Zm-P7",
+      "representative_sequence_display": "GACGACAAGGACGA",
+      "hex": "#C24AA3"
+    },
+    {
+      "class_id": "SC29",
+      "main_top12": false,
+      "rank": 43,
+      "representative_id": "Zm-P8",
+      "representative_sequence_display": "CCCCCCCCCCCCCC",
+      "hex": "#74C232"
+    },
+    {
+      "class_id": "SC30",
+      "main_top12": false,
+      "rank": 45,
+      "representative_id": "Zm-P10",
+      "representative_sequence_display": "CCCTCCTCCCCCCC",
+      "hex": "#1B36C2"
+    },
+    {
+      "class_id": "SC31",
+      "main_top12": false,
+      "rank": 19,
+      "representative_id": "Zm-P11",
+      "representative_sequence_display": "CTCTCCCTCTCCCC",
+      "hex": "#DB6553"
+    },
+    {
+      "class_id": "SC32",
+      "main_top12": false,
+      "rank": 27,
+      "representative_id": "Zm-P12",
+      "representative_sequence_display": "ACGAGCTTGACGAC",
+      "hex": "#39DB7D"
+    },
+    {
+      "class_id": "SC33",
+      "main_top12": false,
+      "rank": 31,
+      "representative_id": "Zm-P14",
+      "representative_sequence_display": "ACAAAAAAAACAAC",
+      "hex": "#A51FDB"
+    },
+    {
+      "class_id": "SC34",
+      "main_top12": false,
+      "rank": 35,
+      "representative_id": "Zm-P15",
+      "representative_sequence_display": "GCGGCGTCGCCGCC",
+      "hex": "#EFF05B"
+    },
+    {
+      "class_id": "SC35",
+      "main_top12": false,
+      "rank": 16,
+      "representative_id": "Zm-N1",
+      "representative_sequence_display": "ACCTTCGGAAAAAG",
+      "hex": "#3EBBF0"
+    },
+    {
+      "class_id": "SC36",
+      "main_top12": true,
+      "rank": 8,
+      "representative_id": "Zm-N2",
+      "representative_sequence_display": "CACCCTAGGGGGAA",
+      "hex": "#882255"
+    },
+    {
+      "class_id": "SC37",
+      "main_top12": false,
+      "rank": 23,
+      "representative_id": "Zm-N3",
+      "representative_sequence_display": "CCCCGGAGTTTCCG",
+      "hex": "#F02277"
+    },
+    {
+      "class_id": "SC38",
+      "main_top12": false,
+      "rank": 54,
+      "representative_id": "Zm-N5",
+      "representative_sequence_display": "ACACTCGGCAAAGA",
+      "hex": "#58C24A"
+    },
+    {
+      "class_id": "SC39",
+      "main_top12": false,
+      "rank": 58,
+      "representative_id": "Zm-N6",
+      "representative_sequence_display": "AAAAAATTTTAAAA",
+      "hex": "#4B32C2"
+    },
+    {
+      "class_id": "SC40",
+      "main_top12": false,
+      "rank": 57,
+      "representative_id": "Zm-N7",
+      "representative_sequence_display": "GCGGGGGTGACTCC",
+      "hex": "#C2681B"
+    },
+    {
+      "class_id": "SC41",
+      "main_top12": false,
+      "rank": 61,
+      "representative_id": "Zm-N8",
+      "representative_sequence_display": "GGAGACTCCCCCGA",
+      "hex": "#53DBBA"
+    },
+    {
+      "class_id": "SC42",
+      "main_top12": false,
+      "rank": 37,
+      "representative_id": "Zm-N9",
+      "representative_sequence_display": "GGGAATACCTCCAA",
+      "hex": "#DB39D4"
+    },
+    {
+      "class_id": "SC43",
+      "main_top12": false,
+      "rank": 39,
+      "representative_id": "Zm-N10",
+      "representative_sequence_display": "ACAAAAAAAAAAAA",
+      "hex": "#9CDB1F"
+    },
+    {
+      "class_id": "SC44",
+      "main_top12": false,
+      "rank": 15,
+      "representative_id": "Zm-N11",
+      "representative_sequence_display": "AAAAAAACAACAAA",
+      "hex": "#5B92F0"
+    },
+    {
+      "class_id": "SC45",
+      "main_top12": false,
+      "rank": 64,
+      "representative_id": "Zm-N12",
+      "representative_sequence_display": "AAAAAAAAATTATA",
+      "hex": "#F03E4C"
+    },
+    {
+      "class_id": "SC46",
+      "main_top12": false,
+      "rank": 65,
+      "representative_id": "Zm-N14",
+      "representative_sequence_display": "ACAAATTCATAAAT",
+      "hex": "#22F04D"
+    },
+    {
+      "class_id": "SC47",
+      "main_top12": false,
+      "rank": 68,
+      "representative_id": "Zm-N15",
+      "representative_sequence_display": "ACAAAAACAAAAAA",
+      "hex": "#864AC2"
+    },
+    {
+      "class_id": "SC48",
+      "main_top12": true,
+      "rank": 7,
+      "representative_id": "Ta-P3",
+      "representative_sequence_display": "CCCCACCCCACCCC",
+      "hex": "#CC6677"
+    },
+    {
+      "class_id": "SC49",
+      "main_top12": false,
+      "rank": 29,
+      "representative_id": "Ta-P10",
+      "representative_sequence_display": "CCCCTCCTCTCCTC",
+      "hex": "#C2A532"
+    },
+    {
+      "class_id": "SC50",
+      "main_top12": false,
+      "rank": 24,
+      "representative_id": "Ta-P23",
+      "representative_sequence_display": "GCCGCCGCCGCCGC",
+      "hex": "#1BB3C2"
+    },
+    {
+      "class_id": "SC51",
+      "main_top12": false,
+      "rank": 42,
+      "representative_id": "Ta-P15",
+      "representative_sequence_display": "ACCTCCTTGACCTC",
+      "hex": "#DB53A8"
+    },
+    {
+      "class_id": "SC52",
+      "main_top12": false,
+      "rank": 22,
+      "representative_id": "Ta-P18",
+      "representative_sequence_display": "AAACAAAAACAAAA",
+      "hex": "#6EDB39"
+    },
+    {
+      "class_id": "SC53",
+      "main_top12": false,
+      "rank": 63,
+      "representative_id": "Ta-P22",
+      "representative_sequence_display": "ACACACACACACAC",
+      "hex": "#1F26DB"
+    },
+    {
+      "class_id": "SC54",
+      "main_top12": true,
+      "rank": 10,
+      "representative_id": "Ta-N1",
+      "representative_sequence_display": "ATACCCACTAGGTG",
+      "hex": "#4477AA"
+    },
+    {
+      "class_id": "SC55",
+      "main_top12": false,
+      "rank": 25,
+      "representative_id": "Ta-N3",
+      "representative_sequence_display": "CACCCCCACTACCA",
+      "hex": "#F0815B"
+    },
+    {
+      "class_id": "SC56",
+      "main_top12": false,
+      "rank": 20,
+      "representative_id": "Ta-N4",
+      "representative_sequence_display": "CAACTTCATCATCA",
+      "hex": "#3EF09F"
+    },
+    {
+      "class_id": "SC57",
+      "main_top12": false,
+      "rank": 34,
+      "representative_id": "Ta-N5",
+      "representative_sequence_display": "CCTAGGGGGGGTTC",
+      "hex": "#CF22F0"
+    },
+    {
+      "class_id": "SC58",
+      "main_top12": false,
+      "rank": 21,
+      "representative_id": "Ta-N6",
+      "representative_sequence_display": "ACAAACACAACAAC",
+      "hex": "#B2C24A"
+    },
+    {
+      "class_id": "SC59",
+      "main_top12": false,
+      "rank": 28,
+      "representative_id": "Ta-N7",
+      "representative_sequence_display": "AAGTTCTTCATGAA",
+      "hex": "#3285C2"
+    },
+    {
+      "class_id": "SC60",
+      "main_top12": false,
+      "rank": 47,
+      "representative_id": "Ta-N15",
+      "representative_sequence_display": "AAGTTCATCATATT",
+      "hex": "#C21B4B"
+    },
+    {
+      "class_id": "SC61",
+      "main_top12": false,
+      "rank": 36,
+      "representative_id": "Ta-N16",
+      "representative_sequence_display": "TCAAAGTACTTCGA",
+      "hex": "#53DB54"
+    },
+    {
+      "class_id": "SC62",
+      "main_top12": false,
+      "rank": 41,
+      "representative_id": "Ta-N17",
+      "representative_sequence_display": "ACAAAGTCTTCGTG",
+      "hex": "#6939DB"
+    },
+    {
+      "class_id": "SC63",
+      "main_top12": false,
+      "rank": 48,
+      "representative_id": "Ta-N19",
+      "representative_sequence_display": "AGCTCCTTCAGGAC",
+      "hex": "#DB8E1F"
+    },
+    {
+      "class_id": "SC64",
+      "main_top12": false,
+      "rank": 52,
+      "representative_id": "Ta-N21",
+      "representative_sequence_display": "ACTACTACTAGGAG",
+      "hex": "#5BF0DE"
+    },
+    {
+      "class_id": "SC65",
+      "main_top12": false,
+      "rank": 56,
+      "representative_id": "Ta-N25",
+      "representative_sequence_display": "CAACACAAAAAACC",
+      "hex": "#F03ED1"
+    },
+    {
+      "class_id": "SC66",
+      "main_top12": false,
+      "rank": 49,
+      "representative_id": "Ta-N26",
+      "representative_sequence_display": "ACAAAGTGTTTGAA",
+      "hex": "#90F022"
+    },
+    {
+      "class_id": "SC67",
+      "main_top12": false,
+      "rank": 66,
+      "representative_id": "Ta-N28",
+      "representative_sequence_display": "AAAAAGGGTTTCGA",
+      "hex": "#4A67C2"
+    },
+    {
+      "class_id": "SC68",
+      "main_top12": false,
+      "rank": 67,
+      "representative_id": "Ta-N29",
+      "representative_sequence_display": "ATATACATATAAAC",
+      "hex": "#C23932"
+    }
+  ],
+  "Other": {
+    "hex": "#B8B8B8",
+    "members": [
+      "SC06",
+      "SC12",
+      "SC44",
+      "SC35",
+      "SC04",
+      "SC14",
+      "SC31",
+      "SC56",
+      "SC58",
+      "SC52",
+      "SC37",
+      "SC50",
+      "SC55",
+      "SC11",
+      "SC32",
+      "SC59",
+      "SC49",
+      "SC16",
+      "SC33",
+      "SC26",
+      "SC08",
+      "SC57",
+      "SC34",
+      "SC61",
+      "SC42",
+      "SC28",
+      "SC43",
+      "SC15",
+      "SC62",
+      "SC51",
+      "SC29",
+      "SC18",
+      "SC30",
+      "SC17",
+      "SC60",
+      "SC63",
+      "SC66",
+      "SC19",
+      "SC09",
+      "SC64",
+      "SC20",
+      "SC38",
+      "SC10",
+      "SC65",
+      "SC40",
+      "SC39",
+      "SC21",
+      "SC22",
+      "SC41",
+      "SC23",
+      "SC53",
+      "SC45",
+      "SC46",
+      "SC67",
+      "SC68",
+      "SC47"
+    ],
+    "scope": "Display residual of56 classes; not a new class"
+  },
+  "palette_source": "Top12 rank palette explicitly supplied by root; remaining56 deterministic golden-angle HSV for separately labelled focal rows",
+  "full68_universal_colour_discriminability_claimed": false,
+  "main_top12_rank_order": [
+    "SC24",
+    "SC13",
+    "SC27",
+    "SC01",
+    "SC02",
+    "SC03",
+    "SC48",
+    "SC36",
+    "SC05",
+    "SC54",
+    "SC07",
+    "SC25"
+  ],
+  "main_palette_hex": [
+    "#332288",
+    "#88CCEE",
+    "#44AA99",
+    "#117733",
+    "#999933",
+    "#DDCC77",
+    "#CC6677",
+    "#882255",
+    "#AA4499",
+    "#4477AA",
+    "#EE7733",
+    "#EE3377"
+  ],
+  "full68_rule": {
+    "hue_step_degrees": 137.507764,
+    "saturation": [
+      0.62,
+      0.74,
+      0.86
+    ],
+    "value": [
+      0.76,
+      0.86,
+      0.94
+    ],
+    "class_order": "lexical class ID excluding top12",
+    "collision_rotation_degrees": 11.73
+  }
+}

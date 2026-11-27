@@ -1,0 +1,296 @@
+{
+  "schema": "groseq_matching_captum_means_v1",
+  "complete": true,
+  "species": "arabidopsis",
+  "created_utc": "2026-11-19T16:27:58.878384+00:00",
+  "profiles_sha256": "488bbdd417118b925b8167f7d20f2a5b6447870b27ff2ebda0aef51d030a327b",
+  "script_sha256": "7f5bcc193dd74de082378c251cc6b809f091dcdf357ab13c755ea323a98310f8",
+  "attribution_file": "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/finalization/arabidopsis/arabidopsis.audited.vds.h5",
+  "attribution_file_stat": {
+    "bytes": 120063,
+    "mtime_ns": 1795105612940000817,
+    "inode": 185015253,
+    "device": 2048
+  },
+  "attribution_file_is_virtual": true,
+  "source_files_stat": {
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/finalization/arabidopsis/arabidopsis.audited.vds.h5": {
+      "bytes": 120063,
+      "mtime_ns": 1795105612940000817,
+      "inode": 185015253,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000000000_000000256.h5": {
+      "bytes": 11176541,
+      "mtime_ns": 1795058019851036833,
+      "inode": 184690706,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000000256_000004352.h5": {
+      "bytes": 178600081,
+      "mtime_ns": 1795072691530001098,
+      "inode": 184690730,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000004352_000008448.h5": {
+      "bytes": 178435511,
+      "mtime_ns": 1795075036138593971,
+      "inode": 184690731,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000008448_000012544.h5": {
+      "bytes": 178334465,
+      "mtime_ns": 1795075154273201207,
+      "inode": 184690732,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000012544_000016640.h5": {
+      "bytes": 178370222,
+      "mtime_ns": 1795075430865479889,
+      "inode": 184690733,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000016640_000020736.h5": {
+      "bytes": 178529371,
+      "mtime_ns": 1795077832552234567,
+      "inode": 184690739,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000020736_000024832.h5": {
+      "bytes": 178566610,
+      "mtime_ns": 1795077893404424324,
+      "inode": 184690746,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000024832_000028928.h5": {
+      "bytes": 178446574,
+      "mtime_ns": 1795078176837874940,
+      "inode": 184690753,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000028928_000033024.h5": {
+      "bytes": 178501328,
+      "mtime_ns": 1795082421944743898,
+      "inode": 184690762,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000033024_000037120.h5": {
+      "bytes": 178376466,
+      "mtime_ns": 1795082444892564044,
+      "inode": 184690766,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000037120_000041216.h5": {
+      "bytes": 178476274,
+      "mtime_ns": 1795082622963313956,
+      "inode": 184690767,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000041216_000045312.h5": {
+      "bytes": 178307450,
+      "mtime_ns": 1795085321097441697,
+      "inode": 184690772,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000045312_000049408.h5": {
+      "bytes": 178462797,
+      "mtime_ns": 1795085427644662878,
+      "inode": 184690773,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000049408_000053504.h5": {
+      "bytes": 178362490,
+      "mtime_ns": 1795085478935401707,
+      "inode": 184690774,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000053504_000057600.h5": {
+      "bytes": 178299095,
+      "mtime_ns": 1795088078545041475,
+      "inode": 184690775,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000057600_000061696.h5": {
+      "bytes": 178260324,
+      "mtime_ns": 1795088205017534173,
+      "inode": 184690776,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000061696_000065792.h5": {
+      "bytes": 178158171,
+      "mtime_ns": 1795088230533625999,
+      "inode": 184690777,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000065792_000069888.h5": {
+      "bytes": 178189041,
+      "mtime_ns": 1795090823079234976,
+      "inode": 184690778,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000069888_000073984.h5": {
+      "bytes": 178131295,
+      "mtime_ns": 1795090947095634463,
+      "inode": 184690779,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000073984_000078080.h5": {
+      "bytes": 178060596,
+      "mtime_ns": 1795090965991694409,
+      "inode": 184690780,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000078080_000082176.h5": {
+      "bytes": 178013739,
+      "mtime_ns": 1795093608175192053,
+      "inode": 184690781,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000082176_000086272.h5": {
+      "bytes": 178248595,
+      "mtime_ns": 1795093716084247989,
+      "inode": 184690782,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000086272_000090368.h5": {
+      "bytes": 178325385,
+      "mtime_ns": 1795093710672198605,
+      "inode": 184690783,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000090368_000094464.h5": {
+      "bytes": 178380492,
+      "mtime_ns": 1795096360633985963,
+      "inode": 184690784,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000094464_000098560.h5": {
+      "bytes": 178330002,
+      "mtime_ns": 1795096457142192376,
+      "inode": 184690785,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000098560_000102656.h5": {
+      "bytes": 178206343,
+      "mtime_ns": 1795096474030229447,
+      "inode": 184690786,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000102656_000106752.h5": {
+      "bytes": 178411230,
+      "mtime_ns": 1795100082174651204,
+      "inode": 184690787,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000106752_000110848.h5": {
+      "bytes": 178260045,
+      "mtime_ns": 1795100303343924127,
+      "inode": 184690788,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000110848_000114944.h5": {
+      "bytes": 178338011,
+      "mtime_ns": 1795100327948055179,
+      "inode": 184690789,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000114944_000119040.h5": {
+      "bytes": 178411694,
+      "mtime_ns": 1795103212387779660,
+      "inode": 184690790,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000119040_000123136.h5": {
+      "bytes": 178344199,
+      "mtime_ns": 1795103439916645640,
+      "inode": 184690791,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000123136_000127232.h5": {
+      "bytes": 178386026,
+      "mtime_ns": 1795103371388384864,
+      "inode": 184690792,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/arabidopsis/shard_000127232_000130659.h5": {
+      "bytes": 149426157,
+      "mtime_ns": 1795105283751161192,
+      "inode": 184690793,
+      "device": 2048
+    }
+  },
+  "source_central_stream_sha256": "dc937e97f32f0ce03fca49726c1385dbbe2d1cc75924bff279858b9681fa6949",
+  "source_h5_sha256": "bf6cf678764c47b7251619182bb29b7ef39878cc310ccc1b9d9bb760fb9625be",
+  "source_attrs": {
+    "method": "Captum DeepLIFT Rescale",
+    "precision_policy": "strict_fp32_no_tf32_v1",
+    "checkpoint_sha256": "da6972626359783b550452ef52301a00e4b8c58c1f1fb3292e80df677c73f299"
+  },
+  "n_references": 25,
+  "precision_policy": "strict_fp32_no_tf32_v1",
+  "metadata_sha256": "42df5fb75c455d655be9585aff9ab9abb944887846b7025a0d7591f3d8179639",
+  "cohort_manifest_sha256": "c247f3a52e0b567e477b77f5f9f5fe26bbec973d9aaea14e1bc1c82e0bf862b2",
+  "technical_gate_sha256": "237382915a3f0ef42a3189ffe7c22486139cbfeeeb8e1ded93192420c9206201",
+  "figure_manifest_sha256": "c50f7a0a1ee556dce14c8e177f1cbf91da8794a7ca0a230a6d749fd94182907f",
+  "old_reference_profiles_sha256": "2eb468b836b22a990483250f9f3caa0d1fb6d874a3731991675bbf0f629b157d",
+  "tiles_sha256": "d127f3f4d672b840b1fb0307c3ed0cef55672c71c56ff66e3ceb8f44baf8269a",
+  "selected_genes_sha256": "2fe0f5bc67fa84c19f44be9c695d446d13dbf3f2992abb4db1e32cb37af38146",
+  "n_unique_input_rows_read": 130659,
+  "n_gene_anchor_tiles": 130929,
+  "support_range_bp": [
+    -1050,
+    1050
+  ],
+  "display_range_bp": [
+    -1000,
+    1000
+  ],
+  "central_slice_halfopen": [
+    448,
+    576
+  ],
+  "input_channels": "ACGT",
+  "output_channels": "ACGT",
+  "gene_orientation": "Negative genes reverse positions and complement ACGT channels; contribution signs unchanged",
+  "mean_definition": "Per-base signed sums divided by all valid genes at each position, not base-conditioned or sign-conditioned counts",
+  "duplicate_policy": "No duplicate gene-anchor-position; physical inputs reused across different selected gene-anchor mappings",
+  "masking": "Frozen half-gene mask plus valid full-DNA input; missing DNA excluded, never filled as a zero contribution",
+  "smoothing": {
+    "width_bp": 101,
+    "weights": "equal",
+    "stage": "after position-wise aggregation",
+    "padding": false,
+    "support": "Real central128 support on +/-1050, then valid convolution to +/-1000",
+    "normalization": false
+  },
+  "denominator_checks": {
+    "TSS": {
+      "n_selected_genes": 4134,
+      "n_at_anchor": 4134,
+      "raw_display_n_min": 2415,
+      "raw_display_n_max": 4134,
+      "support_n_min": 2268,
+      "support_n_max": 4134,
+      "full_support_positionwise_equality": true,
+      "gene_ids_sha256": "96c1e6f62a107f0e1e228380bc149da73c00fc8b93fb4e76ce98fe9ba176a264"
+    },
+    "TES": {
+      "n_selected_genes": 4140,
+      "n_at_anchor": 4140,
+      "raw_display_n_min": 2418,
+      "raw_display_n_max": 4140,
+      "support_n_min": 2271,
+      "support_n_max": 4140,
+      "full_support_positionwise_equality": true,
+      "gene_ids_sha256": "a018cb2b2b3b0560d8a9a18217d575393f0bfd01597f5ca30f3f96744142d3b0"
+    }
+  },
+  "same_old_n_position_verified": true,
+  "duplicate_gene_anchor_position_check_passed": true,
+  "independent_full_run_audit_required": true,
+  "source_metadata_and_inputs_bound": true,
+  "no_model_inference": true,
+  "no_GPU": true,
+  "synthetic_fixture": false,
+  "method_change": "New audited Captum Rescale contributions; old figure used only to freeze cohorts and verify denominators, never to reuse contribution values"
+}

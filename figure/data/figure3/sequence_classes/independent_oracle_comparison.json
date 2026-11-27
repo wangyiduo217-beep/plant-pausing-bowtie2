@@ -1,0 +1,22 @@
+{
+  "schema": "class_position_independent_oracle_comparison_v1",
+  "compared_utc": "2026-11-27T02:26:40.909513+00:00",
+  "status": "all_68x3x2x60_counts_and_axes_exact",
+  "oracle": {
+    "path": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\independent_sequence_classes_20261127\\candidate_class_position_vectors.npz",
+    "sha256": "a4d18f2f9bf65177353d860240c46adf07dc77f19a28c09cdb62ea68caa0f2cb"
+  },
+  "actual": {
+    "path": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\stage_class_coloured\\v003\\figure\\data\\figure3\\sequence_classes\\class_position_counts.npz",
+    "sha256": "1582422cb51f8c150032dc74e8f063b53689b37aa5f53a0aa359cbb037ed6c6f"
+  },
+  "checks": {
+    "counts": true,
+    "class_ids": true,
+    "species": true,
+    "signs": true,
+    "concatenated_bin_starts": true
+  },
+  "elements_compared": 24480,
+  "new_scientific_calculation": false
+}

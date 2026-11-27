@@ -1,0 +1,30 @@
+{
+  "schema": "Figure3_display_class_manuscript_revision_public_v004",
+  "original_52_paragraph_DOCX_sha256": "270181ae750b7ba4040a10315d0315a73d0c8766fd54d8a7c24cf68d0e656aa7",
+  "new_53_paragraph_DOCX_sha256": "a97a1a695d2ac0971c9733eb2f4f67f37ff0c02ffbf0cab93f1f21b0bc61f287",
+  "source_paragraphs": 52,
+  "inserted_paragraphs": 1,
+  "changed_source_paragraphs": 2,
+  "unchanged_source_paragraph_XML_nodes": 50,
+  "description": "One independent class-method paragraph inserted; original positional Methods/Results updated. Original attribution, motif and Tomtom descriptions, citations and q values retained.",
+  "derived_display_analysis": "68 descriptive classes and class-position counts; no upstream model/attribution/seqlet extraction/motif clustering/Tomtom rerun",
+  "class_data_source_bindings": [
+    {
+      "path": "figure/data/figure3/sequence_classes/classification.json",
+      "sha256": "a4da9e22ef13a97947296dc65f383c32f6c45b4051531eec759da6ac8848f656",
+      "bytes": 2747104
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/class_position_counts_verification.json",
+      "sha256": "d2a8ee835afdaea446657be8b8a694ae7027da2f1aa057fa82e2c631fbaf4978",
+      "bytes": 8690
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/class_colours.json",
+      "sha256": "eab8fb84962bf383a8b7829b5dc41d4759278a795d26194ff8e3702a5bf65b72",
+      "bytes": 15727
+    }
+  ],
+  "editorial_source": "editorial_class_v004",
+  "author_approval": "pending"
+}

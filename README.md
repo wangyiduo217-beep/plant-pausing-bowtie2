@@ -39,7 +39,7 @@ study figure. See the [model methods](model/docs/publication-model.md) and
   assembly identities and archived predictions for checking a new installation.
 - **Reproducible results:** Figures 1, 2, 3, S1 and S2 with panel exports,
   frozen evaluation and plotting inputs, and documented reproduction commands.
-  Figure 3 redraws contributions, motif positions/similarity and all 22 JASPAR alignments from frozen summaries.
+  Figure 3 redraws contributions, seqlet positions, 111 motif profiles and all 494 significant JASPAR alignments from frozen summaries.
 - **Documented training:** source code, selected configurations, sample accessions,
   chromosome splits and methods for preparing labels, training and genome scanning.
 
@@ -177,7 +177,7 @@ individual-panel mapping. `figure/scripts/` contains data checks only.
 |---|---|---|---|
 | **Figure 1** | Workflow, model and evaluation, a–n | [figure1/](figure/plotting/figure1/README.md) | [figure1](figure/data/figure1/) |
 | **Figure 2** | Cross-species radar + tracks, a–f | [figure2/](figure/plotting/figure2/README.md) | [figure2](figure/data/figure2/) |
-| **Figure 3** | Contributions, motif tree and all JASPAR alignments; two A4 pages | [figure3/](figure/plotting/figure3/README.md) | [figure3](figure/data/figure3/) |
+| **Figure 3** | Support-60: overview, complete motif/JASPAR appendices and all 68 sequence classes (149 pages) | [figure3/](figure/plotting/figure3/README.md) | [figure3](figure/data/figure3/) |
 | **Figure S1** | Regional correlation and mean signal, a–f | [figureS1/](figure/plotting/figureS1/README.md) | [summary](figure/data/figureS1/) + [shared windows](figure/data/regional/) |
 | **Figure S2** | CPM deciles with grouped strands, a–c | [figureS2/](figure/plotting/figureS2/README.md) | [figureS2](figure/data/figureS2/) |
 
@@ -212,7 +212,11 @@ To redraw only Figure 3, without R:
 python figure/plotting/reproduce_all.py --figures figure3 --font-dir "C:/Windows/Fonts"
 ```
 
-Figure 3 is the selected **two-page A4 result**, with two 183 x 170 mm vector artwork exports. It combines 48 unsmoothed contribution curves, 420 raw count rows, a frozen seven-leaf motif tree, seven complete PPM logos and all 22 significant JASPAR pairs (14 unique references). The main version uses candidate pools >100 and motif support >=30 (seven motifs/five C classes). It redraws saved values without new attribution, discovery, class assignment or database matching. This gene-anchor cohort is distinct from the 193,508 evaluation windows. [Complete previews](figure/preview/figure3/README.md) and [Methods/Results](figure/docs/figure3/README.md) are included.
+Figure 3 uses the selected **support-60 catalogue**: **111 motifs** (53 positive and 58 negative model-contribution motifs), **73,869 supporting seqlets**, and **494 significant query/reference pairs** from 25 matched queries and 117 distinct reference profiles. A two-page A4 overview is accompanied by 16 pages containing every motif/tree leaf and 124 pages containing every qualifying alignment. A full-width positional sheet and a six-page atlas show the approved sequence-class display. All **149 complete figure pages** are available in the [preview galleries](figure/preview/figure3/README.md). The six main-overview pairs are selected once per species and contribution sign; they are representative examples. Both query and reference logos show sequence information in bits from probability matrices.
+
+The 111 motifs form 68 descriptive sequence-similarity classes using the documented complete-link long-overlap PPM Pearson rule. Positional bars use shared class colours across species and contribution signs. The main view shows the 12 classes with the most displayed gene-anchor instances (33,230/60,328; 55.1%); grey Other sums the remaining 56 separate classes. This display selection is not a significance or biological-importance ranking. A full-width positional sheet, a six-page atlas containing every class, and complete membership/count tables accompany the main view. These descriptive classes do not establish TF families or shared regulatory function.
+
+The rule is a same-sign candidate pool >100 followed by a support >=60 reporting filter of the completed parent catalogue (parent support 30; internal subcluster floor 50). Initial FDR 0.01 was followed by the documented 3%–20% passing-fraction refinement; the percentile override does not guarantee a final 1% false discovery rate. Drawing reuses frozen contribution summaries, memberships, PPMs, the saved tree, descriptive class assignments and original Tomtom comparisons. The additional PPM class grouping and positional aggregation are documented and separately reproducible; model inference, attribution, seqlet extraction, TF-MoDISco motif discovery and Tomtom were not rerun for this display update. [Editable Methods/Results and the calculation protocol](figure/docs/figure3/README.md) accompany the figures. The [earlier seven-motif/22-pair version](figure/preview/figure3/versions/v001/README.md) remains available with its original files and fixed baseline commit.
 
 The [figure methods](figure/docs/publication-figures.md) define all quantities:
 positive CPM windows are grouped into deciles independently by species and

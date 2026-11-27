@@ -1,0 +1,377 @@
+{
+  "schema": "portable_drawing_source_mapping_v1",
+  "source_functions": [
+    {
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\integrated_plotting\\build_support60_figures.py",
+      "source_sha256": "ac41a6267ec874a9768066b6371e55cd99831e61783286aab7bba8ad7e3e385a",
+      "portable_file": "drawing_model.py",
+      "exact_function_names": [
+        "require",
+        "arrsha",
+        "label",
+        "axes",
+        "new_page",
+        "footer",
+        "draw_logo",
+        "logo_pages",
+        "tree_pages"
+      ]
+    },
+    {
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\two_page\\plot_jaspar_overview.py",
+      "source_sha256": "ae9fe35ebbce93deed13532678e35654ed005d3a09d643d10dff015f228e6b8c",
+      "portable_file": "drawing_overview.py",
+      "exact_function_names": [
+        "require",
+        "select",
+        "text",
+        "matrix",
+        "draw_logo",
+        "short_species",
+        "draw"
+      ]
+    },
+    {
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_seqlet_thresholds_20261124\\plot_jaspar_dynamic.py",
+      "source_sha256": "1481f5796e12d5080982f2db0d952dc31b4f315e6d8aaebf61a8b2bf449f924f",
+      "portable_file": "drawing_alignments.py",
+      "exact_function_names": [
+        "require",
+        "matrix",
+        "text_mm",
+        "logo",
+        "finish_page",
+        "render_pages"
+      ]
+    },
+    {
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_tss_completion_20261126\\final_review_20261127\\render_tpj_arial_embedded.py",
+      "source_sha256": "7b43a714d42047676a2e74723216183d83e37da1255498221649422c2f33ff75",
+      "portable_file": "drawing_renderer.py",
+      "exact_function_names": [
+        "need",
+        "sha",
+        "read",
+        "dump",
+        "arrsha",
+        "txt",
+        "axis",
+        "fonts",
+        "core14_label",
+        "can_encode_cp1252",
+        "page_one",
+        "normalize_text",
+        "audit_pdf_fonts"
+      ]
+    },
+    {
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_seqlet_thresholds_20261124\\plot_jaspar_dynamic.py",
+      "source_sha256": "1481f5796e12d5080982f2db0d952dc31b4f315e6d8aaebf61a8b2bf449f924f",
+      "portable_file": "parse_frozen_database.py",
+      "exact_function_names": [
+        "require",
+        "sha",
+        "matrix",
+        "read_tsv",
+        "parse_meme",
+        "prepare"
+      ]
+    }
+  ],
+  "explicit_renderer_source_changes": [
+    {
+      "old": "top-18",
+      "new": "top-13"
+    },
+    {
+      "old": "[-1000,-500,0,1000,1500,2000],['-1000','-500','TSS','TES','500','1000']",
+      "new": "[-1000,0,1000,2000],['-1000','TSS','TES','1000']"
+    },
+    {
+      "old": "txt(fig,139,133,'Seqlet-anchor instances'",
+      "new": "txt(fig,136.0,133,'Seqlet-anchor instances'"
+    }
+  ],
+  "upstream_functions_excluded": [
+    "model inference",
+    "attribution",
+    "seqlet extraction",
+    "TF-MoDISco",
+    "compute_tree",
+    "Tomtom"
+  ],
+  "input_export": "Original read-only renderer.prepare audited source SHA/PPM/membership/counts/means/alignments before export; arrays stored without precision conversion",
+  "source_rows": [
+    {
+      "file": "figure/data/figure3/means/arabidopsis/profiles.npz",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_三物种新方法碱基贡献_20261120\\source_data\\arabidopsis\\means\\profiles.npz",
+      "source_sha256": "488bbdd417118b925b8167f7d20f2a5b6447870b27ff2ebda0aef51d030a327b",
+      "role": "frozen_attribution_mean_and_denominator",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/means/arabidopsis/manifest.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_三物种新方法碱基贡献_20261120\\source_data\\arabidopsis\\means\\manifest.json",
+      "source_sha256": "7c10ed91a9452cc054301938a55bcab6f9f65cd05b4c601b8836a5e3504b63f8",
+      "role": "frozen_attribution_mean_and_denominator",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/arabidopsis/motifs.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\arabidopsis\\position_counts\\motifs.tsv",
+      "source_sha256": "29a94edfef83bd03f2bba3722dc478582305424ec7fc654fcc27b32bd9196dba",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/arabidopsis/physical_seqlets.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\arabidopsis\\position_counts\\physical_seqlets.tsv",
+      "source_sha256": "75c5a70c1b191738486b8b23b90770a886a5bd7d0c6b0f3f150e68045f4e6acd",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/arabidopsis/gene_anchor_seqlets.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\arabidopsis\\position_counts\\gene_anchor_seqlets.tsv",
+      "source_sha256": "7bd62d61be97d33f78a50b882253850928cbb0b2acaed12bdba00e4616f2800e",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/arabidopsis/position_counts_50bp.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\arabidopsis\\position_counts\\position_counts_50bp.tsv",
+      "source_sha256": "bf18c830d076465e77e18c10ac5b24e95ae98188aa26b60023b9e0c65a1a0662",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/arabidopsis/manifest.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\arabidopsis\\position_counts\\manifest.json",
+      "source_sha256": "ace2f0ca87d2b2631518e45ade51fccb7f389a653591cdcf1568ab5c3f1ef1fc",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/arabidopsis/thresholds.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\arabidopsis\\thresholds.json",
+      "source_sha256": "5360f706de09b5781d045230a32b6e615088e8c173e943aa178cb4528964c557",
+      "role": "original_extraction_threshold_record",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/means/maize/profiles.npz",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_三物种新方法碱基贡献_20261120\\source_data\\maize\\means\\profiles.npz",
+      "source_sha256": "a6ee1ffb73b5c65e8174f3937ba7ee941d19abce9101ab9a2c326988bdb38e9b",
+      "role": "frozen_attribution_mean_and_denominator",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/means/maize/manifest.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_三物种新方法碱基贡献_20261120\\source_data\\maize\\means\\manifest.json",
+      "source_sha256": "0d5f3d0356f11c0385dbec4c4f22f0aee71ee3255b8b6d17e652351fab04bc84",
+      "role": "frozen_attribution_mean_and_denominator",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/maize/motifs.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\maize\\position_counts\\motifs.tsv",
+      "source_sha256": "298c7c9d446e35ba1608c15cb581e8882bcc7a54388fd59417d7cd36058b0aba",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/maize/physical_seqlets.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\maize\\position_counts\\physical_seqlets.tsv",
+      "source_sha256": "ef7bb4051fb3cc7f2530111e574ea50908031b9e45730ef64e64655292f97e9c",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/maize/gene_anchor_seqlets.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\maize\\position_counts\\gene_anchor_seqlets.tsv",
+      "source_sha256": "561a86af110ca4c156001a1f8ec828ad6788067b70f6e230b951fba835f2a5fa",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/maize/position_counts_50bp.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\maize\\position_counts\\position_counts_50bp.tsv",
+      "source_sha256": "666cf884a40cfe6922a9ccdb2b74917e3058e0255d5303246edd08424fc60b1e",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/maize/manifest.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\maize\\position_counts\\manifest.json",
+      "source_sha256": "fcaf8f2264f190e9610c22441e03b7fc1dd4a41f291a4be89dbdcd665074fee3",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/maize/thresholds.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\maize\\thresholds.json",
+      "source_sha256": "e9a073ee5c51c6145711699bd0d79c614246abf63b22c28d32d33897489c864c",
+      "role": "original_extraction_threshold_record",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/means/wheat/profiles.npz",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_三物种新方法碱基贡献_20261120\\source_data\\wheat\\means\\profiles.npz",
+      "source_sha256": "e2e92aa19f163ee6f723ab34ae68ebc9af34674bc7ca136ddb49eb6af88b2f7d",
+      "role": "frozen_attribution_mean_and_denominator",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/means/wheat/manifest.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_三物种新方法碱基贡献_20261120\\source_data\\wheat\\means\\manifest.json",
+      "source_sha256": "935ea29a39f3835a1e2372dccd79e7be74a61b0bc20fac2d88d52717a7fe948a",
+      "role": "frozen_attribution_mean_and_denominator",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/wheat/motifs.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\wheat\\position_counts\\motifs.tsv",
+      "source_sha256": "44cddab14ee46697010521b89dee51d86863e7079bf19281b337f2be71ecf0b5",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/wheat/physical_seqlets.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\wheat\\position_counts\\physical_seqlets.tsv",
+      "source_sha256": "64795a8e0344022c230bb98f7a4c80ca1d504d06f91add88640f71477afee560",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/wheat/gene_anchor_seqlets.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\wheat\\position_counts\\gene_anchor_seqlets.tsv",
+      "source_sha256": "aa3432fb75ee6c1b9395a1758f6a542821488289315bb94adcce18bcc6c16507",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/wheat/position_counts_50bp.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\wheat\\position_counts\\position_counts_50bp.tsv",
+      "source_sha256": "11755013c0e5a34c7e5c65e39099f1318f5b65c7df800e8e2466141aae1327ec",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/wheat/manifest.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\wheat\\position_counts\\manifest.json",
+      "source_sha256": "cacf40986964f3123306dc532dba9273b6067329e568d8d32bfde427812d6950",
+      "role": "original_support60_position_records",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/positions/wheat/thresholds.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\wheat\\thresholds.json",
+      "source_sha256": "a4a66f742eba09539e97d55a0e0427c9ab80d42e5c4ca51a24d6e5d2f2ca78ff",
+      "role": "original_extraction_threshold_record",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/motif_similarity_tree.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_DeepCRE支持60_三物种新版图文_20261125\\model_figures\\motif_similarity_tree.json",
+      "source_sha256": "dccd070601740a9ac917c50dee32c30354d82827ff71d2629a97b13e3218d6e1",
+      "role": "saved_tree_no_reclustering",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/aligned_motifs.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_DeepCRE支持60_三物种新版图文_20261125\\jaspar\\aligned_motifs.json",
+      "source_sha256": "ce3c8b40a1a5de6a5c36acd47bf526ea6af93bd4ab6a1577ff3b61f2c5a99225",
+      "role": "complete_frozen_query_reference_matrices_and_statistics",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/all_significant_alignments.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_DeepCRE支持60_三物种新版图文_20261125\\jaspar\\all_significant_alignments.tsv",
+      "source_sha256": "1947bfe537db0e00aa58c49ab62f0df8ba8017a517a51fb7374792b90d80b385",
+      "role": "all_494_aligned_pair_statistics",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/database/motif_catalogue.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\database\\motif_catalogue.json",
+      "source_sha256": "0664bea3aa46e1db7459bdc638ab50678602b7aa4a6ccf8c3560697a0a851b5c",
+      "role": "original_reported_database_comparison",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/database/tomtom_all_matches.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\database\\tomtom_all_matches.tsv",
+      "source_sha256": "34005d498f1ec319abf900dbee426fb1563a793810fe214f7da497e767fc5453",
+      "role": "original_reported_database_comparison",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/database/significant_matches.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\database\\significant_matches.tsv",
+      "source_sha256": "5c50b9e71802b8b0da2d4a23f651a0b32c02885aadd891ac4ce3d82e4fc7fc88",
+      "role": "original_reported_database_comparison",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/database/queries.meme",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\database\\queries.meme",
+      "source_sha256": "b33abfc5bf4bc859bfafdab83fcc8d3340dba8bd312d70f979586a8868a3abb5",
+      "role": "original_reported_database_comparison",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/database/annotation_manifest.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\database\\annotation_manifest.json",
+      "source_sha256": "adf8e9f5a563b69532e27ac3f3e0e1ac6a13d5cfb863843edc54773ee48f4c62",
+      "role": "original_reported_database_comparison",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/database/JASPAR2026_CORE_plants.meme",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_motif与JASPAR对齐展示_20261122\\data\\JASPAR2026_CORE_plants_non-redundant_pfms_meme.txt",
+      "source_sha256": "7cbcc251837fa59ad10af60ed309cdf3af7694921ec9f9d9cb37ced2338bd6f6",
+      "role": "reference_meme",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/database/JASPAR2026_CORE_plants_metadata.tsv",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_motif与JASPAR对齐展示_20261122\\data\\JASPAR2026_CORE_plants_non-redundant_metadata.tsv",
+      "source_sha256": "fa65b061e4c86d622ddeaa681adcfcf82d48d367625aae93115c6631a63e8436",
+      "role": "reference_metadata",
+      "original_bytes_preserved": true
+    },
+    {
+      "file": "figure/data/figure3/reporting_filter.json",
+      "source_windows": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\complete_support60\\reporting_filter.json",
+      "source_sha256": "36323fa687b58a25eb278b9d4fabfc1bfb2e70cdd6dec48ca87a26d724c21088",
+      "role": "support60_postcluster_filter",
+      "original_bytes_preserved": true
+    }
+  ],
+  "portable_entry": "plot_figure3.py",
+  "numeric_validator": "portable_inputs.py and verify_figure3.py",
+  "class_coloured_display_addition": {
+    "functions": [
+      "class_position_plotting.inputs",
+      "class_position_plotting.stack",
+      "class_position_plotting.main_page",
+      "class_position_plotting.positions_page",
+      "class_position_plotting.focal_class_page"
+    ],
+    "classification_source": "figure/data/figure3/sequence_classes/classification.json",
+    "classification_source_sha256": "a4da9e22ef13a97947296dc65f383c32f6c45b4051531eec759da6ac8848f656",
+    "matrix_source": "Original gene_anchor_seqlets.tsv half-open displayed crop; no motif/seqlet discovery or coordinate/sign changes",
+    "main_change": "Replace only six aggregate bar-container sets with class-coloured stacks; retain all48curveartists/axes",
+    "selected_reference_reuse": "141existingpages reused byte/content/pixelidentically; reviewedmain1/standalone1 reused; finalatlas6drawn",
+    "portable_full_redraw": "Default redraw149pages from frozen numericalinputs; releaseownerperforms one formal repositoryoutsidecwd run",
+    "top12_rule": "Descending displayed instance total across3species×2contributionsigns, stableclassIDties; residual56Other",
+    "scientific_scopes_unchanged": [
+      "PPMs",
+      "physicalseqletmembership",
+      "attributions",
+      "motifclustering",
+      "savedtree",
+      "Tomtomqvalues"
+    ]
+  }
+}

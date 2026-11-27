@@ -30,3 +30,9 @@ figure/docs/figure3/*.docx binary
 figure/docs/figure3/*.txt -text
 figure/docs/figure3/*.json -text
 figure/docs/figure3/** -text
+
+# Current Figure 3 and preserved v001: retain checked source/reference bytes.
+figure/data/figure3/** -text
+figure/plotting/figure3/** -text
+figure/preview/figure3/** -text
+figure/docs/figure3/** -text

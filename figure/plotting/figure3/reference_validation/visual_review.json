@@ -1,11 +1,631 @@
 {
+  "schema": "figure3_current_class_display_visual_review",
+  "reviewed_utc": "2026-11-27T02:41:13.968077+00:00",
   "passed": true,
-  "actual_reference_four_page_review_passed": true,
-  "root_independent_reference_visual_review_passed": true,
-  "relocated_pdf_pages_pixel_identical_to_reviewed_references": 4,
-  "render_dpi": 180,
-  "standalone_300dpi_PNGs_pixel_identical": 2,
-  "original_visual_review_sha256": "5a6b454a2ff4b79d47289ae7d7a5b8fe0c5627367a8236e344ade946c3cc39ad",
-  "original_independent_numeric_review_sha256": "9df8e3da266664419c299f01d8213c6899b2a9dd57392d5b6d87c60cc751a72d",
-  "review_scope": "Original selected four actual PDF pages were visually inspected; all four relocated actual PDF renderings are pixel-identical. No scientific or layout change during repository migration."
+  "current_figure_pages": 149,
+  "manuscript_pages": 8,
+  "newly_reviewed_pages": [
+    {
+      "role": "overview",
+      "page": 1,
+      "sha256": "d967086deec31783e72cb614704e6d3fcff733245daa1d793a37e401b41d6986",
+      "actual_review": "root full-page view_image"
+    },
+    {
+      "role": "class_positions",
+      "page": 1,
+      "sha256": "ade8da4a2bbdef2927dccf42173ba6147d67fd56c4ae44549deba6bebfc206e5",
+      "actual_review": "root full-page view_image"
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 1,
+      "sha256": "f156c9a04d1b12d7b5c66f2edae8a1ff98f47df305eb005156546aec58f96829",
+      "actual_review": "child agent full-page review; root independently reopened pages1 and6"
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 2,
+      "sha256": "37bce89bc0b4afdb46089f7f2a4d2812d28cb1af878617da22ee9e618eedcda0",
+      "actual_review": "child agent full-page review; root independently reopened pages1 and6"
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 3,
+      "sha256": "8c3d32fd9e6d4d53393892329c986cb6bcff9c505abb706562945ff53e88a8bf",
+      "actual_review": "child agent full-page review; root independently reopened pages1 and6"
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 4,
+      "sha256": "12340f47f722eab634053eb208a365a56d0ec3d070110dd7dc5d38889dd94ca3",
+      "actual_review": "child agent full-page review; root independently reopened pages1 and6"
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 5,
+      "sha256": "199a824593103b5fc7a002e568f0fa16b216258821b273b80ba143c6a97bbfee",
+      "actual_review": "child agent full-page review; root independently reopened pages1 and6"
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 6,
+      "sha256": "06aafd3ff79051174be3cb746ea85401ce076f5f3f4fb24f00ac5660b0017a4b",
+      "actual_review": "child agent full-page review; root independently reopened pages1 and6"
+    }
+  ],
+  "unchanged_pages": [
+    {
+      "file": "full_page_previews/overview/page-2.png",
+      "sha256": "64422e10d0df79f2873ea2ddf291cc2484d1cf9880276d055c2fb2c96b3c877a"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-1.png",
+      "sha256": "bd461555234ad886b64b0ea72af4d7f8521ecf679bf12782459784a8422f264e"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-2.png",
+      "sha256": "9ca6382ecfe01d894f72c130478b04abfcfdf129324400b98dc90b237878dbf2"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-3.png",
+      "sha256": "3be8fbcfdafa69682244e8a9e591cbada19289a7b2b89ddfc41a5a0fad5fd6f2"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-4.png",
+      "sha256": "3e7b6c4615c382f41a22f20e4f4434258742abf2885a16fc206424eaf58c14ad"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-5.png",
+      "sha256": "72d138d3502ba402b3ff3e52fb4d2ca457e4e0e342d52325efef57fe5636e2b9"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-6.png",
+      "sha256": "bc21d80c33213d32c79f6e28b56995e176ad5203df798e13dda7bc9a285e59bd"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-7.png",
+      "sha256": "40a23c049227ce61f8f0e5706a5d1f66ae824b123e567bc42ceb4195e9030607"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-8.png",
+      "sha256": "73698774ea9cb25f2fa5af6d3069c29c7e93f956c53c3087536bca575399fce0"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-9.png",
+      "sha256": "4ecff1dcca0310f8fd4b9f574882209fc90c1ec5682bad6a22f6c90fc70aa69f"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-10.png",
+      "sha256": "700a510ed4a9ea92ea5e2fdc5763dd54197bac00420ebcc5db43748245630d8b"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-11.png",
+      "sha256": "768589adb7777d57658d056ad589b3e6528651256030f3e975faf0ce31760af2"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-12.png",
+      "sha256": "36cd75a5b4af5dc4a440a38c805a5919d0b559403457011844a2de24a5001256"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-13.png",
+      "sha256": "2d6484db25fac3a17c971e5933d14f429500a148a09849ee191262f39d723afe"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-14.png",
+      "sha256": "86cf5b07bd1add89efb8c18942906009661fa609bee54f313e9cffc951164d8a"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-15.png",
+      "sha256": "a93956987b8dc901b6a2e18d2358706dbee9ab279d1a29806459fab456d34881"
+    },
+    {
+      "file": "full_page_previews/tree_and_logos/page-16.png",
+      "sha256": "88245020628227779ab64b5ac66f9ef6bbeaebab44478b5740e6a7cf322eb1a9"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-1.png",
+      "sha256": "134f682d2c5a622effd14ecb741ec8454d831c85238ce04d3ceacbf0810704d1"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-2.png",
+      "sha256": "c43cfd499257423ce63f4a9b130f9e5e12cf35cea3d88d67e0f017b92c087dbf"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-3.png",
+      "sha256": "a2f5778dcad1dd3a40c58a832cf8ae74bfda164d4a2a5608e98c339686bc1d84"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-4.png",
+      "sha256": "1bc6062151f1e53df2cdf35419c128d5a20297601a16939392c0767d955292b1"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-5.png",
+      "sha256": "d5cd733d4ec9cc3b3a79af15a5c3bc4d2046985a450bc311ce7a15fdb4cdbecb"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-6.png",
+      "sha256": "97277ee7a05dd926bbf75b496224d4ee4e1a47b4fb3fb5fccf346fafdbe4e106"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-7.png",
+      "sha256": "50d60892d07057d2410d325149f020b1fc2bd8b8b0f01782dd9dc17f4c61fa54"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-8.png",
+      "sha256": "718aef35686d974b8f51bf8969577702c590993483d07dccdc96f99690f58c79"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-9.png",
+      "sha256": "dfca1ff5dc35e12f690c20318323e540bee5d1e65bd3d2c77b5a13bccfe6813a"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-10.png",
+      "sha256": "6ec213363ac1e320a7d7993e292be88e9f92589041d3150946371840bee72ebb"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-11.png",
+      "sha256": "975f3de7331ba78c9cf12796e6adf1aca5593b81eb939030284053bd148bc2c6"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-12.png",
+      "sha256": "6e46ae8eac0e6b2cb139c82d5964a6cff2a77d9d5bf89ccb09979520442f358c"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-13.png",
+      "sha256": "edfa57ef5e7dca022d0ba5da93ad42857c8f0d3e1417b9dacade90bc2fbfa94f"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-14.png",
+      "sha256": "9eefbc49f505e2e4a59b86818f0b426c5d5fb339c85358840a19bae415d49e5d"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-15.png",
+      "sha256": "c03a43cae2d877c577eba3475167b36a18aa9055867786c9d6dec949a511c014"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-16.png",
+      "sha256": "c48cfbc33139e5a449d3c563ca67f38af5f0dd3af8d37ab756e36cb37d6ea048"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-17.png",
+      "sha256": "0d33218f175e96f9db5c11fd85b73c29379c6be9597985b7b8b833a169993932"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-18.png",
+      "sha256": "e96df964e62a96bf3bc6c3212b34a5bb091efaaf2b711f3b545e5e76a7766239"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-19.png",
+      "sha256": "b34918de46391a02f75e83a3bcca024e0f91938ad506069dd29554a09936de38"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-20.png",
+      "sha256": "7e692f69743c309fcf85f2de6cf3318589f4da34d17357bac8552542ac3bf9b7"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-21.png",
+      "sha256": "371fb211cc7c385b402bfb94a400e616533ffff3c41944001e6e4755b70f9aab"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-22.png",
+      "sha256": "b2ab10fd9faba3a8104f31682436792c27abd6c52a309eab0504bbfd5287f814"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-23.png",
+      "sha256": "5b481fd91801786b1880e22ea1d3d52d3ac2fbad5694808de1b6370ceb80f8bf"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-24.png",
+      "sha256": "dce1d4b747568fdaf2e7dd7ce97a99cbaad42db4b3fc4bed96cf21c585a1bfd4"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-25.png",
+      "sha256": "0659f24f97bb54ed58ad799e42782cc57243dfa6de8d1e8269f28a60054fc244"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-26.png",
+      "sha256": "0ec018c31f81380163606d4fad21399923967de4e28a0cc0bb325979d1479498"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-27.png",
+      "sha256": "df98dea931014d1c7389dfc78e9e78c745c2463bc16485a693153da552cec772"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-28.png",
+      "sha256": "c804a3b94ee9e0d498519efc156b3f682fd79ecc46501455549748848bbbd49c"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-29.png",
+      "sha256": "c617702964a18e9eb2090540b3fe2ba379c19efb4b5478db4000d993c679f5f5"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-30.png",
+      "sha256": "e08131206d62ea8b6f44925078a35a15fb1caa3b402745afcc2a0eaf4f767102"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-31.png",
+      "sha256": "72e057229db94d9274c3c82732ce2fa66d2f08c1bc06e0d34dfd99dc0ed98b01"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-32.png",
+      "sha256": "1340f74692852f3cd8d7d7c4707600d05ddc2f86afccf89080905de370a61790"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-33.png",
+      "sha256": "a04937eb6f905aa77050c717bf4901e5ae872e9bd388eb143885f8c7ab5bdbeb"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-34.png",
+      "sha256": "2403ffce5ecec76b0310fc467642d3eab9c88b5e94a5e28c645781b2d56687ab"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-35.png",
+      "sha256": "50d5c0373bbeaa88c0cde6cdcbbb129cd48ef5a18608efac484c80e14614ab72"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-36.png",
+      "sha256": "abf104ddfc4484e5b6efc50a2d5d2b13f3e90400cf0b216adaaf968d9e2caf0a"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-37.png",
+      "sha256": "7327055904f1d99cfe1a5d8490d5c105db307a2a56292ece4156e6247710ff99"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-38.png",
+      "sha256": "f4b13915dc1153af73a28fd38d7284fc42414aa799f7f51783a7da66e59129e6"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-39.png",
+      "sha256": "058a02bea3d9c5785e02858b028e92976088d0e5cf78a809559948fa2edc92ac"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-40.png",
+      "sha256": "fcf43edeacb59e77273b2feda0f666207a5aa3a7a9c26d54bdb31071a6bbcd1c"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-41.png",
+      "sha256": "d624f4274e3e4c7ae86a4e8e9e81d967d57c6edef0ef3c55fc15c472977dd748"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-42.png",
+      "sha256": "dfb895863cda8fca166d884a1bd96adba275229f121a45c12d7226bbf8237358"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-43.png",
+      "sha256": "5be4c985e878404ef1e5d83b447314ec85aa6598ae6ca53e282304941b18c50e"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-44.png",
+      "sha256": "c8c564d288febc919924ebcb562c6782003250cf6a52bdaf797545b563839f4c"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-45.png",
+      "sha256": "a07f4584bf517b09ea2d911196404b4425e120b35f8d6ba181bec2780a8d5f19"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-46.png",
+      "sha256": "cbd872451abf86ed0a3236b7abc2fe9b71ef367e2bb270783e5573d6eb66469d"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-47.png",
+      "sha256": "b50b0288350443bd794578d6a42e67b093704752ffc6c32037712e08101ceb1b"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-48.png",
+      "sha256": "896d79ca13edd96f744c25d9625894f8a7bb6748585a9e6e03dbac6a5d718a3b"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-49.png",
+      "sha256": "4bb5c4852dd36cf5ba7247b262159902b0b1df4a879165c2feff1aff32e50490"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-50.png",
+      "sha256": "87eff8fa7a8b9c00754b5fdab3d16e4b02ccc5cbb608a4f6c2ad0b26200fb53d"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-51.png",
+      "sha256": "e5ad5f107df42e553822d6096740fbc898e7c1371474440299be8d07a6de1927"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-52.png",
+      "sha256": "d423a97d651f7acc3c8c404bcbe54c55a360dc95a389e5d18383b459346a7e50"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-53.png",
+      "sha256": "ca4ca3a51031de89c2a1f65322fadb5386051e8ecd7c74ad4764627e104123d1"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-54.png",
+      "sha256": "84e42f44ea7bc8bc8c3646901317d8ad507571b7ba91359e147f16992eb74d16"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-55.png",
+      "sha256": "21aa9b81a7f6bdfd6bb3225b43c38b426fe5f9f6964b5d4b5d50d258270cf72c"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-56.png",
+      "sha256": "ace0de47864b48a961e1e978265da74a0a6d91ac7b3aad721ad53b316ed595f3"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-57.png",
+      "sha256": "6298023e40ff4e9af1c0a444c89940ce50118acc1d22b255c507361a141a8fc1"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-58.png",
+      "sha256": "6d461472fbd3c24fb869b02b5ad7374f156e8f541f4a541cb1b271cc6bc55e5c"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-59.png",
+      "sha256": "cd94d3b078dee473f5f06635f1e98e877b178510a60bc55e7c2c521a24c8ec9a"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-60.png",
+      "sha256": "57ab31dd280844c3f50f7280d0afd6d1abe8b11c5af64cc50ac1345bdf1f7e98"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-61.png",
+      "sha256": "e5e8f185e9ef5cbeb711af47f1228de63991ac15f62a677217a28ced46ac9b45"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-62.png",
+      "sha256": "4a27ab9a9485c4c783b907911bfb00a33b5a71f95dd7e519d5d9d2dac647cfae"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-63.png",
+      "sha256": "c9b3cf43cab4642cd063000f5b864be29644a3fbd654d2816338e684affc6e49"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-64.png",
+      "sha256": "88429a0368a4a6eed2b3c0e26e5b4f506f8a2792fb67d6f798f0bbc3927fd35b"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-65.png",
+      "sha256": "fcf959c0721e5c9d369292a313447c8fe4490bc0c0830fe27267ed4e63b4e963"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-66.png",
+      "sha256": "906d4581170961ff40344352f06da348b82a25a6920e803ef2578d9a0673a877"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-67.png",
+      "sha256": "824f447d06c044b8528d1063147513c7732ba1a663d744c1c8403a6235edbb85"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-68.png",
+      "sha256": "86098eacd66cb479ecd6a94be4c38f0f33ed979b905e28009e62ac08d86f8540"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-69.png",
+      "sha256": "a2155a4268024dddc72e5462b970287d93546d7e4b091a315b20e0f5f13607cb"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-70.png",
+      "sha256": "d0e770bf25196b37e000df5df3330e85aa868deb8f1c57f95a70ddece1ce1e99"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-71.png",
+      "sha256": "6792759cb4393f1acc17491ec2c81c7f99b97db5fa1e230c91140d6add255796"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-72.png",
+      "sha256": "057110302f703314ff1bceb57c01004183cd6c99c53a91869fba0f7e8435c98b"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-73.png",
+      "sha256": "2f7dd3e5e457e31c8b0e9253c7872d4ff00786cf415277236e5f1817c64cc680"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-74.png",
+      "sha256": "2ba6120fe49e30df5d47139bd04bad4cf6ff291c4bd4eb8e0f26fe3abf527051"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-75.png",
+      "sha256": "ca22572743b308e7d674ab396fe973351b382c8830395f8c0416a1874406d879"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-76.png",
+      "sha256": "5a574eca77a377695c132ea5e41ac04a43f5296a3f48a1f1b1c4846a6bc75fd9"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-77.png",
+      "sha256": "bea7d9e622a90649db4d010abdb388e0ce7844f3db408df9f1cdf5facd630f88"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-78.png",
+      "sha256": "e035d070d996588b63e8b4800840aa5376371d040152e86b34d6a623568222e6"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-79.png",
+      "sha256": "4784393f34222224a873f693266fd5624213383741cbc6a0bbcd026fbc5e86e4"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-80.png",
+      "sha256": "cbd6460109059bbe19375235b3d3d750f6985b6d639263b1d9e661a3db05593c"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-81.png",
+      "sha256": "0219adb9c54a4c1fde94395a1d5760ab9513729db58a4240a67d1c2dbf83ff26"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-82.png",
+      "sha256": "f99adad4fd8ee7f8c1a7b1da6fdc349e1d131d55d35dfed4b298a4bc14a28172"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-83.png",
+      "sha256": "e6f9f18f02e0aaf385f0740bd3b5ff3e550d1a556cea972faf26cba74ea92648"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-84.png",
+      "sha256": "6dde91e0fd1a22cfa07a2a9941ae61bd70ff09c4a4fe1ea701b006ea9f3e4d1f"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-85.png",
+      "sha256": "886dc8002cdd0802a66e919e40c4e6e7c4be929c952a49b46007f85731624fef"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-86.png",
+      "sha256": "8833ac42dc70ff1ebf369aaacaeccc7af2547e8de0d4cc01bc6cee8968c08765"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-87.png",
+      "sha256": "e6d4e41ab5432d757d41dde28ad4db195b7ad0984b74290544e3800f88650944"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-88.png",
+      "sha256": "b26b4afdecf5831fb8c34ceb2700e57970e1b26bc4822d15ca8b1eb44a607bf5"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-89.png",
+      "sha256": "5585481eeac94514b099b33771b5e69eaafe253a6febb00e65f65a3dc1ad9f37"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-90.png",
+      "sha256": "0ae7c8ede8e7f56e28d02030308b730886f0e4145b7df0348458f7f972a77eb7"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-91.png",
+      "sha256": "191a7d1e4019343786171025e633efcba57eb17c787b547a034855508194a1ab"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-92.png",
+      "sha256": "93feaa3134de94002b70bddfa0c095364a334e0264377643adade8cdc8ea0654"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-93.png",
+      "sha256": "2faccb57ded58f977fca276e33084ef43658fd14a3e46f7d2ca216226b005ff3"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-94.png",
+      "sha256": "c88c2b0b82d84fed335c50e81b6e330aef4f707978c4d964c238b5ee7bec576c"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-95.png",
+      "sha256": "225b2d55bd62499c62148244b57a950a297f07dfc1d49d5006841cfbd9d42642"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-96.png",
+      "sha256": "65a123193ebac0b6ff012ae75fc4b231eea661949eb2574306bbad0d65963152"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-97.png",
+      "sha256": "84a33cd8a3104d103037c3ac4e4f5529b702375feb4e2d920fc1fefacc056360"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-98.png",
+      "sha256": "261d83ab2644ae6042410296863d0591ec3125ac3da72f74a6c7374698658c53"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-99.png",
+      "sha256": "7b5a0787dc3002a1a1b091ceb9479316053f2bc2f6a9e38b39c2aadb3f25288f"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-100.png",
+      "sha256": "2d86f5061ddfe3747ccd536250c04ae3527829f2d5b5b0810cf0bbd95f5cf3db"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-101.png",
+      "sha256": "e6614d6987757bb7e9048bf74de02085dce17dd70fc35f90b45aa9a83be801a5"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-102.png",
+      "sha256": "4124d0eb3694027948908f036879ad725f8fc20a0872655ef403bcd09af93b89"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-103.png",
+      "sha256": "3b58550c822b84df5f8595f68c7713b69409e4f6b8b78aa611fd2e8ebfc92131"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-104.png",
+      "sha256": "82c41ac79c6410a12cd15c7f79cd671508e1912f2d54aa8d022285e6e5d443d7"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-105.png",
+      "sha256": "120c82a36c21ad1d3b6fdb4206301d6d20087443d5d24d42c758056c3a26aa1a"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-106.png",
+      "sha256": "2705c4df7ed412830b5a1b9c6d824c94fd86aa5d133b669efd30f89d087c1c69"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-107.png",
+      "sha256": "ec9939e8610fe8f83ec0704dd3d62e89bf99314f5e8aed166198ab99582932fc"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-108.png",
+      "sha256": "508d79588f8a48b735642f4714f9ef571d0c04e805653d64facaafb460f100b1"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-109.png",
+      "sha256": "1bb6723eb9bf5a764a18551b6b2247ea0fee164a8264bbb7b188caaf0b1bee2c"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-110.png",
+      "sha256": "13b80dfdbd9c29433a6089e5ec5afdc97d84b927dadb7a2a2f8c00ada9299e97"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-111.png",
+      "sha256": "e34b5c4d303c56d89ce2f619a044b4d71b59bc6d9fae9818ed75eaa0c61eb94e"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-112.png",
+      "sha256": "a70d98986105127b31d6c69c1028d7dc576262cac174cf84f9651d2c2a697ea3"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-113.png",
+      "sha256": "9974836227c4b9526f0fd0f52e4bb30e9b787fd7fe7524a454449b74cd6a6651"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-114.png",
+      "sha256": "8abdea601ee98373ae0e697a23412a208b3d76229229a72bdf3bf94424889ec6"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-115.png",
+      "sha256": "f836f2ef6b52513e372bb79c303ccc3348de9124acd3804967d7a3ad8fa50f49"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-116.png",
+      "sha256": "f2460e60f7a465b140934fe677b838034bad68a2dc31fa2ffba19e6b6a90003d"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-117.png",
+      "sha256": "955a5a68b51de4f45f25f4f51bee0bfd5c81944a1f90defaa83093b795ee4952"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-118.png",
+      "sha256": "861402446d8ef2697eb4a8c0ba2a0154135e4e7afeb33c67ef9a7c12569336c1"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-119.png",
+      "sha256": "08cacd7d9bba2ca1776076ffb101ace837f5ae5c2a9bc11910fbe1fb4d5cea9b"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-120.png",
+      "sha256": "1aba47e57f9478100762e7c13217926ab7a5ded34b94e5610e1678f209d5c933"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-121.png",
+      "sha256": "5d4d948fcdd0755e59be45f903691d375ddaaa7382f3b82940f1efc8412bac8a"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-122.png",
+      "sha256": "b48a515bc5b2a38f39a55e7f23cfafcde73f229a1043c2f4ebac07ac76871d7b"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-123.png",
+      "sha256": "c73f92974a630785649eb689ce6b4a26210a7a4f9015d62510e54f1836788e90"
+    },
+    {
+      "file": "full_page_previews/all_JASPAR_pairs/page-124.png",
+      "sha256": "023104af5b1aeb997404ec9314d18795bdd4e19f122d1e6620344d58f8f76747"
+    }
+  ],
+  "atlas_actual_review_sha256": "641235372bd03fb3466358dbbd5ff8522e5a8e0aa7ca88b179de4751b446b598",
+  "current_word_review_sha256": "b6501ede92b99fc3edbdb09d17ed6c41dc2e9385dd5a133b6a11834bd28cb480",
+  "current_DOCX_sha256": "a97a1a695d2ac0971c9733eb2f4f67f37ff0c02ffbf0cab93f1f21b0bc61f287",
+  "original_frozen_figure_review": {
+    "path": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\\u8bba\u6587\u5b9a\u7a3f\\R003_TSS_TES_motif\\v002\\reproducibility\\verification\\final_figure_visual_receipt.json",
+    "sha256": "0a64d0be14182b2c0b927e12f4f528ede31faa63aa791089cd6ef5620b048266"
+  },
+  "findings": "No clipping/overlap in new pages. All 68 classes separately displayed; black IDs/swatch retain shallow-colour readability. Parent 141 full-page images exact, inheriting actual prior review. Document all8 pages actually reviewed. Journal final width/author review pending."
 }

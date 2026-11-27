@@ -36,7 +36,7 @@ The ROC chance reference is the grey diagonal. The native HiLearn PR diagonal op
 
 ## Runtime and fonts
 
-Figure 2 requires standard R and Cairo; Figures 1, 3, S1 and S2 use their documented Python environments. Arial is required for the selected typography. The Python ROC/PR dependencies are in `figure/requirements.txt`; `--font-family` and `--font-file` allow an installed font choice for that module. Fonts are not redistributed. The actual family is written in the reproduction record. Typography follows each selected source figure; Figure 3 uses two A4 pages, each containing a 183 x 170 mm vector artwork at physical scale 1:1. PDF/SVG exports preserve editable vector elements; inspect the regenerated output at its final publication size.
+Figure 2 requires standard R and Cairo; Figures 1, 3, S1 and S2 use their documented Python environments. Arial is required for the selected typography. The Python ROC/PR dependencies are in `figure/requirements.txt`; `--font-family` and `--font-file` allow an installed font choice for that module. Fonts are not redistributed. The actual family is written in the reproduction record. Typography follows each selected source figure; the current Figure 3 uses A4 PDFs with 2/16/124/1/6 pages and embedded Arial ordinary labels at least 8.5 pt. PDF/SVG exports preserve editable vector elements; inspect the regenerated output at its final publication size.
 
 ## CPM deciles
 
@@ -59,101 +59,103 @@ training/library-selection uncertainty. Range restriction affects within-group r
 
 ## Figure 3: nucleotide contributions and motif positions
 
-[Figure 3](../plotting/figure3/README.md) now spans two A4 pages. Page 1 contains three species rows:
-a, Arabidopsis; b, maize; c, wheat. The supplied summaries contain 48 raw
-contribution curves, 70 stored arrays in total and 420 original motif-bin
-records. Reproduction redraws these frozen inputs and their recorded classes;
-it does not rerun model inference, attribution, motif discovery, class assignment
-or gene-level statistics.
+The current [Figure 3](../plotting/figure3/README.md) is the support-60 reporting
+catalogue: **111 motifs (53 positive/58 negative), 73,869 supporting seqlets**.
+Its two-page overview is accompanied by a complete 16-page similarity-tree/logo
+book and a 124-page JASPAR alignment book. The [earlier seven-motif version](../preview/figure3/versions/v001/README.md)
+is preserved separately. These versions must not be pooled.
 
-### Gene-anchor cohort and contribution means
+### Nucleotide contribution means
 
-The source analysis used protein-coding gene features on held-out chromosomes
-3 (Arabidopsis), 6 (maize) and 3A/3B/3D (wheat). TSS and TES are the annotated
-gene start and end in transcriptional orientation; TES is not an experimentally
-measured termination site. Each anchor cohort required a same-strand final
-experimental peak overlapping the anchor ±2-kb search region. TSS and TES
-were selected separately, without filtering on prediction correctness.
-Their cohort sizes are 4,134/4,140, 1,792/1,795 and 4,496/4,821, respectively.
-These regions were held out during model training and selection, but their use
-for motif discovery does not constitute independent validation of those motifs.
+The TSS/TES cohorts contain 4,134/4,140 Arabidopsis, 1,792/1,795 maize and
+4,496/4,821 wheat genes. Each gene-anchor position uses its actual valid-gene
+denominator n(x), shared across all A/C/G/T channels and contribution signs.
+Positive and negative actual contributions are summed separately over valid
+genes; contributions with the opposite sign contribute zero. Missing positions
+are excluded rather than imputed with zeros. Curves are unsmoothed, in local
+window-logit units, and are not averages conditional on carrying a nucleotide or
+a motif. Frozen 1,024-bp window attributions supplied the central 128-bp owned
+positions. Negative-strand coordinates/channels are oriented to transcription
+after attribution without reversing contribution signs. See the complete
+[editable Methods/Results](figure3/README.md) for DeepLIFT/reference details.
 
-Frozen contributions came from Captum DeepLIFT Rescale to the matching-strand
-pre-sigmoid logit, averaged over 25 dinucleotide-shuffled references under strict
-FP32. Each intact model input was 1,024 bp, with its central 128 bp assigned to
-the displayed profile. Gene-internal half-length and valid-DNA constraints were
-retained; unavailable positions were not replaced with zeros. Negative-strand
-genes were oriented by reverse complementation without reversing contribution
-signs. For each base and position, the positive part and negative part were
-summed separately and divided by the same count of all valid genes, n(x),
-including genes with a zero contribution for that base/sign. The denominator
-is not restricted to genes carrying that base or that sign. N denotes the
-selected cohort. The curves span ±1,000 bp and are unsmoothed.
+### Seqlet selection and reported motif support
 
-### Seqlets, motif support and plotted counts
+The documented upstream calculation used signed 21-bp actual-contribution sums,
+a legacy fitted null/isotonic initial FDR target of 0.01, and joint passing-fraction
+bounds of 0.03/0.20. A percentile override can replace the initial thresholds;
+it does **not** certify a final 1% FDR. Non-maximum suppression selected physical
+centres and added 5-bp flanks on each side to form 31-bp initial seqlets.
 
-Discovery used a 21-bp core plus 5-bp flanks, a target seqlet FDR of 0.01 and
-modiscolite 2.5.2. The primary catalogue requires same-sign candidate pools >100 and minimum final support 30; support
-counts the complete motif membership before display cropping, not genes,
-biological replicates or a minimum count in each bin. Support 30 was selected
-after exploratory 20/30/40 comparisons; the frozen support-60 baseline was
-retained. The target seqlet FDR is not a final motif-significance p value.
+Each species/sign pool entered clustering only if it contained **more than 100**
+seqlets. The completed parent catalogue used support 30 and an internal subcluster
+floor of 50. A subsequent unique-physical-support **>=60 reporting filter** retained
+111 of 115 parent motifs: Arabidopsis 29 (15+/14-), maize 30 (15+/15-), wheat 52
+(23+/29-). Their supporting-seqlet totals are 22,820/15,296/35,753. This was not
+a new clustering run with `final_min_cluster_size=60`.
 
-The positions are the original 31-bp candidate centers, not the centers of the
-subsequently aligned 14-bp motifs. Within a motif, mappings are deduplicated by
-model, chromosome, strand head, physical center, gene and anchor. One physical
-member can still map to several eligible gene anchors. Each mapped instance
-contributes once to its 50-bp bin. The TSS segment [−1,000, 500) and TES segment
-[−500, 1,000) are concatenated for display, not joined into a continuous gene
-body. Cropping affects display only; it does not repeat discovery.
+### Position counts and contribution signs
 
-| Species | Source motifs | Physical motif members | Displayed TSS instances | Displayed TES instances | Total displayed instances |
-|---|---:|---:|---:|---:|---:|
-| Arabidopsis | 3 | 211 | 63 | 96 | 159 |
-| Maize | 3 | 108 | 25 | 44 | 69 |
-| Wheat | 1 | 30 | 20 | 8 | 28 |
+Counts use original initial-seqlet centres assigned to retained motif members,
+mapped to eligible gene-anchor intervals and oriented by gene strand. They do not
+count the genomic location of an abstract motif matrix or ordinary PWM-scan hits.
+A physical seqlet can map to more than one eligible gene-anchor instance.
 
-The stacked bars show raw gene-anchor instances, not genomic motif-scan hits,
-contribution amplitudes, independent genes or opportunity-normalized rates.
-Different cohort sizes and observable sequence opportunities preclude treating
-raw count differences as differences in species-wide motif density. All seven
-retained motifs have positive contributions; this sign is not genomic strand.
+Raw 50-bp bins concatenate TSS [-1000,500) and TES [-500,1000); the joined axis is
+not a scaled gene body. The displayed TSS/TES instance totals are 9,635/10,293
+for Arabidopsis, 6,106/5,382 for maize and 12,607/16,305 for wheat. Orange bars
+represent positive-contribution members; blue bars mirror negative-contribution
+members below zero. Actual counts are nonnegative. Sign is neither genomic
+strand nor an experimental correlation or demonstrated activating/repressive
+function. Counts are descriptive, without position-enrichment tests or
+normalization by the number of genes.
 
-### Descriptive classes and consensus sequences
+### Descriptive sequence classes and positional colours
 
-The seven source motifs form five exploratory sequence-similarity classes.
-Eligible ungapped forward/reverse-complement alignments have at least 10 bp
-overlap and cover at least 75% of each motif's self-information. The best eligible
-flattened-PPM Pearson correlation must reach 0.80, with complete-link grouping.
-These are project-specific descriptive rules chosen after inspecting results,
-not significance thresholds or a recovery of the original DeepCRE grouping
-parameters. The five classes are not a cut of the separate Smith–Waterman
-background tree.
+The 111 motifs form 68 descriptive sequence-similarity classes using the documented complete-link long-overlap PPM Pearson rule. Positional bars use shared class colours across species and contribution signs. The main view shows the 12 classes with the most displayed gene-anchor instances (33,230/60,328; 55.1%); grey Other sums the remaining 56 separate classes. This display selection is not a significance or biological-importance ranking. A full-width positional sheet, a six-page atlas containing every class, and complete membership/count tables accompany the main view. These descriptive classes do not establish TF families or shared regulatory function.
 
-| Class | Source motifs and original-orientation 5′→3′ consensus |
-|---|---|
-| C1, A/T-rich | At-M1: `AACAAAACAAAAAA`; Zm-M2: `TTTTTTTTTTTTTT` |
-| C2, ACATCA / A-rich | At-M2: `ACATCAGAAACAAA` |
-| C3, CT-rich | At-M3: `TCTCCTTCTTTTTC` |
-| C4, CTGTA-core | Zm-M1: `CTTTTTACTGTAGC` |
-| C5, G/C-rich | Zm-M3: `GGGGGGGGGGGGGG`; Ta-M1: `GGGGGAGAGGAGGG` |
+The classification uses forward/reverse-complement ungapped maximal overlaps of at least 10 bp, at least 75% information coverage in both motifs, and raw flattened-PPM Pearson r >=0.80. Complete-link merging requires every pair in a class to pass. A class label is the canonical-orientation consensus of its medoid member, chosen by greatest mean within-class eligible PCC; the membership table records its identity and orientation. Representative labels do not require every individual seqlet to have that exact sequence. Class colours are independent of DNA strand and contribution amplitude, and the class grouping is not a cut of the saved tree.
 
-Each 14-bp consensus takes the highest-probability base at each PPM position;
-it is not an exact sequence shared by every member. Zm-M2 was reverse-complemented
-for grouping with At-M1 but retains its original poly-T orientation in the
-legend. C1 and C5 each contain two distinct motifs. The frozen class labels do
-not establish TF identity, evolutionary homology or shared function; several
-patterns are low complexity. The display is informed by
-[DeepCRE Figure 3](https://www.nature.com/articles/s41467-024-47744-0/figures/3),
-but its model, cohort, discovery and explicitly recorded 50-bp counting rules
-are project-specific. The original paper's exact Figure 3b bin and coordinate
-conventions have not been established, so raw heights are not directly matched.
+### Sequence-information logos and saved tree
 
+All 111 full 14-bp PPM profiles and tree leaves are preserved in the complete
+appendix. The descriptive similarity tree reuses its frozen linkage; drawing
+does not re-estimate the tree or transfer the earlier five C classes. Linkage
+heights do not represent evolutionary distances or identify TF families.
 
-### Frozen tree and JASPAR comparison in the current two-page Figure 3
+Query and reference logos both show probability times column information
+(2 minus Shannon entropy, in bits) with a uniform background and no small-sample
+correction. They are sequence-information logos, not base-attribution tracks.
+Contribution sign describes the source seqlet pool, not the sign of logo height.
 
-Page 1 d shows the original background tree: Smith-Waterman/ALLR-derived pairwise distances form distance-profile rows; Euclidean distances between these rows were clustered by average linkage. The saved six linkage merges, heights and seven-leaf order are reused exactly. This is not a direct precomputed-distance linkage or an evolutionary tree. The five long-PCC C classes provide ring colors and are not a cut of this tree. Page 1 e contains every complete original-orientation 14-bp PPM and its argmax consensus.
+### Database matches and the six overview examples
 
-Page 2 contains every existing significant JASPAR 2026 CORE plants match meeting q below 0.05 and overlap of at least 6 bp: At-M1 7, At-M3 4 and Zm-M2 11 pairs (22 pairs, 14 unique reference profiles). Full original/oriented target PPMs and actual Tomtom offsets are retained. The shared domain is [-6,24] bp; gray marks query [0,14). All logos use 0-2 bits, probability times column information under a uniform background, without display pseudocount or small-sample correction. The source retains exact q values; labels use three significant digits. These annotations do not uniquely identify a TF or demonstrate binding/function.
+The frozen JASPAR 2026 CORE plant search used 927 reference profiles. All
+102,897 original per-query comparison rows for the 111 surviving queries are
+retained, without rerunning Tomtom or recalculating its p/q values. There are
+**494 pairs** with original reported **q <0.05** and actual overlap **>=6 bp**,
+from **25 query motifs** and **117 distinct reference profiles**. A query can
+match several profiles; a reference can match several queries. These are
+pair-level sequence similarities, not 494 independently identified TFs. The
+reported q values are the original per-query database-search values; no additional
+correction across query motifs is claimed. The remaining 86 queries have no
+qualifying match, which does not establish an absence of regulatory function.
 
-The [complete Methods/Results document package](figure3/README.md) covers both nucleotide attribution and motif analysis. Current reproduction remains display-only: it does not repeat attribution, seqlet discovery, class inference, database matching or gene-level mapping.
+The main overview selects **one pair per species and contribution sign**, ranked
+by q, then p, query identifier and target identifier. All six strata have a match.
+The complete alignment appendix retains every qualifying pair and the full
+reference matrices at their original offsets/orientations. A reference (+/-)
+label is alignment orientation, independent of model-contribution sign.
+Database similarity does not establish TF occupancy, a unique responsible TF,
+RNA-polymerase pausing or a regulatory mechanism.
+
+### Reproduction boundary
+
+The portable drawing package starts from the frozen numerical outputs, PPMs,
+saved linkage, original Tomtom rows and complete aligned reference matrices.
+It regenerates displays and documents without weights, raw sequencing reads,
+new attribution, candidate extraction, motif discovery or database searches.
+The [calculation protocol](figure3/calculation_protocol.md) distinguishes the
+upstream methods from these display-only commands. Original full Windows/server
+paths and execution history remain in the author's frozen local result package;
+the public entry uses repository-relative inputs and explicit output/font paths.

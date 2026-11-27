@@ -1,0 +1,43 @@
+{
+  "schema": "root_actual_word_visual_review_v004",
+  "reviewed_utc": "2026-11-27T02:37:34.252947+00:00",
+  "passed": true,
+  "DOCX_sha256": "a97a1a695d2ac0971c9733eb2f4f67f37ff0c02ffbf0cab93f1f21b0bc61f287",
+  "pages": 8,
+  "actual_full_page_images_viewed": true,
+  "findings": "All eight pages actually inspected. New classification and position Methods and Results readable; species italics retained; references and disclosure intact; no clipping, overlaps, missing glyphs or blank content pages. Author review and final journal style remain pending.",
+  "images": [
+    {
+      "file": "page-1.png",
+      "sha256": "f11d8d7fb7a1eb828d16557bd0ba0c8c0da7e5c13671595600729a579c5eac32"
+    },
+    {
+      "file": "page-2.png",
+      "sha256": "43fb0ff93620b899eafd71d7f26994803f448776b05f9df9b49f07a843f3af17"
+    },
+    {
+      "file": "page-3.png",
+      "sha256": "197c32abfa8d5f179d9f74dadcd2e14e32187434af72d39e94e65ad967014a3e"
+    },
+    {
+      "file": "page-4.png",
+      "sha256": "509f42d6eac70f1ba3a7f89b46dfeba509b01b2c8added9d65401f50c5e815d0"
+    },
+    {
+      "file": "page-5.png",
+      "sha256": "b8abbe402a480070faf128adfaf492091946621b704b6aab93ef28737a5fceda"
+    },
+    {
+      "file": "page-6.png",
+      "sha256": "21f18dac9781bb74d652a0421f1d098c4a7faec774a4e036afca1f07d190fa66"
+    },
+    {
+      "file": "page-7.png",
+      "sha256": "16c3d9dcc12146a377efa5a9b5f3f14383c802946983c37853cc659103fda2ed"
+    },
+    {
+      "file": "page-8.png",
+      "sha256": "cdd291cc0fe4d5fe7a032e5c9a82007543b6fc9cb30f6e4964a57946532ddf91"
+    }
+  ]
+}

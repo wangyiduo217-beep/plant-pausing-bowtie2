@@ -1,0 +1,27 @@
+{
+  "regular": {
+    "name": "Arial",
+    "path": "C:\\Windows\\Fonts\\arial.ttf",
+    "sha256": "baa251526d6862712a58e613ef451d8a2b60482142ec6aab1d47fb8e23e21a7c"
+  },
+  "bold": {
+    "name": "Arial",
+    "path": "C:\\Windows\\Fonts\\arialbd.ttf",
+    "sha256": "8df7a2c69fc4044835814899534e5fee6e72f78285b5a6dcb19531142b51d742"
+  },
+  "italic": {
+    "name": "Arial",
+    "path": "C:\\Windows\\Fonts\\ariali.ttf",
+    "sha256": "090b89742910172c69e1fd3b1814ad4e482a1c712b87d24e96b377beaac3a6d1"
+  },
+  "mode": "genuine_Arial_files",
+  "pdf_use14corefonts": false,
+  "label_fonts_embedded": true,
+  "nucleotide_logo_outline_font": {
+    "name": "Arial",
+    "face_style": "Bold",
+    "path": "C:\\Windows\\Fonts\\arialbd.ttf",
+    "sha256": "8df7a2c69fc4044835814899534e5fee6e72f78285b5a6dcb19531142b51d742",
+    "role": "Nucleotide information-height vector outlines, not ordinary labels; this face is not claimed to be Arial unless it actually is."
+  }
+}

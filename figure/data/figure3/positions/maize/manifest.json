@@ -1,0 +1,23 @@
+{
+  "status": "counts_complete",
+  "n_patterns": 30,
+  "n_exported_members": 15296,
+  "n_physical_members": 15296,
+  "n_exact_duplicate_members_removed": 0,
+  "n_gene_anchor_instances": 15733,
+  "n_initial_members_without_full31_eligible_mapping": 0,
+  "position": "Initial31 candidate center tracked through per-candidate example_idx; final aligned midpoint is recorded but never used for counting",
+  "exposure": "Full31-valid center opportunity count per gene-anchor; same missing-DNA and half-gene masks",
+  "binning": "50 bp half-open bins from -1000; final bin [950,1001) includes +1000 and has 51 bases",
+  "normalization": "Count / eligible gene-anchor center bases * 1e6; NA when no exposure",
+  "deduplication": "One pattern/site/head counts once per gene-anchor; sites may legitimately map to multiple genes/anchors",
+  "sources": {
+    "discovery_manifest_sha256": "1985009226671c16ec19f902309a98c4f998090de19e97dbe6fcad105787d02b",
+    "tiles_sha256": "1f68eb8f18215f4c239134fdfecea88553ba4e09e020baf08ef919c5eed2f8a0",
+    "exposure_sha256": "6e95aaaa1e2e1f852fbe5887cc613ad6e025b2466ccfb93e1ba2499f1af1cb23"
+  },
+  "script_sha256": "c44759c6249f4228f0cd4ad64da5f9f891e173848e5ebe2dacdff296c0fbb3dc",
+  "reporting_filter": true,
+  "reporting_min_support": 60,
+  "source_position_manifest_sha256": "36fc613ffaefb441eba9796c98019a2bd45528ab6173e5ab76904f3e1d1a3274"
+}

@@ -1,0 +1,322 @@
+{
+  "schema": "class_position_counts_68_complete_verification_v1",
+  "status": "all_class_bins_exact_aggregate_preserved",
+  "matrix_axes": [
+    "class",
+    "species",
+    "contribution_sign",
+    "concatenated_50bp_bin"
+  ],
+  "matrix_shape": [
+    68,
+    3,
+    2,
+    60
+  ],
+  "class_ids": [
+    "SC01",
+    "SC02",
+    "SC03",
+    "SC04",
+    "SC05",
+    "SC06",
+    "SC07",
+    "SC08",
+    "SC09",
+    "SC10",
+    "SC11",
+    "SC12",
+    "SC13",
+    "SC14",
+    "SC15",
+    "SC16",
+    "SC17",
+    "SC18",
+    "SC19",
+    "SC20",
+    "SC21",
+    "SC22",
+    "SC23",
+    "SC24",
+    "SC25",
+    "SC26",
+    "SC27",
+    "SC28",
+    "SC29",
+    "SC30",
+    "SC31",
+    "SC32",
+    "SC33",
+    "SC34",
+    "SC35",
+    "SC36",
+    "SC37",
+    "SC38",
+    "SC39",
+    "SC40",
+    "SC41",
+    "SC42",
+    "SC43",
+    "SC44",
+    "SC45",
+    "SC46",
+    "SC47",
+    "SC48",
+    "SC49",
+    "SC50",
+    "SC51",
+    "SC52",
+    "SC53",
+    "SC54",
+    "SC55",
+    "SC56",
+    "SC57",
+    "SC58",
+    "SC59",
+    "SC60",
+    "SC61",
+    "SC62",
+    "SC63",
+    "SC64",
+    "SC65",
+    "SC66",
+    "SC67",
+    "SC68"
+  ],
+  "species": [
+    "arabidopsis",
+    "maize",
+    "wheat"
+  ],
+  "contribution_signs": [
+    "positive",
+    "negative"
+  ],
+  "dtype": "int64",
+  "matrix_array_sha256": "64d195c41ea3afa56b21256acb1c585c872bf737a76dd1ff7807c9290976fc62",
+  "source_gene_anchor_rows": 80499,
+  "displayed_gene_anchor_instances": 60328,
+  "motifs_assigned_once": 111,
+  "class_count": 68,
+  "singleton_classes": 35,
+  "cross_species_classes": 21,
+  "mixed_sign_classes": 8,
+  "class_size_maximum": 4,
+  "all_6_original_total_vectors_exact": true,
+  "total_checks": [
+    {
+      "species": "arabidopsis",
+      "contribution_sign": "positive",
+      "array_sha256": "2a44e6c6043116546829679a4a095545f3ee204b01fbf53b8de780bd0ac1bf6d",
+      "instances": 13994,
+      "all_60_bins_exact": true
+    },
+    {
+      "species": "arabidopsis",
+      "contribution_sign": "negative",
+      "array_sha256": "a560dd90890b9dcb96fcdb32a77794c1ae0a18c6c55a21b69eb50795f752c902",
+      "instances": 5934,
+      "all_60_bins_exact": true
+    },
+    {
+      "species": "maize",
+      "contribution_sign": "positive",
+      "array_sha256": "bd4f327349dffff5edb932d4de6f163268b1c672a4c29273b46b1e7fe3c82412",
+      "instances": 7320,
+      "all_60_bins_exact": true
+    },
+    {
+      "species": "maize",
+      "contribution_sign": "negative",
+      "array_sha256": "fdde488b792288df43ac344bb6009cbc4d6f3adc26aaedacf1cc00d83051543a",
+      "instances": 4168,
+      "all_60_bins_exact": true
+    },
+    {
+      "species": "wheat",
+      "contribution_sign": "positive",
+      "array_sha256": "5f8d8686e379f3c562d930973d761a6077e31d56a28063a982e9827fe5120eaa",
+      "instances": 17585,
+      "all_60_bins_exact": true
+    },
+    {
+      "species": "wheat",
+      "contribution_sign": "negative",
+      "array_sha256": "25669b00a64f3e76d779168c195cc4b53bee65cebcd82964296914c1c7b78f07",
+      "instances": 11327,
+      "all_60_bins_exact": true
+    }
+  ],
+  "original_curve_block_hashes_preserved": {
+    "arabidopsis__TSS__positive": "2f9e9c1da194e96aacb708314b4759d76263a0423b206e20c163be22fb2ecdef",
+    "arabidopsis__TSS__negative": "031afbcfc21bccffa50bf35fdcc7197646256b3400116c36fe24a32b320d6615",
+    "arabidopsis__TES__positive": "a7379ce4c0be522d0e41e73f12981e792f1fc58a03ef99ad40868b1bf7d9196d",
+    "arabidopsis__TES__negative": "d3db0b2196cb4e68681c40b8a3ce7d7b8da9c06d115c87c5231d590e315cbb27",
+    "maize__TSS__positive": "c92ab13633aad0b71079578a34d222e3361f9ca6556e1065cd1f9d320b7ef367",
+    "maize__TSS__negative": "e561d1f0f37c239e53226c619ec4fe4656bb027674c8f98e1c061f3a361a9751",
+    "maize__TES__positive": "ea4005ac942848d7ec720bf0ed79dab6c88be8bed0ba5de777b516603d37afbd",
+    "maize__TES__negative": "87a7a4a5352d69c8f18c6e88816279da8fdc0e85fc01b3c86ee763a14100436d",
+    "wheat__TSS__positive": "6b23ae77a9b3e6b921c447011c69044ee65bd20d4e542ee1595d722b3575a617",
+    "wheat__TSS__negative": "98bdfae8328a0bb6a66b587b5d4c4f8aa99b0cd6a4da109b36fc2668975cf5f1",
+    "wheat__TES__positive": "0c0fda798bcbea38f31f700638d309d749956181bdc691ad76d357ff9a2b967b",
+    "wheat__TES__negative": "34e26f9ad4fa1135f802e6110649a06bd27ce21271ed592092b95928af212fbb"
+  },
+  "source_bindings": {
+    "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\independent_sequence_classes_20261127\\portable_candidate_classes.json": "a4da9e22ef13a97947296dc65f383c32f6c45b4051531eec759da6ac8848f656",
+    "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\plot_data_stage\\figure\\data\\figure3\\plot_metadata.json": "bebc0a1d16573b06601d011f3367bca59a911eec26df76b1d4512f259383a43c",
+    "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\plot_data_stage\\figure\\data\\figure3\\positions\\arabidopsis\\gene_anchor_seqlets.tsv": "7bd62d61be97d33f78a50b882253850928cbb0b2acaed12bdba00e4616f2800e",
+    "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\plot_data_stage\\figure\\data\\figure3\\positions\\maize\\gene_anchor_seqlets.tsv": "561a86af110ca4c156001a1f8ec828ad6788067b70f6e230b951fba835f2a5fa",
+    "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\plot_data_stage\\figure\\data\\figure3\\positions\\wheat\\gene_anchor_seqlets.tsv": "aa3432fb75ee6c1b9395a1758f6a542821488289315bb94adcce18bcc6c16507"
+  },
+  "source_input_files_changed": false,
+  "new_scientific_inference_or_database_statistics": false,
+  "display_intervals": {
+    "TSS": [
+      -1000,
+      500
+    ],
+    "TES": [
+      -500,
+      1000
+    ]
+  },
+  "interval_convention": "half-open; source +1000 endpoint excluded from displayed TES",
+  "label_RC_changes_positions_or_contribution_sign": false,
+  "excluded_exact_upper_boundaries": [
+    {
+      "species": "arabidopsis",
+      "anchor": "TES",
+      "count": 24
+    },
+    {
+      "species": "arabidopsis",
+      "anchor": "TSS",
+      "count": 10
+    },
+    {
+      "species": "maize",
+      "anchor": "TES",
+      "count": 15
+    },
+    {
+      "species": "maize",
+      "anchor": "TSS",
+      "count": 3
+    },
+    {
+      "species": "wheat",
+      "anchor": "TES",
+      "count": 47
+    },
+    {
+      "species": "wheat",
+      "anchor": "TSS",
+      "count": 10
+    }
+  ],
+  "main_selection": {
+    "rule": "Descending total displayed gene-anchor instances across all three species and both contribution signs; stable class-ID tie break",
+    "top12": [
+      "SC24",
+      "SC13",
+      "SC27",
+      "SC01",
+      "SC02",
+      "SC03",
+      "SC48",
+      "SC36",
+      "SC05",
+      "SC54",
+      "SC07",
+      "SC25"
+    ],
+    "Other_members": [
+      "SC06",
+      "SC12",
+      "SC44",
+      "SC35",
+      "SC04",
+      "SC14",
+      "SC31",
+      "SC56",
+      "SC58",
+      "SC52",
+      "SC37",
+      "SC50",
+      "SC55",
+      "SC11",
+      "SC32",
+      "SC59",
+      "SC49",
+      "SC16",
+      "SC33",
+      "SC26",
+      "SC08",
+      "SC57",
+      "SC34",
+      "SC61",
+      "SC42",
+      "SC28",
+      "SC43",
+      "SC15",
+      "SC62",
+      "SC51",
+      "SC29",
+      "SC18",
+      "SC30",
+      "SC17",
+      "SC60",
+      "SC63",
+      "SC66",
+      "SC19",
+      "SC09",
+      "SC64",
+      "SC20",
+      "SC38",
+      "SC10",
+      "SC65",
+      "SC40",
+      "SC39",
+      "SC21",
+      "SC22",
+      "SC41",
+      "SC23",
+      "SC53",
+      "SC45",
+      "SC46",
+      "SC67",
+      "SC68",
+      "SC47"
+    ],
+    "Other_scope": "Residual sum of 56 descriptive classes, not one biological or sequence class",
+    "top12_instances": 33230,
+    "top12_fraction": 0.5508221721257127,
+    "Other_instances": 27098,
+    "Other_fraction": 0.4491778278742872,
+    "species_coverage": [
+      {
+        "species": "arabidopsis",
+        "all_instances": 19928,
+        "top12_instances": 12394,
+        "top12_fraction": 0.621938980329185
+      },
+      {
+        "species": "maize",
+        "all_instances": 11488,
+        "top12_instances": 5620,
+        "top12_fraction": 0.48920612813370473
+      },
+      {
+        "species": "wheat",
+        "all_instances": 28912,
+        "top12_instances": 15216,
+        "top12_fraction": 0.5262866629773104
+      }
+    ]
+  },
+  "matrix_file_sha256": "1582422cb51f8c150032dc74e8f063b53689b37aa5f53a0aa359cbb037ed6c6f",
+  "generation_program": {
+    "path": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\build_class_position_inputs.py",
+    "sha256": "4a5b43424f82da706f6e3ecb9a4a9c4161ebd3facdd2ea504af0af3d506c661c"
+  }
+}

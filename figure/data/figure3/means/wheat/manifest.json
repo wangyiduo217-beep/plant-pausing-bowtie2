@@ -1,0 +1,320 @@
+{
+  "schema": "groseq_matching_captum_means_v1",
+  "complete": true,
+  "species": "wheat",
+  "created_utc": "2026-11-20T02:31:33.766353+00:00",
+  "profiles_sha256": "e2e92aa19f163ee6f723ab34ae68ebc9af34674bc7ca136ddb49eb6af88b2f7d",
+  "script_sha256": "7f5bcc193dd74de082378c251cc6b809f091dcdf357ab13c755ea323a98310f8",
+  "attribution_file": "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/finalization/wheat/wheat.audited.vds.h5",
+  "attribution_file_stat": {
+    "bytes": 123767,
+    "mtime_ns": 1795141836774683425,
+    "inode": 185404238,
+    "device": 2048
+  },
+  "attribution_file_is_virtual": true,
+  "source_files_stat": {
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/finalization/wheat/wheat.audited.vds.h5": {
+      "bytes": 123767,
+      "mtime_ns": 1795141836774683425,
+      "inode": 185404238,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000000000_000000256.h5": {
+      "bytes": 11236860,
+      "mtime_ns": 1795058019051035459,
+      "inode": 184690705,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000000256_000004352.h5": {
+      "bytes": 179191575,
+      "mtime_ns": 1795106102065886440,
+      "inode": 184690794,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000004352_000008448.h5": {
+      "bytes": 179193790,
+      "mtime_ns": 1795106220014425567,
+      "inode": 184690795,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000008448_000012544.h5": {
+      "bytes": 179205667,
+      "mtime_ns": 1795108041563221184,
+      "inode": 184690796,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000012544_000016640.h5": {
+      "bytes": 179238913,
+      "mtime_ns": 1795108832016327996,
+      "inode": 184690797,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000016640_000020736.h5": {
+      "bytes": 179290514,
+      "mtime_ns": 1795108952904284103,
+      "inode": 184690798,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000020736_000024832.h5": {
+      "bytes": 179230215,
+      "mtime_ns": 1795110901001682321,
+      "inode": 184690799,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000024832_000028928.h5": {
+      "bytes": 179246619,
+      "mtime_ns": 1795112455609158710,
+      "inode": 184690800,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000028928_000033024.h5": {
+      "bytes": 179195657,
+      "mtime_ns": 1795112612978314862,
+      "inode": 184690801,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000033024_000037120.h5": {
+      "bytes": 179191120,
+      "mtime_ns": 1795114963409967751,
+      "inode": 184690802,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000037120_000041216.h5": {
+      "bytes": 179190642,
+      "mtime_ns": 1795115824649708337,
+      "inode": 184690803,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000041216_000045312.h5": {
+      "bytes": 179224142,
+      "mtime_ns": 1795115957654274704,
+      "inode": 184690804,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000045312_000049408.h5": {
+      "bytes": 179189341,
+      "mtime_ns": 1795117727444859567,
+      "inode": 184690805,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000049408_000053504.h5": {
+      "bytes": 179222421,
+      "mtime_ns": 1795118516866361998,
+      "inode": 184690806,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000053504_000057600.h5": {
+      "bytes": 179254453,
+      "mtime_ns": 1795118691282605900,
+      "inode": 184690807,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000057600_000061696.h5": {
+      "bytes": 179195821,
+      "mtime_ns": 1795120453338561216,
+      "inode": 184690808,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000061696_000065792.h5": {
+      "bytes": 179247508,
+      "mtime_ns": 1795121230632206157,
+      "inode": 184690809,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000065792_000069888.h5": {
+      "bytes": 179265376,
+      "mtime_ns": 1795121410648638385,
+      "inode": 184690810,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000069888_000073984.h5": {
+      "bytes": 179253924,
+      "mtime_ns": 1795123183237631487,
+      "inode": 184690811,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000073984_000078080.h5": {
+      "bytes": 179257197,
+      "mtime_ns": 1795124347470800444,
+      "inode": 184690812,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000078080_000082176.h5": {
+      "bytes": 179225115,
+      "mtime_ns": 1795124657608057982,
+      "inode": 184690813,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000082176_000086272.h5": {
+      "bytes": 179204548,
+      "mtime_ns": 1795127348061411655,
+      "inode": 184690814,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000086272_000090368.h5": {
+      "bytes": 179213977,
+      "mtime_ns": 1795128097046827972,
+      "inode": 184690815,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000090368_000094464.h5": {
+      "bytes": 179189119,
+      "mtime_ns": 1795128219355109063,
+      "inode": 184690816,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000094464_000098560.h5": {
+      "bytes": 179218353,
+      "mtime_ns": 1795130117681610901,
+      "inode": 184690817,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000098560_000102656.h5": {
+      "bytes": 179206249,
+      "mtime_ns": 1795130856623155896,
+      "inode": 184690818,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000102656_000106752.h5": {
+      "bytes": 179248494,
+      "mtime_ns": 1795130891467229941,
+      "inode": 184690819,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000106752_000110848.h5": {
+      "bytes": 179213005,
+      "mtime_ns": 1795132891410419689,
+      "inode": 184690820,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000110848_000114944.h5": {
+      "bytes": 179262180,
+      "mtime_ns": 1795133611206459965,
+      "inode": 184690821,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000114944_000119040.h5": {
+      "bytes": 179274815,
+      "mtime_ns": 1795133646122614528,
+      "inode": 184690822,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000119040_000123136.h5": {
+      "bytes": 179250156,
+      "mtime_ns": 1795136306908330482,
+      "inode": 184690823,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000123136_000127232.h5": {
+      "bytes": 179260308,
+      "mtime_ns": 1795137553395467079,
+      "inode": 184690824,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000127232_000131328.h5": {
+      "bytes": 179233069,
+      "mtime_ns": 1795137687508287839,
+      "inode": 184690825,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000131328_000135424.h5": {
+      "bytes": 179210376,
+      "mtime_ns": 1795139746309642755,
+      "inode": 184690826,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000135424_000139520.h5": {
+      "bytes": 179215662,
+      "mtime_ns": 1795140647134682731,
+      "inode": 184690827,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000139520_000143616.h5": {
+      "bytes": 179219158,
+      "mtime_ns": 1795140982368002709,
+      "inode": 184690828,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/wheat/shard_000143616_000146156.h5": {
+      "bytes": 111101853,
+      "mtime_ns": 1795141437686530521,
+      "inode": 184690829,
+      "device": 2048
+    }
+  },
+  "source_central_stream_sha256": "10033e6a63765c2eeeda9ccbf44d9627a77ab36b2cdc4778370dc95dbc2cbd42",
+  "source_h5_sha256": "328cf7110a8dc270b5de35523758bd9701698b534df4184ce5a29a3021f26eea",
+  "source_attrs": {
+    "method": "Captum DeepLIFT Rescale",
+    "precision_policy": "strict_fp32_no_tf32_v1",
+    "checkpoint_sha256": "567e3553013e45f2c5148d0dbcf46771d825c6d2e3b4689cdd92bd47d3ef89cf"
+  },
+  "n_references": 25,
+  "precision_policy": "strict_fp32_no_tf32_v1",
+  "metadata_sha256": "68e25d00aa6b052a88d0aed8fd856ec4a62e2e8b2efe3482f32c8fd7f15fae67",
+  "cohort_manifest_sha256": "b8203e038ddf4ac60ceca9740aa10419913928ec4b89d96677243cca8f40e9cf",
+  "technical_gate_sha256": "0dbb85c9aee5a6a40277cf2f90cb066566119bae618c1d0414ef9a22819a6c84",
+  "figure_manifest_sha256": "c50f7a0a1ee556dce14c8e177f1cbf91da8794a7ca0a230a6d749fd94182907f",
+  "old_reference_profiles_sha256": "95cf410658a1712e1401cdc0ec4fc6f10b99ebe961be826b0b1a5779372dbb5b",
+  "tiles_sha256": "b311c734dfa0dcb093eed187bd455fa74eed928f9e2220af877324932c2a9a0f",
+  "selected_genes_sha256": "c6661acc7ce1705cd0ee7fbbdce4539c502bf66f82da5e0e8a1c7793d8fa88f3",
+  "n_unique_input_rows_read": 146156,
+  "n_gene_anchor_tiles": 146222,
+  "support_range_bp": [
+    -1050,
+    1050
+  ],
+  "display_range_bp": [
+    -1000,
+    1000
+  ],
+  "central_slice_halfopen": [
+    448,
+    576
+  ],
+  "input_channels": "ACGT",
+  "output_channels": "ACGT",
+  "gene_orientation": "Negative genes reverse positions and complement ACGT channels; contribution signs unchanged",
+  "mean_definition": "Per-base signed sums divided by all valid genes at each position, not base-conditioned or sign-conditioned counts",
+  "duplicate_policy": "No duplicate gene-anchor-position; physical inputs reused across different selected gene-anchor mappings",
+  "masking": "Frozen half-gene mask plus valid full-DNA input; missing DNA excluded, never filled as a zero contribution",
+  "smoothing": {
+    "width_bp": 101,
+    "weights": "equal",
+    "stage": "after position-wise aggregation",
+    "padding": false,
+    "support": "Real central128 support on +/-1050, then valid convolution to +/-1000",
+    "normalization": false
+  },
+  "denominator_checks": {
+    "TSS": {
+      "n_selected_genes": 4496,
+      "n_at_anchor": 4496,
+      "raw_display_n_min": 3113,
+      "raw_display_n_max": 4496,
+      "support_n_min": 3032,
+      "support_n_max": 4496,
+      "full_support_positionwise_equality": true,
+      "gene_ids_sha256": "92182289756a09de4f03d51a72f48ee6e125949d9be980570c0539be58a8a77c"
+    },
+    "TES": {
+      "n_selected_genes": 4821,
+      "n_at_anchor": 4821,
+      "raw_display_n_min": 3483,
+      "raw_display_n_max": 4821,
+      "support_n_min": 3403,
+      "support_n_max": 4821,
+      "full_support_positionwise_equality": true,
+      "gene_ids_sha256": "8b501fadaa3bbad67156be7b783a8349b2ccf324b7e2f1652d063abb280e9de6"
+    }
+  },
+  "same_old_n_position_verified": true,
+  "duplicate_gene_anchor_position_check_passed": true,
+  "independent_full_run_audit_required": true,
+  "source_metadata_and_inputs_bound": true,
+  "no_model_inference": true,
+  "no_GPU": true,
+  "synthetic_fixture": false,
+  "method_change": "New audited Captum Rescale contributions; old figure used only to freeze cohorts and verify denominators, never to reuse contribution values"
+}

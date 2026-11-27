@@ -1,0 +1,136 @@
+{
+  "schema": "figure3_class_coloured_independent_prepublication_review_v1",
+  "created_utc": "2026-11-27T02:44:52.629156+00:00",
+  "reviewer": "/root/release_review",
+  "repository": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\repository",
+  "base_commit": "64ede5ef308b2cc364d1c99a674e7b636052f4ad",
+  "status": "independent_static_scientific_and_packaging_checks_passed; formal_149_page_redraw_pending_parent_receipt",
+  "issues": [],
+  "navigation": {
+    "markdown_files_checked": 21,
+    "relative_links_checked": 343,
+    "missing": [],
+    "case_mismatches": [],
+    "historical_source_READMEs_excluded": 4
+  },
+  "selected_reference_assets": {
+    "files": 154,
+    "identities_all_exact": true,
+    "identity_errors": [],
+    "pdf_pages": [
+      2,
+      16,
+      124,
+      1,
+      6
+    ],
+    "total_pages": 149,
+    "all_five_PDF_page_counts_and_A4_dimensions_independently_checked": true,
+    "canonical_PNGs": 149,
+    "gallery_embeds": 149,
+    "unique_gallery_embeds": 149,
+    "gallery_coverage_exact": true
+  },
+  "sequence_class_checks": {
+    "full_matrix_shape": [
+      68,
+      3,
+      2,
+      60
+    ],
+    "all_24480_cells_equal_independent_oracle": true,
+    "main13_matrix_exact": true,
+    "top12": [
+      "SC24",
+      "SC13",
+      "SC27",
+      "SC01",
+      "SC02",
+      "SC03",
+      "SC48",
+      "SC36",
+      "SC05",
+      "SC54",
+      "SC07",
+      "SC25"
+    ],
+    "all_instances": 60328,
+    "top12_instances": 33230,
+    "Other_instances": 27098,
+    "frozen_classification_exact_independently_reviewed_bytes": true,
+    "classes": 68,
+    "motifs": 111,
+    "atlas_class_rows_per_page": [
+      12,
+      12,
+      12,
+      12,
+      12,
+      8
+    ],
+    "atlas_all68_exactly_once": true
+  },
+  "methods_results_review": {
+    "v004_docx_sha256": "a97a1a695d2ac0971c9733eb2f4f67f37ff0c02ffbf0cab93f1f21b0bc61f287",
+    "scientific_wording_checked": true,
+    "PPM_Pearson_and_PCM_pseudocount_IC_separated": true,
+    "complete_linkage_10bp_75percent_PCC08": true,
+    "medoid_catalogue_ties_canonical_RC_labels": true,
+    "12classes32motifs_Other56classes79motifs": true,
+    "frequency_not_effect_support_or_significance": true,
+    "PPM_information_bits_not_contribution_logos": true,
+    "classification_not_saved_tree_cut": true,
+    "new_display_derived_computation_disclosed": true,
+    "Word_render_scope": "8 pages visually reviewed by parent; child did not rerender Word"
+  },
+  "visual_independent_sampling": {
+    "pages_actually_opened": [
+      "overview:1",
+      "class_positions:1",
+      "all_sequence_classes:1",
+      "all_sequence_classes:3",
+      "all_sequence_classes:6"
+    ],
+    "no_observed_clipping_or_overlap": true,
+    "whole_atlas_visual_review": "all6 reviewed by plotting agent; child sampling stated explicitly",
+    "remaining141pages": "reused reviewed sources; formal pixel equivalence handled by parent batch"
+  },
+  "old_version_and_scope": {
+    "v001_files_checked": 42,
+    "v001_identity_errors": [],
+    "all42_original_baseline_files_still_exact": true,
+    "v001_four_navigations_fixed_base_commit": true,
+    "v002_preview_and_docs_preserved": true,
+    "model_other_four_figures_regional_changed_paths": [],
+    "protected_paths_unchanged": true,
+    "changed_scope_counts": {
+      ".gitattributes": 1,
+      "README.md": 1,
+      "check_installation.py": 1,
+      "docs": 1,
+      "figure/README.md": 1,
+      "figure/data/figure3": 66,
+      "figure/docs/figure3": 60,
+      "figure/docs/publication-figures.md": 1,
+      "figure/docs/selected_final_input_manifest.json": 1,
+      "figure/plotting/README.md": 1,
+      "figure/plotting/figure3": 48,
+      "figure/plotting/reproduce_all.py": 1,
+      "figure/preview/README.md": 1,
+      "figure/preview/figure3": 183,
+      "reproducibility": 1
+    }
+  },
+  "execution_boundary": {
+    "independent_review_did_not_redraw_figures": true,
+    "did_not_recompute_upstream_model_attribution_extraction_discovery_Tomtom": true,
+    "did_not_contact_server_or_affect_exon": true,
+    "did_not_modify_repository_or_original_outputs": true,
+    "only_this_review_receipt_written_in_work": true
+  },
+  "pending_parent_evidence": [
+    "complete actual149page portable batch numeric/layout/fonts/pixel receipt",
+    "final refreshed selected/release file hashes after all staged documentation and receipts",
+    "Git commit/push and remote published-tree verification"
+  ]
+}

@@ -1,37 +1,122 @@
 {
-  "figure": "Figure 3",
-  "selected_pages": 2,
-  "page1": {
-    "size_mm": [
-      183,
-      170
-    ],
-    "panels": {
-      "a": "Arabidopsis TSS/TES curves and raw motif instances",
-      "b": "Maize TSS/TES curves and raw motif instances",
-      "c": "Wheat TSS/TES curves and raw motif instances",
-      "d": "Frozen seven-leaf SW/ALLR distance-profile tree",
-      "e": "Seven complete original-orientation motif logos and consensus strings"
+  "schema": "figure3_support60_class_coloured_panel_map_v1",
+  "paths_relative_to": "repository root",
+  "data_root": "figure/data/figure3",
+  "ordinary_font": "Embedded licensed Arial, minimum8.5pt",
+  "documents": [
+    {
+      "file": "TSS_TES_Arial_readability_two_pages_A4.pdf",
+      "pages": 2,
+      "panels": [
+        {
+          "page": 1,
+          "labels": [
+            "a",
+            "b",
+            "c"
+          ],
+          "species": [
+            "Arabidopsis thaliana",
+            "Zea mays",
+            "Triticum aestivum"
+          ],
+          "columns": [
+            "TSS mean nucleotide contribution",
+            "TES mean nucleotide contribution",
+            "Sequence-class-coloured signed raw seqlet-anchor instances"
+          ],
+          "function": "class_position_plotting.main_page",
+          "inputs": [
+            "plot_arrays.npz",
+            "plot_metadata.json",
+            "sequence_classes/classification.json",
+            "sequence_classes/class_position_counts.npz",
+            "sequence_classes/class_colours.json"
+          ],
+          "bars": "initial31-seed-centre gene-anchor instances; 50bp bins; sign=model contribution",
+          "display": "12 most abundant displayed-instance classes + gray residual of56; same class colour across species and contribution signs"
+        },
+        {
+          "page": 2,
+          "labels": [
+            "a",
+            "b",
+            "c"
+          ],
+          "columns": [
+            "positive contribution representative",
+            "negative contribution representative"
+          ],
+          "function": "drawing_overview.draw/select",
+          "inputs": [
+            "aligned_motifs.json"
+          ],
+          "selection": "one pair per species and contribution sign; ascending q,p,query ID,target ID",
+          "pairs": [
+            [
+              "At-P8",
+              "MA1404.1"
+            ],
+            [
+              "At-N13",
+              "MA1402.1"
+            ],
+            [
+              "Zm-P4",
+              "MA2616.1"
+            ],
+            [
+              "Zm-N13",
+              "MA1274.1"
+            ],
+            [
+              "Ta-P23",
+              "MA2759.1"
+            ],
+            [
+              "Ta-N8",
+              "MA1274.1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "file": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "pages": 16,
+      "functions": [
+        "drawing_model.tree_pages",
+        "drawing_model.logo_pages"
+      ],
+      "inputs": [
+        "motif_similarity_tree.json",
+        "plot_metadata.json"
+      ],
+      "coverage": "saved tree111 leaves in4 page slices;111 original-orientation complete logos in12 pages"
+    },
+    {
+      "file": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "pages": 124,
+      "function": "drawing_alignments.render_pages",
+      "inputs": [
+        "aligned_motifs.json"
+      ],
+      "coverage": "all494pairs exactly once,4pairs/page, full query/reference matrices"
+    },
+    {
+      "file": "motif_sequence_class_positions_A4.pdf",
+      "pages": 1,
+      "function": "class_position_plotting.positions_page",
+      "coverage": "All60328 displayed instances in three full-width species rows; same13display groups and counts as mainpage1"
+    },
+    {
+      "file": "all68_sequence_class_positions_A4.pdf",
+      "pages": 6,
+      "function": "class_position_plotting.focal_class_page",
+      "coverage": "All68classes exactly once in12rows/page(8last), three species/row; positive/negative50bp counts; commonrowyscale"
     }
-  },
-  "page2": {
-    "size_mm": [
-      183,
-      170
-    ],
-    "panels": {
-      "a": "At-M1: query plus all seven references",
-      "b": "At-M3: query plus all four references",
-      "c": "Zm-M2: query plus all eleven references"
-    }
-  },
-  "numeric_inputs": [
-    "figure/data/figure3/aligned_motifs.json",
-    "figure/data/figure3/classification.json",
-    "figure/data/figure3/consensus_legend.tsv",
-    "figure/data/figure3/plot_config.json",
-    "figure/data/figure3/plotting_arrays.npz",
-    "figure/data/figure3/plotting_bars.tsv"
   ],
-  "panel_letters": "Retained exactly from selected PDF; letter sequences restart on page 2. No renumbering during publication."
+  "science_boundary": "Postcluster support>=60 of mother30/internal50. No inference/attribution/extraction/clustering/tree reconstruction/Tomtom rerun.",
+  "total_pages": 149,
+  "class_counts": "68classes;111motifs eachonce;35singletons;21crossspecies;8mixedsign"
 }

@@ -261,157 +261,1405 @@
     },
     {
       "path": "figure/data/figure3/aligned_motifs.json",
-      "bytes": 127212,
-      "sha256": "5d517c19205dfd06430e1d4bfae79161950116876946aad4d16b63f4ba9a2c78",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "sha256": "ce3c8b40a1a5de6a5c36acd47bf526ea6af93bd4ab6a1577ff3b61f2c5a99225",
+      "bytes": 2625376,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     },
     {
-      "path": "figure/data/figure3/classification.json",
-      "bytes": 28422,
-      "sha256": "5bee4c9d510eb3f17ae6aeca8a4a34df17b400968c01d90fb01c0ae4e70af074",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/data/figure3/consensus_legend.tsv",
-      "bytes": 1456,
-      "sha256": "72c8597f4b1c8486796a24cc53b06ba3d224895a86c9a545ee0e7415afc81e3f",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "path": "figure/data/figure3/all_significant_alignments.tsv",
+      "sha256": "1947bfe537db0e00aa58c49ab62f0df8ba8017a517a51fb7374792b90d80b385",
+      "bytes": 119857,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     },
     {
       "path": "figure/data/figure3/data_manifest.json",
-      "bytes": 1471,
-      "sha256": "a2d747e1ddd9ad6204675a93e6151a063e4ce22843659980bf5ee962227f25e6",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "sha256": "e5ca6b38a9cac9020cd27a3b85951adf163c90d32c2bbc53398bd4286e9b52ad",
+      "bytes": 27118,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     },
     {
-      "path": "figure/data/figure3/plot_config.json",
-      "bytes": 20808,
-      "sha256": "8b0a96b9476dd7fd87568adce19a15dabd71240fbf9ea5df9fec5b02269172e2",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "path": "figure/data/figure3/database/annotation_manifest.json",
+      "sha256": "adf8e9f5a563b69532e27ac3f3e0e1ac6a13d5cfb863843edc54773ee48f4c62",
+      "bytes": 6074,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     },
     {
-      "path": "figure/data/figure3/plotting_arrays.npz",
-      "bytes": 730314,
-      "sha256": "012cf59c2fb32dfb8e68da9567297482bc0c75d5a3334a26d20b4e8c96dfffe0",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "path": "figure/data/figure3/database/JASPAR2026_CORE_plants.meme",
+      "sha256": "7cbcc251837fa59ad10af60ed309cdf3af7694921ec9f9d9cb37ced2338bd6f6",
+      "bytes": 479353,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     },
     {
-      "path": "figure/data/figure3/plotting_bars.tsv",
-      "bytes": 35663,
-      "sha256": "50f0274c5e9a4069a5536048633dd7fa5b8e6d67e34c91ae6656403f9b24d27f",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "path": "figure/data/figure3/database/JASPAR2026_CORE_plants_metadata.tsv",
+      "sha256": "fa65b061e4c86d622ddeaa681adcfcf82d48d367625aae93115c6631a63e8436",
+      "bytes": 175775,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     },
     {
-      "path": "figure/docs/figure3/GROseq_attribution_and_motif_Methods_Results.docx",
-      "bytes": 43727,
-      "sha256": "7ab2d7eafaf63280e3035384475758bb3d8f73fc5243ee47e2006adca1c9bffa",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "path": "figure/data/figure3/database/motif_catalogue.json",
+      "sha256": "0664bea3aa46e1db7459bdc638ab50678602b7aa4a6ccf8c3560697a0a851b5c",
+      "bytes": 258916,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     },
     {
-      "path": "figure/docs/figure3/GROseq_attribution_and_motif_Methods_Results.txt",
-      "bytes": 16701,
-      "sha256": "2eb3f790ae8ff187679d41a5965cb1c75b04cf9733e7a147e191359f13c7b016",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "path": "figure/data/figure3/database/queries.meme",
+      "sha256": "b33abfc5bf4bc859bfafdab83fcc8d3340dba8bd312d70f979586a8868a3abb5",
+      "bytes": 131994,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     },
     {
-      "path": "figure/docs/figure3/source/manuscript_content.json",
-      "bytes": 17686,
-      "sha256": "efd79c8e205ee229a13daa4c8059f77b1bcd43d28ff838204af2a0789e157cdf",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "path": "figure/data/figure3/database/significant_matches.tsv",
+      "sha256": "5c50b9e71802b8b0da2d4a23f651a0b32c02885aadd891ac4ce3d82e4fc7fc88",
+      "bytes": 42461,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/database/tomtom_all_matches.tsv",
+      "sha256": "34005d498f1ec319abf900dbee426fb1563a793810fe214f7da497e767fc5453",
+      "bytes": 7182697,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/expected_numeric_mapping.json",
+      "sha256": "fdd67a759dbe3075ce0922e1143c1f60ff213eb6cb634d25f70e37ba91f54c14",
+      "bytes": 14711,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/font_reference.json",
+      "sha256": "9317949a42cb34288556384db9b0996169b8199756e42939443dab79e88c06cd",
+      "bytes": 958,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/means/arabidopsis/manifest.json",
+      "sha256": "7c10ed91a9452cc054301938a55bcab6f9f65cd05b4c601b8836a5e3504b63f8",
+      "bytes": 12216,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/means/arabidopsis/profiles.npz",
+      "sha256": "488bbdd417118b925b8167f7d20f2a5b6447870b27ff2ebda0aef51d030a327b",
+      "bytes": 979199,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/means/maize/manifest.json",
+      "sha256": "0d5f3d0356f11c0385dbec4c4f22f0aee71ee3255b8b6d17e652351fab04bc84",
+      "bytes": 7971,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/means/maize/profiles.npz",
+      "sha256": "a6ee1ffb73b5c65e8174f3937ba7ee941d19abce9101ab9a2c326988bdb38e9b",
+      "bytes": 945783,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/means/wheat/manifest.json",
+      "sha256": "935ea29a39f3835a1e2372dccd79e7be74a61b0bc20fac2d88d52717a7fe948a",
+      "bytes": 12932,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/means/wheat/profiles.npz",
+      "sha256": "e2e92aa19f163ee6f723ab34ae68ebc9af34674bc7ca136ddb49eb6af88b2f7d",
+      "bytes": 982976,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/motif_similarity_tree.json",
+      "sha256": "dccd070601740a9ac917c50dee32c30354d82827ff71d2629a97b13e3218d6e1",
+      "bytes": 5307352,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/plot_arrays.npz",
+      "sha256": "7a9c74008e2023ff1f1f605e21b13004cd981277ff3031cc7419dbbc4ce0866e",
+      "bytes": 707819,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/plot_metadata.json",
+      "sha256": "bebc0a1d16573b06601d011f3367bca59a911eec26df76b1d4512f259383a43c",
+      "bytes": 335433,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/arabidopsis/gene_anchor_seqlets.tsv",
+      "sha256": "7bd62d61be97d33f78a50b882253850928cbb0b2acaed12bdba00e4616f2800e",
+      "bytes": 5523820,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/arabidopsis/manifest.json",
+      "sha256": "ace2f0ca87d2b2631518e45ade51fccb7f389a653591cdcf1568ab5c3f1ef1fc",
+      "bytes": 1403,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/arabidopsis/motifs.tsv",
+      "sha256": "29a94edfef83bd03f2bba3722dc478582305424ec7fc654fcc27b32bd9196dba",
+      "bytes": 4126,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/arabidopsis/physical_seqlets.tsv",
+      "sha256": "75c5a70c1b191738486b8b23b90770a886a5bd7d0c6b0f3f150e68045f4e6acd",
+      "bytes": 4000260,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/arabidopsis/position_counts_50bp.tsv",
+      "sha256": "bf18c830d076465e77e18c10ac5b24e95ae98188aa26b60023b9e0c65a1a0662",
+      "bytes": 294256,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/arabidopsis/thresholds.json",
+      "sha256": "5360f706de09b5781d045230a32b6e615088e8c173e943aa178cb4528964c557",
+      "bytes": 2076,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/maize/gene_anchor_seqlets.tsv",
+      "sha256": "561a86af110ca4c156001a1f8ec828ad6788067b70f6e230b951fba835f2a5fa",
+      "bytes": 2947896,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/maize/manifest.json",
+      "sha256": "fcaf8f2264f190e9610c22441e03b7fc1dd4a41f291a4be89dbdcd665074fee3",
+      "bytes": 1403,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/maize/motifs.tsv",
+      "sha256": "298c7c9d446e35ba1608c15cb581e8882bcc7a54388fd59417d7cd36058b0aba",
+      "bytes": 3719,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/maize/physical_seqlets.tsv",
+      "sha256": "ef7bb4051fb3cc7f2530111e574ea50908031b9e45730ef64e64655292f97e9c",
+      "bytes": 2420325,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/maize/position_counts_50bp.tsv",
+      "sha256": "666cf884a40cfe6922a9ccdb2b74917e3058e0255d5303246edd08424fc60b1e",
+      "bytes": 256046,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/maize/thresholds.json",
+      "sha256": "e9a073ee5c51c6145711699bd0d79c614246abf63b22c28d32d33897489c864c",
+      "bytes": 2074,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/wheat/gene_anchor_seqlets.tsv",
+      "sha256": "aa3432fb75ee6c1b9395a1758f6a542821488289315bb94adcce18bcc6c16507",
+      "bytes": 7142209,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/wheat/manifest.json",
+      "sha256": "cacf40986964f3123306dc532dba9273b6067329e568d8d32bfde427812d6950",
+      "bytes": 1403,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/wheat/motifs.tsv",
+      "sha256": "44cddab14ee46697010521b89dee51d86863e7079bf19281b337f2be71ecf0b5",
+      "bytes": 6406,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/wheat/physical_seqlets.tsv",
+      "sha256": "64795a8e0344022c230bb98f7a4c80ca1d504d06f91add88640f71477afee560",
+      "bytes": 5767549,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/wheat/position_counts_50bp.tsv",
+      "sha256": "11755013c0e5a34c7e5c65e39099f1318f5b65c7df800e8e2466141aae1327ec",
+      "bytes": 451449,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/positions/wheat/thresholds.json",
+      "sha256": "a4a66f742eba09539e97d55a0e0427c9ab80d42e5c4ca51a24d6e5d2f2ca78ff",
+      "bytes": 2072,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/README.md",
+      "sha256": "b12d25566ec8b3f751c74fda86ba6b32464d891ab9a4491833dc7d2a9657ce7d",
+      "bytes": 6477,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/reference_documents.json",
+      "sha256": "193cbf2791a514f7d36cb359d18ad79d292306d2612ec2a0642b9cc27016c2d4",
+      "bytes": 1649,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/reporting_filter.json",
+      "sha256": "36323fa687b58a25eb278b9d4fabfc1bfb2e70cdd6dec48ca87a26d724c21088",
+      "bytes": 30635,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/class_colours.json",
+      "sha256": "eab8fb84962bf383a8b7829b5dc41d4759278a795d26194ff8e3702a5bf65b72",
+      "bytes": 15727,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/class_position_counts.npz",
+      "sha256": "1582422cb51f8c150032dc74e8f063b53689b37aa5f53a0aa359cbb037ed6c6f",
+      "bytes": 11089,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/class_position_counts_50bp.tsv",
+      "sha256": "1f318cf343752eac0b60dd46f2b1bb456e1abd994e3f851d895d7ff7ddadea04",
+      "bytes": 1245668,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/class_position_counts_verification.json",
+      "sha256": "d2a8ee835afdaea446657be8b8a694ae7027da2f1aa057fa82e2c631fbaf4978",
+      "bytes": 8690,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/class_summary.tsv",
+      "sha256": "7410be8d65bc9e312dd6dc183a44887b748bf3be880d4e3b6e54afce0913028e",
+      "bytes": 10024,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/classification.json",
+      "sha256": "a4da9e22ef13a97947296dc65f383c32f6c45b4051531eec759da6ac8848f656",
+      "bytes": 2747104,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/independent_oracle_comparison.json",
+      "sha256": "e7ab9041f78b10121c4244e12215650e28b7cf545a1181be91ecf09c11ee86b5",
+      "bytes": 971,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/main_top12_and_Other.tsv",
+      "sha256": "197d3c11bd74abc033b0ad1c9d3513a24ff2dbdb6af4ce7e0600cf842727c3a1",
+      "bytes": 959,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/motif_class_membership.tsv",
+      "sha256": "01fea889eb4d54267721fe90dd5c06be880d398612fd45c186e0e11b213d3c27",
+      "bytes": 14991,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/motif_display_counts.tsv",
+      "sha256": "1f8b19d0c0259e4ca347fb830c4b07106e839dbbfd778d3f08eecdf554148120",
+      "bytes": 2626,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/all68_sequence_class_positions_A4.pdf",
+      "sha256": "c3ac964391b4abef1d871c59095dc54afde87e8c8c4e3630cc4a9e290a99489d",
+      "bytes": 189656,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-1.png",
+      "sha256": "134f682d2c5a622effd14ecb741ec8454d831c85238ce04d3ceacbf0810704d1",
+      "bytes": 205821,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-10.png",
+      "sha256": "6ec213363ac1e320a7d7993e292be88e9f92589041d3150946371840bee72ebb",
+      "bytes": 235898,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-100.png",
+      "sha256": "2d86f5061ddfe3747ccd536250c04ae3527829f2d5b5b0810cf0bbd95f5cf3db",
+      "bytes": 218048,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-101.png",
+      "sha256": "e6614d6987757bb7e9048bf74de02085dce17dd70fc35f90b45aa9a83be801a5",
+      "bytes": 217258,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-102.png",
+      "sha256": "4124d0eb3694027948908f036879ad725f8fc20a0872655ef403bcd09af93b89",
+      "bytes": 214676,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-103.png",
+      "sha256": "3b58550c822b84df5f8595f68c7713b69409e4f6b8b78aa611fd2e8ebfc92131",
+      "bytes": 221350,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-104.png",
+      "sha256": "82c41ac79c6410a12cd15c7f79cd671508e1912f2d54aa8d022285e6e5d443d7",
+      "bytes": 232003,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-105.png",
+      "sha256": "120c82a36c21ad1d3b6fdb4206301d6d20087443d5d24d42c758056c3a26aa1a",
+      "bytes": 233899,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-106.png",
+      "sha256": "2705c4df7ed412830b5a1b9c6d824c94fd86aa5d133b669efd30f89d087c1c69",
+      "bytes": 236324,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-107.png",
+      "sha256": "ec9939e8610fe8f83ec0704dd3d62e89bf99314f5e8aed166198ab99582932fc",
+      "bytes": 225346,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-108.png",
+      "sha256": "508d79588f8a48b735642f4714f9ef571d0c04e805653d64facaafb460f100b1",
+      "bytes": 225801,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-109.png",
+      "sha256": "1bb6723eb9bf5a764a18551b6b2247ea0fee164a8264bbb7b188caaf0b1bee2c",
+      "bytes": 229884,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-11.png",
+      "sha256": "975f3de7331ba78c9cf12796e6adf1aca5593b81eb939030284053bd148bc2c6",
+      "bytes": 236011,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-110.png",
+      "sha256": "13b80dfdbd9c29433a6089e5ec5afdc97d84b927dadb7a2a2f8c00ada9299e97",
+      "bytes": 223108,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-111.png",
+      "sha256": "e34b5c4d303c56d89ce2f619a044b4d71b59bc6d9fae9818ed75eaa0c61eb94e",
+      "bytes": 223077,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-112.png",
+      "sha256": "a70d98986105127b31d6c69c1028d7dc576262cac174cf84f9651d2c2a697ea3",
+      "bytes": 228260,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-113.png",
+      "sha256": "9974836227c4b9526f0fd0f52e4bb30e9b787fd7fe7524a454449b74cd6a6651",
+      "bytes": 219336,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-114.png",
+      "sha256": "8abdea601ee98373ae0e697a23412a208b3d76229229a72bdf3bf94424889ec6",
+      "bytes": 219898,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-115.png",
+      "sha256": "f836f2ef6b52513e372bb79c303ccc3348de9124acd3804967d7a3ad8fa50f49",
+      "bytes": 223662,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-116.png",
+      "sha256": "f2460e60f7a465b140934fe677b838034bad68a2dc31fa2ffba19e6b6a90003d",
+      "bytes": 221340,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-117.png",
+      "sha256": "955a5a68b51de4f45f25f4f51bee0bfd5c81944a1f90defaa83093b795ee4952",
+      "bytes": 224544,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-118.png",
+      "sha256": "861402446d8ef2697eb4a8c0ba2a0154135e4e7afeb33c67ef9a7c12569336c1",
+      "bytes": 221545,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-119.png",
+      "sha256": "08cacd7d9bba2ca1776076ffb101ace837f5ae5c2a9bc11910fbe1fb4d5cea9b",
+      "bytes": 215164,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-12.png",
+      "sha256": "6e46ae8eac0e6b2cb139c82d5964a6cff2a77d9d5bf89ccb09979520442f358c",
+      "bytes": 225705,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-120.png",
+      "sha256": "1aba47e57f9478100762e7c13217926ab7a5ded34b94e5610e1678f209d5c933",
+      "bytes": 216486,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-121.png",
+      "sha256": "5d4d948fcdd0755e59be45f903691d375ddaaa7382f3b82940f1efc8412bac8a",
+      "bytes": 218727,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-122.png",
+      "sha256": "b48a515bc5b2a38f39a55e7f23cfafcde73f229a1043c2f4ebac07ac76871d7b",
+      "bytes": 216762,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-123.png",
+      "sha256": "c73f92974a630785649eb689ce6b4a26210a7a4f9015d62510e54f1836788e90",
+      "bytes": 218916,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-124.png",
+      "sha256": "023104af5b1aeb997404ec9314d18795bdd4e19f122d1e6620344d58f8f76747",
+      "bytes": 143721,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-13.png",
+      "sha256": "edfa57ef5e7dca022d0ba5da93ad42857c8f0d3e1417b9dacade90bc2fbfa94f",
+      "bytes": 234503,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-14.png",
+      "sha256": "9eefbc49f505e2e4a59b86818f0b426c5d5fb339c85358840a19bae415d49e5d",
+      "bytes": 227342,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-15.png",
+      "sha256": "c03a43cae2d877c577eba3475167b36a18aa9055867786c9d6dec949a511c014",
+      "bytes": 234616,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-16.png",
+      "sha256": "c48cfbc33139e5a449d3c563ca67f38af5f0dd3af8d37ab756e36cb37d6ea048",
+      "bytes": 232679,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-17.png",
+      "sha256": "0d33218f175e96f9db5c11fd85b73c29379c6be9597985b7b8b833a169993932",
+      "bytes": 226279,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-18.png",
+      "sha256": "e96df964e62a96bf3bc6c3212b34a5bb091efaaf2b711f3b545e5e76a7766239",
+      "bytes": 233481,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-19.png",
+      "sha256": "b34918de46391a02f75e83a3bcca024e0f91938ad506069dd29554a09936de38",
+      "bytes": 231209,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-2.png",
+      "sha256": "c43cfd499257423ce63f4a9b130f9e5e12cf35cea3d88d67e0f017b92c087dbf",
+      "bytes": 203396,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-20.png",
+      "sha256": "7e692f69743c309fcf85f2de6cf3318589f4da34d17357bac8552542ac3bf9b7",
+      "bytes": 228645,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-21.png",
+      "sha256": "371fb211cc7c385b402bfb94a400e616533ffff3c41944001e6e4755b70f9aab",
+      "bytes": 221472,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-22.png",
+      "sha256": "b2ab10fd9faba3a8104f31682436792c27abd6c52a309eab0504bbfd5287f814",
+      "bytes": 224343,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-23.png",
+      "sha256": "5b481fd91801786b1880e22ea1d3d52d3ac2fbad5694808de1b6370ceb80f8bf",
+      "bytes": 223568,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-24.png",
+      "sha256": "dce1d4b747568fdaf2e7dd7ce97a99cbaad42db4b3fc4bed96cf21c585a1bfd4",
+      "bytes": 222828,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-25.png",
+      "sha256": "0659f24f97bb54ed58ad799e42782cc57243dfa6de8d1e8269f28a60054fc244",
+      "bytes": 224292,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-26.png",
+      "sha256": "0ec018c31f81380163606d4fad21399923967de4e28a0cc0bb325979d1479498",
+      "bytes": 217652,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-27.png",
+      "sha256": "df98dea931014d1c7389dfc78e9e78c745c2463bc16485a693153da552cec772",
+      "bytes": 224937,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-28.png",
+      "sha256": "c804a3b94ee9e0d498519efc156b3f682fd79ecc46501455549748848bbbd49c",
+      "bytes": 232745,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-29.png",
+      "sha256": "c617702964a18e9eb2090540b3fe2ba379c19efb4b5478db4000d993c679f5f5",
+      "bytes": 241340,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-3.png",
+      "sha256": "a2f5778dcad1dd3a40c58a832cf8ae74bfda164d4a2a5608e98c339686bc1d84",
+      "bytes": 205145,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-30.png",
+      "sha256": "e08131206d62ea8b6f44925078a35a15fb1caa3b402745afcc2a0eaf4f767102",
+      "bytes": 234626,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-31.png",
+      "sha256": "72e057229db94d9274c3c82732ce2fa66d2f08c1bc06e0d34dfd99dc0ed98b01",
+      "bytes": 236098,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-32.png",
+      "sha256": "1340f74692852f3cd8d7d7c4707600d05ddc2f86afccf89080905de370a61790",
+      "bytes": 236053,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-33.png",
+      "sha256": "a04937eb6f905aa77050c717bf4901e5ae872e9bd388eb143885f8c7ab5bdbeb",
+      "bytes": 230280,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-34.png",
+      "sha256": "2403ffce5ecec76b0310fc467642d3eab9c88b5e94a5e28c645781b2d56687ab",
+      "bytes": 229904,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-35.png",
+      "sha256": "50d5c0373bbeaa88c0cde6cdcbbb129cd48ef5a18608efac484c80e14614ab72",
+      "bytes": 232560,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-36.png",
+      "sha256": "abf104ddfc4484e5b6efc50a2d5d2b13f3e90400cf0b216adaaf968d9e2caf0a",
+      "bytes": 230707,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-37.png",
+      "sha256": "7327055904f1d99cfe1a5d8490d5c105db307a2a56292ece4156e6247710ff99",
+      "bytes": 233670,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-38.png",
+      "sha256": "f4b13915dc1153af73a28fd38d7284fc42414aa799f7f51783a7da66e59129e6",
+      "bytes": 225747,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-39.png",
+      "sha256": "058a02bea3d9c5785e02858b028e92976088d0e5cf78a809559948fa2edc92ac",
+      "bytes": 221995,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-4.png",
+      "sha256": "1bc6062151f1e53df2cdf35419c128d5a20297601a16939392c0767d955292b1",
+      "bytes": 204203,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-40.png",
+      "sha256": "fcf43edeacb59e77273b2feda0f666207a5aa3a7a9c26d54bdb31071a6bbcd1c",
+      "bytes": 224290,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-41.png",
+      "sha256": "d624f4274e3e4c7ae86a4e8e9e81d967d57c6edef0ef3c55fc15c472977dd748",
+      "bytes": 222921,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-42.png",
+      "sha256": "dfb895863cda8fca166d884a1bd96adba275229f121a45c12d7226bbf8237358",
+      "bytes": 219619,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-43.png",
+      "sha256": "5be4c985e878404ef1e5d83b447314ec85aa6598ae6ca53e282304941b18c50e",
+      "bytes": 223386,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-44.png",
+      "sha256": "c8c564d288febc919924ebcb562c6782003250cf6a52bdaf797545b563839f4c",
+      "bytes": 219003,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-45.png",
+      "sha256": "a07f4584bf517b09ea2d911196404b4425e120b35f8d6ba181bec2780a8d5f19",
+      "bytes": 222390,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-46.png",
+      "sha256": "cbd872451abf86ed0a3236b7abc2fe9b71ef367e2bb270783e5573d6eb66469d",
+      "bytes": 219933,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-47.png",
+      "sha256": "b50b0288350443bd794578d6a42e67b093704752ffc6c32037712e08101ceb1b",
+      "bytes": 219659,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-48.png",
+      "sha256": "896d79ca13edd96f744c25d9625894f8a7bb6748585a9e6e03dbac6a5d718a3b",
+      "bytes": 220265,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-49.png",
+      "sha256": "4bb5c4852dd36cf5ba7247b262159902b0b1df4a879165c2feff1aff32e50490",
+      "bytes": 216488,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-5.png",
+      "sha256": "d5cd733d4ec9cc3b3a79af15a5c3bc4d2046985a450bc311ce7a15fdb4cdbecb",
+      "bytes": 214052,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-50.png",
+      "sha256": "87eff8fa7a8b9c00754b5fdab3d16e4b02ccc5cbb608a4f6c2ad0b26200fb53d",
+      "bytes": 216004,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-51.png",
+      "sha256": "e5ad5f107df42e553822d6096740fbc898e7c1371474440299be8d07a6de1927",
+      "bytes": 217088,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-52.png",
+      "sha256": "d423a97d651f7acc3c8c404bcbe54c55a360dc95a389e5d18383b459346a7e50",
+      "bytes": 218961,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-53.png",
+      "sha256": "ca4ca3a51031de89c2a1f65322fadb5386051e8ecd7c74ad4764627e104123d1",
+      "bytes": 219641,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-54.png",
+      "sha256": "84e42f44ea7bc8bc8c3646901317d8ad507571b7ba91359e147f16992eb74d16",
+      "bytes": 215908,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-55.png",
+      "sha256": "21aa9b81a7f6bdfd6bb3225b43c38b426fe5f9f6964b5d4b5d50d258270cf72c",
+      "bytes": 220803,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-56.png",
+      "sha256": "ace0de47864b48a961e1e978265da74a0a6d91ac7b3aad721ad53b316ed595f3",
+      "bytes": 218689,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-57.png",
+      "sha256": "6298023e40ff4e9af1c0a444c89940ce50118acc1d22b255c507361a141a8fc1",
+      "bytes": 216008,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-58.png",
+      "sha256": "6d461472fbd3c24fb869b02b5ad7374f156e8f541f4a541cb1b271cc6bc55e5c",
+      "bytes": 217480,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-59.png",
+      "sha256": "cd94d3b078dee473f5f06635f1e98e877b178510a60bc55e7c2c521a24c8ec9a",
+      "bytes": 217553,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-6.png",
+      "sha256": "97277ee7a05dd926bbf75b496224d4ee4e1a47b4fb3fb5fccf346fafdbe4e106",
+      "bytes": 230263,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-60.png",
+      "sha256": "57ab31dd280844c3f50f7280d0afd6d1abe8b11c5af64cc50ac1345bdf1f7e98",
+      "bytes": 221077,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-61.png",
+      "sha256": "e5e8f185e9ef5cbeb711af47f1228de63991ac15f62a677217a28ced46ac9b45",
+      "bytes": 229008,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-62.png",
+      "sha256": "4a27ab9a9485c4c783b907911bfb00a33b5a71f95dd7e519d5d9d2dac647cfae",
+      "bytes": 236445,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-63.png",
+      "sha256": "c9b3cf43cab4642cd063000f5b864be29644a3fbd654d2816338e684affc6e49",
+      "bytes": 210202,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-64.png",
+      "sha256": "88429a0368a4a6eed2b3c0e26e5b4f506f8a2792fb67d6f798f0bbc3927fd35b",
+      "bytes": 209630,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-65.png",
+      "sha256": "fcf959c0721e5c9d369292a313447c8fe4490bc0c0830fe27267ed4e63b4e963",
+      "bytes": 212332,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-66.png",
+      "sha256": "906d4581170961ff40344352f06da348b82a25a6920e803ef2578d9a0673a877",
+      "bytes": 238476,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-67.png",
+      "sha256": "824f447d06c044b8528d1063147513c7732ba1a663d744c1c8403a6235edbb85",
+      "bytes": 233860,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-68.png",
+      "sha256": "86098eacd66cb479ecd6a94be4c38f0f33ed979b905e28009e62ac08d86f8540",
+      "bytes": 237208,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-69.png",
+      "sha256": "a2155a4268024dddc72e5462b970287d93546d7e4b091a315b20e0f5f13607cb",
+      "bytes": 238522,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-7.png",
+      "sha256": "50d60892d07057d2410d325149f020b1fc2bd8b8b0f01782dd9dc17f4c61fa54",
+      "bytes": 226327,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-70.png",
+      "sha256": "d0e770bf25196b37e000df5df3330e85aa868deb8f1c57f95a70ddece1ce1e99",
+      "bytes": 234158,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-71.png",
+      "sha256": "6792759cb4393f1acc17491ec2c81c7f99b97db5fa1e230c91140d6add255796",
+      "bytes": 234999,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-72.png",
+      "sha256": "057110302f703314ff1bceb57c01004183cd6c99c53a91869fba0f7e8435c98b",
+      "bytes": 234229,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-73.png",
+      "sha256": "2f7dd3e5e457e31c8b0e9253c7872d4ff00786cf415277236e5f1817c64cc680",
+      "bytes": 228020,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-74.png",
+      "sha256": "2ba6120fe49e30df5d47139bd04bad4cf6ff291c4bd4eb8e0f26fe3abf527051",
+      "bytes": 229563,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-75.png",
+      "sha256": "ca22572743b308e7d674ab396fe973351b382c8830395f8c0416a1874406d879",
+      "bytes": 225292,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-76.png",
+      "sha256": "5a574eca77a377695c132ea5e41ac04a43f5296a3f48a1f1b1c4846a6bc75fd9",
+      "bytes": 228283,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-77.png",
+      "sha256": "bea7d9e622a90649db4d010abdb388e0ce7844f3db408df9f1cdf5facd630f88",
+      "bytes": 226481,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-78.png",
+      "sha256": "e035d070d996588b63e8b4800840aa5376371d040152e86b34d6a623568222e6",
+      "bytes": 228658,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-79.png",
+      "sha256": "4784393f34222224a873f693266fd5624213383741cbc6a0bbcd026fbc5e86e4",
+      "bytes": 228608,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-8.png",
+      "sha256": "718aef35686d974b8f51bf8969577702c590993483d07dccdc96f99690f58c79",
+      "bytes": 217799,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-80.png",
+      "sha256": "cbd6460109059bbe19375235b3d3d750f6985b6d639263b1d9e661a3db05593c",
+      "bytes": 230406,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-81.png",
+      "sha256": "0219adb9c54a4c1fde94395a1d5760ab9513729db58a4240a67d1c2dbf83ff26",
+      "bytes": 223598,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-82.png",
+      "sha256": "f99adad4fd8ee7f8c1a7b1da6fdc349e1d131d55d35dfed4b298a4bc14a28172",
+      "bytes": 217062,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-83.png",
+      "sha256": "e6f9f18f02e0aaf385f0740bd3b5ff3e550d1a556cea972faf26cba74ea92648",
+      "bytes": 223285,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-84.png",
+      "sha256": "6dde91e0fd1a22cfa07a2a9941ae61bd70ff09c4a4fe1ea701b006ea9f3e4d1f",
+      "bytes": 218081,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-85.png",
+      "sha256": "886dc8002cdd0802a66e919e40c4e6e7c4be929c952a49b46007f85731624fef",
+      "bytes": 209776,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-86.png",
+      "sha256": "8833ac42dc70ff1ebf369aaacaeccc7af2547e8de0d4cc01bc6cee8968c08765",
+      "bytes": 207232,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-87.png",
+      "sha256": "e6d4e41ab5432d757d41dde28ad4db195b7ad0984b74290544e3800f88650944",
+      "bytes": 229370,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-88.png",
+      "sha256": "b26b4afdecf5831fb8c34ceb2700e57970e1b26bc4822d15ca8b1eb44a607bf5",
+      "bytes": 233460,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-89.png",
+      "sha256": "5585481eeac94514b099b33771b5e69eaafe253a6febb00e65f65a3dc1ad9f37",
+      "bytes": 225233,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-9.png",
+      "sha256": "dfca1ff5dc35e12f690c20318323e540bee5d1e65bd3d2c77b5a13bccfe6813a",
+      "bytes": 218932,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-90.png",
+      "sha256": "0ae7c8ede8e7f56e28d02030308b730886f0e4145b7df0348458f7f972a77eb7",
+      "bytes": 232448,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-91.png",
+      "sha256": "191a7d1e4019343786171025e633efcba57eb17c787b547a034855508194a1ab",
+      "bytes": 230630,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-92.png",
+      "sha256": "93feaa3134de94002b70bddfa0c095364a334e0264377643adade8cdc8ea0654",
+      "bytes": 221002,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-93.png",
+      "sha256": "2faccb57ded58f977fca276e33084ef43658fd14a3e46f7d2ca216226b005ff3",
+      "bytes": 219796,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-94.png",
+      "sha256": "c88c2b0b82d84fed335c50e81b6e330aef4f707978c4d964c238b5ee7bec576c",
+      "bytes": 222283,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-95.png",
+      "sha256": "225b2d55bd62499c62148244b57a950a297f07dfc1d49d5006841cfbd9d42642",
+      "bytes": 219491,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-96.png",
+      "sha256": "65a123193ebac0b6ff012ae75fc4b231eea661949eb2574306bbad0d65963152",
+      "bytes": 225119,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-97.png",
+      "sha256": "84a33cd8a3104d103037c3ac4e4f5529b702375feb4e2d920fc1fefacc056360",
+      "bytes": 217087,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-98.png",
+      "sha256": "261d83ab2644ae6042410296863d0591ec3125ac3da72f74a6c7374698658c53",
+      "bytes": 218157,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-99.png",
+      "sha256": "7b5a0787dc3002a1a1b091ceb9479316053f2bc2f6a9e38b39c2aadb3f25288f",
+      "bytes": 219871,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-1.png",
+      "sha256": "f156c9a04d1b12d7b5c66f2edae8a1ff98f47df305eb005156546aec58f96829",
+      "bytes": 159377,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-2.png",
+      "sha256": "37bce89bc0b4afdb46089f7f2a4d2812d28cb1af878617da22ee9e618eedcda0",
+      "bytes": 159368,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-3.png",
+      "sha256": "8c3d32fd9e6d4d53393892329c986cb6bcff9c505abb706562945ff53e88a8bf",
+      "bytes": 160617,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-4.png",
+      "sha256": "12340f47f722eab634053eb208a365a56d0ec3d070110dd7dc5d38889dd94ca3",
+      "bytes": 156305,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-5.png",
+      "sha256": "199a824593103b5fc7a002e568f0fa16b216258821b273b80ba143c6a97bbfee",
+      "bytes": 162430,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-6.png",
+      "sha256": "06aafd3ff79051174be3cb746ea85401ce076f5f3f4fb24f00ac5660b0017a4b",
+      "bytes": 135607,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/class_positions/page-1.png",
+      "sha256": "ade8da4a2bbdef2927dccf42173ba6147d67fd56c4ae44549deba6bebfc206e5",
+      "bytes": 171063,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/overview/page-1.png",
+      "sha256": "d967086deec31783e72cb614704e6d3fcff733245daa1d793a37e401b41d6986",
+      "bytes": 448121,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/overview/page-2.png",
+      "sha256": "64422e10d0df79f2873ea2ddf291cc2484d1cf9880276d055c2fb2c96b3c877a",
+      "bytes": 360404,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-1.png",
+      "sha256": "bd461555234ad886b64b0ea72af4d7f8521ecf679bf12782459784a8422f264e",
+      "bytes": 111791,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-10.png",
+      "sha256": "700a510ed4a9ea92ea5e2fdc5763dd54197bac00420ebcc5db43748245630d8b",
+      "bytes": 174266,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-11.png",
+      "sha256": "768589adb7777d57658d056ad589b3e6528651256030f3e975faf0ce31760af2",
+      "bytes": 175232,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-12.png",
+      "sha256": "36cd75a5b4af5dc4a440a38c805a5919d0b559403457011844a2de24a5001256",
+      "bytes": 179015,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-13.png",
+      "sha256": "2d6484db25fac3a17c971e5933d14f429500a148a09849ee191262f39d723afe",
+      "bytes": 170914,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-14.png",
+      "sha256": "86cf5b07bd1add89efb8c18942906009661fa609bee54f313e9cffc951164d8a",
+      "bytes": 170531,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-15.png",
+      "sha256": "a93956987b8dc901b6a2e18d2358706dbee9ab279d1a29806459fab456d34881",
+      "bytes": 173655,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-16.png",
+      "sha256": "88245020628227779ab64b5ac66f9ef6bbeaebab44478b5740e6a7cf322eb1a9",
+      "bytes": 79875,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-2.png",
+      "sha256": "9ca6382ecfe01d894f72c130478b04abfcfdf129324400b98dc90b237878dbf2",
+      "bytes": 110738,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-3.png",
+      "sha256": "3be8fbcfdafa69682244e8a9e591cbada19289a7b2b89ddfc41a5a0fad5fd6f2",
+      "bytes": 112951,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-4.png",
+      "sha256": "3e7b6c4615c382f41a22f20e4f4434258742abf2885a16fc206424eaf58c14ad",
+      "bytes": 71634,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-5.png",
+      "sha256": "72d138d3502ba402b3ff3e52fb4d2ca457e4e0e342d52325efef57fe5636e2b9",
+      "bytes": 176273,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-6.png",
+      "sha256": "bc21d80c33213d32c79f6e28b56995e176ad5203df798e13dda7bc9a285e59bd",
+      "bytes": 177570,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-7.png",
+      "sha256": "40a23c049227ce61f8f0e5706a5d1f66ae824b123e567bc42ceb4195e9030607",
+      "bytes": 175755,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-8.png",
+      "sha256": "73698774ea9cb25f2fa5af6d3069c29c7e93f956c53c3087536bca575399fce0",
+      "bytes": 182181,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/full_page_previews/tree_and_logos/page-9.png",
+      "sha256": "4ecff1dcca0310f8fd4b9f574882209fc90c1ec5682bad6a22f6c90fc70aa69f",
+      "bytes": 178907,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/GROseq_JASPAR_all_significant_pairs.pdf",
+      "sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "bytes": 15227929,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/motif_sequence_class_positions_A4.pdf",
+      "sha256": "fce92124fceb0a9dd29de50b7652ae2801ef6704b6d959e415ccac2c5b797c3d",
+      "bytes": 95305,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/TSS_TES_Arial_readability_two_pages_A4.pdf",
+      "sha256": "4d72e64518bcd95ddadedc70d57aa809ce322a91742f3d24f82c8a4b33cdfeea",
+      "bytes": 1150475,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/preview/figure3/TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "bytes": 1925227,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/figure_legends.txt",
+      "sha256": "b63ea8dbe4b8b254b856cb75c034fdcfa21ecadd91213c74a78cfaa7932ab634",
+      "bytes": 4090,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/GROseq_DeepCRE_support60_TPJ_Methods_Results.docx",
+      "sha256": "a97a1a695d2ac0971c9733eb2f4f67f37ff0c02ffbf0cab93f1f21b0bc61f287",
+      "bytes": 48444,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/GROseq_DeepCRE_support60_TPJ_Methods_Results.txt",
+      "sha256": "9d8254e100f734ccfc7f3cb93f0ff7867a2f266d32d7ef1bd4087e6ea732f2f3",
+      "bytes": 32173,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_paragraphs.json",
+      "sha256": "93e3e93a16111c099bcb8dce2c5f576360e2ab1991f782262f877c15811a522c",
+      "bytes": 32395,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/results_explanation_zh.txt",
+      "sha256": "2c954391d90eb21c7e6c0a1611815c8e4e92fe523fab0e2105c02ba9f8264e1c",
+      "bytes": 3248,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/[Content_Types].xml",
+      "sha256": "66c84fb7a6aa3c4ead49f895e4a7044df1fb57de1ed76d09b2686e91f5bed5b4",
+      "bytes": 1738,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/customXml/_rels/item1.xml.rels",
+      "sha256": "1ca6c9a64edcebe24ee703a54403611b322d96da33371779e742d2d3f7ed7a6c",
+      "bytes": 295,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/customXml/item1.xml",
+      "sha256": "a86086ffc5d8e83ebd6c71a55d1d2efaa31b137977f5f3a752366e1023612144",
+      "bytes": 262,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/customXml/itemProps1.xml",
+      "sha256": "c542307b13ec29a8b546217bb37936ab4822e044b265d2952985ec3d6afed24e",
+      "bytes": 354,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/docProps/app.xml",
+      "sha256": "be664981c3141cddfc59362beb287ebf20d0773660e2dd6faac5968a5930a081",
+      "bytes": 1132,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/docProps/core.xml",
+      "sha256": "4e53dedce943ced3b09cb12720f4245977ad1f6b4dfb562d056ead33f05011f5",
+      "bytes": 851,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/_rels/document.xml.rels",
+      "sha256": "1e7f0eb144a98e199249314f61ff32a8de2a27e56d8e9ee6b524e1c6b235d377",
+      "bytes": 1227,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/document.xml",
+      "sha256": "c5ba1b2c423ba68c49cef6837c175c92e077918cb70c0d0461102d202f070377",
+      "bytes": 39847,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/fontTable.xml",
+      "sha256": "79385fb7f60247507ecaffc292e9ebd52ea0657b8634f629ba6fccc54011d6bb",
+      "bytes": 2811,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/numbering.xml",
+      "sha256": "70976f19cbcd896e51890859fe6ecb3467a5a7ad0c040160fedc5a1993cb09ce",
+      "bytes": 5513,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/settings.xml",
+      "sha256": "51a0d348fe85965c66e4748a03c3c0d055d78455514f03cb121c334af7d73689",
+      "bytes": 2535,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/styles.xml",
+      "sha256": "a68d273c9201d9dbe4043a2dfe1920c163088290b08bea2fc13337d82464b266",
+      "bytes": 349711,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/stylesWithEffects.xml",
+      "sha256": "463ae0928cf0d84775dbf8cf18d6c3029f6707c81bf590f6d6dd8757a5e93f15",
+      "bytes": 438131,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/theme/theme1.xml",
+      "sha256": "e3a8ab7db9ca7afca56f5f2820a56e8b660016c647773555b060b0a02ac76941",
+      "bytes": 10939,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/webSettings.xml",
+      "sha256": "349d36de7434d09f86987ff671d8814964a0588c1e630c06e562cda7e75e9f95",
+      "bytes": 438,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_zip_manifest.json",
+      "sha256": "65c8fe9a2a93427a390ea74c799e21712f77f64f49b2f7550a8cb4ff30caf0cf",
+      "bytes": 9233,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
+    },
+    {
+      "path": "figure/docs/figure3/source/manuscript_revision.json",
+      "sha256": "fd595b2ccc39a1895c6505688bc3168b92e808f5883566045630ceefea91c5ac",
+      "bytes": 1489,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     },
     {
       "path": "figure/docs/figure3/source_manifest.json",
-      "bytes": 2253,
-      "sha256": "efec03beae829f1d80bdc5ad3e86c0c593a4fa4f4be4c41dfa443dfd7616de42",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "sha256": "0bf00d7c5febda294defe73766004e3d8e2d2425e380ce2df34e85e128cf4d0b",
+      "bytes": 20439,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     },
     {
-      "path": "figure/docs/figure3/verification/document_visual_review_summary.json",
-      "bytes": 4322,
-      "sha256": "aa545a6cf7cf660fefdb4cfdde14a3e24a4daa41699a5606b50bd49be31d650a",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/docs/figure3/verification/reproduction_validation.json",
-      "bytes": 347,
-      "sha256": "c9ec9cd765377efa957df7f02aab7beb46da3ee1e1db7fea142e7afa352111c1",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/docs/figure3/verification/scientific_review_summary.json",
-      "bytes": 2988,
-      "sha256": "23bfce7037a9e16c983d0a91d27ae347f3cc6bc807af030882a568e5ae0258ec",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/plotting/figure3/page1_figure_caption.txt",
-      "bytes": 1594,
-      "sha256": "e6723b66f3b07e787068c111650d908316420ecfaa6ca3e77d7c5396c9b88f48",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/plotting/figure3/page2_figure_caption.txt",
-      "bytes": 1403,
-      "sha256": "dfd3a6afc75629401c3cace29c9d96d270286839f510d077a84bee6661d7607b",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/preview/figure3/GROseq_primary_integrated_page1_artwork_183x170mm.pdf",
-      "bytes": 1000686,
-      "sha256": "74d11e648513f4a6c5bdd60078f35088c7cbbc27625cbec86b49446f93710e3d",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/preview/figure3/GROseq_primary_integrated_page1_artwork_183x170mm.png",
-      "bytes": 727733,
-      "sha256": "25ee99cb5a76ca650934dec48f7a9614f43f9359c50a272e2ba0ddce0a6c6ed5",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/preview/figure3/GROseq_primary_integrated_page1_artwork_183x170mm.svg",
-      "bytes": 2849115,
-      "sha256": "0d8080815a5e672ef9f0dcd8a833ae3722dc951013f277600dc73c521496352b",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/preview/figure3/GROseq_primary_integrated_page2_artwork_183x170mm.pdf",
-      "bytes": 482034,
-      "sha256": "bf6bd6f85d8195969f0c345a9ecbcd34167bc3f8a3886b1cde086c864afcfdf3",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/preview/figure3/GROseq_primary_integrated_page2_artwork_183x170mm.png",
-      "bytes": 515843,
-      "sha256": "721ea0384c068329d721049d46bcc27ce183de87b1e1102c74fde9a56476a82d",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/preview/figure3/GROseq_primary_integrated_page2_artwork_183x170mm.svg",
-      "bytes": 1132116,
-      "sha256": "295831fe4f498c116d704cd9549d0a52826ebd93fcc6f11a9b4b6ad562b2bf6e",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/preview/figure3/GROseq_primary_integrated_two_pages_A4.pdf",
-      "bytes": 4422928,
-      "sha256": "08dc45c40b91b763c39c2b521f9b5685dde2d8c991a3c3a1e528b0494c74e202",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/preview/figure3/page1_A4_preview.png",
-      "bytes": 535441,
-      "sha256": "33ff395b5a47d33d0e65938362226b1c064b4e917d0a429d10a72fea22c8ef56",
-      "kind": "figure3_current_reference_or_frozen_input"
-    },
-    {
-      "path": "figure/preview/figure3/page2_A4_preview.png",
-      "bytes": 426332,
-      "sha256": "6faf46de4163bcfe5400ca8e7444807589fa03be3937f2d1bdde88aed273df8d",
-      "kind": "figure3_current_reference_or_frozen_input"
+      "path": "figure/docs/figure3/verification/root_manuscript_visual_review.json",
+      "sha256": "b6501ede92b99fc3edbdb09d17ed6c41dc2e9385dd5a133b6a11834bd28cb480",
+      "bytes": 1609,
+      "kind": "figure3_support60_class_display_frozen_input_or_reference"
     }
   ],
   "paths_relative_to": "repository root",
   "figure3_added_date": "2026-11-22",
-  "figure3_reproduction_boundary": "Two-page primary >100/support30 display from frozen arrays, counts, seven PPMs/tree and all 22 JASPAR pairs; no scientific recalculation. Accompanying reviewed Methods/Results are byte-preserved.",
-  "figure3_replaced_date": "2026-11-22"
+  "figure3_reproduction_boundary": "Support60 frozen catalogue: 111 PPMs/73869 supports/494 pairs, plus separately documented 68 descriptive PPM classes and positional aggregation; top12 plus Other; five PDFs/149 pages. No new attribution, seqlet extraction, TF-MoDISco motif discovery or Tomtom. Updated editable Methods/Results are reconstructed exactly from recorded OOXML payloads.",
+  "figure3_replaced_date": "2026-11-27",
+  "current_figure3": {
+    "version": "v003",
+    "date": "2026-11-27",
+    "motifs": 111,
+    "sequence_classes": 68,
+    "main_classes": 12,
+    "other_classes": 56,
+    "displayed_instances": 60328,
+    "pages": [
+      2,
+      16,
+      124,
+      1,
+      6
+    ],
+    "total_pages": 149,
+    "note": "User-approved display class grouping; original discovery and Tomtom values retained."
+  }
 }

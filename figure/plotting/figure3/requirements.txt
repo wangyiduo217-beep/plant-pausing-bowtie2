@@ -1,5 +1,8 @@
-numpy>=1.26
-matplotlib>=3.9
-Pillow>=10
-pypdf>=6,<7
-reportlab>=4,<5
+# Reference plotting environment; no model/TF-MoDISco/Tomtom dependencies needed.
+numpy==2.2.6
+scipy==1.18.1
+matplotlib==3.11.2
+Pillow==13.0.0
+pypdf==6.21.4
+# Optional system dependency for canonical previews and pixel checks: Poppler pdftoppm.
+# Supply locally licensed Arial fonts; fonts are not redistributed here.

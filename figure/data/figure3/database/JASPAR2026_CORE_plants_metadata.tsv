@@ -1,0 +1,928 @@
+collection	tax_group	matrix_id	base_id	version	name	class	family	uniprot_ids	validation	comment	source	type	tax_id	species	meme_name	motif_width	nsites	matrix_url
+CORE	plants	MA0021.1	MA0021	1	Dof3	Other C4 zinc finger-type factors	DOF	Q41801	10074718			SELEX	4577	Zea mays	Dof3	6	21.0	https://jaspar.elixir.no/matrix/MA0021.1/
+CORE	plants	MA0053.1	MA0053	1	MNB1A	Other C4 zinc finger-type factors	DOF	P38564	10074718			SELEX	4577	Zea mays	MNB1A	5	15.0	https://jaspar.elixir.no/matrix/MA0053.1/
+CORE	plants	MA0064.1	MA0064	1	PBF	Other C4 zinc finger-type factors	DOF	O24463	10074718			SELEX	4577	Zea mays	PBF	5	16.0	https://jaspar.elixir.no/matrix/MA0064.1/
+CORE	plants	MA0096.1	MA0096	1	bZIP910	Basic leucine zipper factors (bZIP)	Group S	O22676	9680995			SELEX	4151	Antirrhinum majus	bZIP910	7	35.0	https://jaspar.elixir.no/matrix/MA0096.1/
+CORE	plants	MA0097.1	MA0097	1	bZIP911	Basic leucine zipper factors (bZIP)	Group S	O22677	9680995			SELEX	4151	Antirrhinum majus	bZIP911	12	33.0	https://jaspar.elixir.no/matrix/MA0097.1/
+CORE	plants	MA0123.1	MA0123	1	abi4	AP2/EREBP	ERF/DREB	Q8L7W9	12368505			SELEX	4577	Zea mays	abi4	10	49.0	https://jaspar.elixir.no/matrix/MA0123.1/
+CORE	plants	MA0128.1	MA0128	1	EmBP-1	Basic leucine zipper factors (bZIP)	Group G	P25032	10561063			SELEX	4565	Triticum aestivum	EmBP-1	8	13.0	https://jaspar.elixir.no/matrix/MA0128.1/
+CORE	plants	MA0129.1	MA0129	1	TGA1A	Basic leucine zipper factors (bZIP)	Group D	P14232	10561063			SELEX	4094	Nicotiana sp.	TGA1A	7	15.0	https://jaspar.elixir.no/matrix/MA0129.1/
+CORE	plants	MA0561.1	MA0561	1	PIF4	Basic helix-loop-helix factors (bHLH)	bHLH	Q8W2F3	22536829			ChIP-seq	3702	Arabidopsis thaliana	PIF4	8	335.0	https://jaspar.elixir.no/matrix/MA0561.1/
+CORE	plants	MA0562.1	MA0562	1	PIF5	Basic helix-loop-helix factors (bHLH)	bHLH	Q84LH8	22536829			ChIP-seq	3702	Arabidopsis thaliana	PIF5	8	286.0	https://jaspar.elixir.no/matrix/MA0562.1/
+CORE	plants	MA0567.1	MA0567	1	ERF1B	AP2/EREBP	ERF/DREB	Q8LDC8	21284757			PBM	3702	Arabidopsis thaliana	ERF1B	8	100.0	https://jaspar.elixir.no/matrix/MA0567.1/
+CORE	plants	MA0580.1	MA0580	1	DYT1	Basic helix-loop-helix factors (bHLH)	bHLH	O81900	22775442			SELEX	3702	Arabidopsis thaliana	DYT1	14	11.0	https://jaspar.elixir.no/matrix/MA0580.1/
+CORE	plants	MA0590.1	MA0590	1	LFY	LEAFY		Q00958	21515819			SELEX-seq	3702	Arabidopsis thaliana	LFY	19	384.0	https://jaspar.elixir.no/matrix/MA0590.1/
+CORE	plants	MA0932.1	MA0932	1	AHL12	A.T hook factors	AHL	Q8LPN5	22442143		24477691	PBM	3702	Arabidopsis thaliana	AHL12	8	1000.0	https://jaspar.elixir.no/matrix/MA0932.1/
+CORE	plants	MA0933.1	MA0933	1	AHL20	A.T hook factors	AHL	Q8GWQ2	22442143		24477691	PBM	3702	Arabidopsis thaliana	AHL20	8	1001.0	https://jaspar.elixir.no/matrix/MA0933.1/
+CORE	plants	MA0934.1	MA0934	1	AHL25	A.T hook factors	AHL	Q6DBQ1	22442143		24477691	PBM	3702	Arabidopsis thaliana	AHL25	8	1000.0	https://jaspar.elixir.no/matrix/MA0934.1/
+CORE	plants	MA0935.1	MA0935	1	NAC025	GCM domain factors	NAC	Q8GY42	24914054		25215497	PBM	3702	Arabidopsis thaliana	NAC025	8	1001.0	https://jaspar.elixir.no/matrix/MA0935.1/
+CORE	plants	MA0936.1	MA0936	1	NAC046	GCM domain factors	NAC	Q9SQQ6	24914054		24477691	PBM	3702	Arabidopsis thaliana	NAC046	8	1000.0	https://jaspar.elixir.no/matrix/MA0936.1/
+CORE	plants	MA0937.1	MA0937	1	NAC055	GCM domain factors	NAC	Q9LDY8	24914054		24477691	PBM	3702	Arabidopsis thaliana	NAC055	8	1000.0	https://jaspar.elixir.no/matrix/MA0937.1/
+CORE	plants	MA0939.1	MA0939	1	NAC079	GCM domain factors	NAC	Q9FLR3	24914054		25215497	PBM	3702	Arabidopsis thaliana	NAC079	8	1000.0	https://jaspar.elixir.no/matrix/MA0939.1/
+CORE	plants	MA0946.1	MA0946	1	ARR11	Tryptophan cluster factors	GARP_ARR-B	Q9FXD6	12610214		24477691	PBM	3702	Arabidopsis thaliana	ARR11	8	1000.0	https://jaspar.elixir.no/matrix/MA0946.1/
+CORE	plants	MA0947.1	MA0947	1	ARR14	Tryptophan cluster factors	GARP_ARR-B	Q8L9Y3	25215497		24477691	PBM	3702	Arabidopsis thaliana	ARR14	8	1000.0	https://jaspar.elixir.no/matrix/MA0947.1/
+CORE	plants	MA0950.1	MA0950	1	ATHB-12	Homeo domain factors	HD-ZIP	Q9M276	11247607		24477691	PBM	3702	Arabidopsis thaliana	ATHB-12	8	1001.0	https://jaspar.elixir.no/matrix/MA0950.1/
+CORE	plants	MA0951.1	MA0951	1	ATHB-16	Homeo domain factors	HD-ZIP	Q940J1	11247607		25215497	PBM	3702	Arabidopsis thaliana	ATHB-16	8	1000.0	https://jaspar.elixir.no/matrix/MA0951.1/
+CORE	plants	MA0952.1	MA0952	1	ATHB-51	Homeo domain factors	HD-ZIP	Q9LZR0	16554366		24477691	PBM	3702	Arabidopsis thaliana	ATHB-51	8	999.0	https://jaspar.elixir.no/matrix/MA0952.1/
+CORE	plants	MA0957.1	MA0957	1	BHLH3	Basic helix-loop-helix factors (bHLH)	bHLH	O23487	21335373		24465948	PBM	3702	Arabidopsis thaliana	BHLH3	8	999.0	https://jaspar.elixir.no/matrix/MA0957.1/
+CORE	plants	MA0958.1	MA0958	1	BHLH13	Basic helix-loop-helix factors (bHLH)	bHLH	Q9LNJ5	21335373		24465948	PBM	3702	Arabidopsis thaliana	BHLH13	8	1000.0	https://jaspar.elixir.no/matrix/MA0958.1/
+CORE	plants	MA0959.1	MA0959	1	AIB	Basic helix-loop-helix factors (bHLH)	bHLH	Q9ZPY8	21335373		24465948	PBM	3702	Arabidopsis thaliana	AIB	8	999.0	https://jaspar.elixir.no/matrix/MA0959.1/
+CORE	plants	MA0960.1	MA0960	1	BHLH104	Basic helix-loop-helix factors (bHLH)	bHLH	Q8L467	21335373		25215497	PBM	3702	Arabidopsis thaliana	BHLH104	10	1000.0	https://jaspar.elixir.no/matrix/MA0960.1/
+CORE	plants	MA0963.1	MA0963	1	bHLH78	Basic helix-loop-helix factors (bHLH)	bHLH	Q9FJL4	21335373		25215497	PBM	3702	Arabidopsis thaliana	bHLH78	8	1001.0	https://jaspar.elixir.no/matrix/MA0963.1/
+CORE	plants	MA0967.1	MA0967	1	BZIP60	Basic leucine zipper factors (bZIP)	Group K	Q9C7S0	8487298		24477691	PBM	3702	Arabidopsis thaliana	BZIP60	8	999.0	https://jaspar.elixir.no/matrix/MA0967.1/
+CORE	plants	MA0975.1	MA0975	1	CRF2	AP2/EREBP	ERF/DREB	Q9SUQ2	9756931		25215497	PBM	3702	Arabidopsis thaliana	CRF2	8	1001.0	https://jaspar.elixir.no/matrix/MA0975.1/
+CORE	plants	MA0977.1	MA0977	1	DOF2.5	Other C4 zinc finger-type factors	DOF	Q9ZPY0	10758479		24477691	PBM	3702	Arabidopsis thaliana	DOF2.5	8	1000.0	https://jaspar.elixir.no/matrix/MA0977.1/
+CORE	plants	MA0978.1	MA0978	1	DREB1E	AP2/EREBP	ERF/DREB	Q9SGJ6	18643985		24477691	PBM	3702	Arabidopsis thaliana	DREB1E	8	999.0	https://jaspar.elixir.no/matrix/MA0978.1/
+CORE	plants	MA0986.1	MA0986	1	DREB2C	AP2/EREBP	ERF/DREB	Q8LFR2	23868510		24477691	PBM	3702	Arabidopsis thaliana	DREB2C	8	1001.0	https://jaspar.elixir.no/matrix/MA0986.1/
+CORE	plants	MA1007.1	MA1007	1	PHYPADRAFT_173530	AP2/EREBP	ERF/DREB		15319480	No UniProt ID	25215497	PBM	3218	Physcomitrium patens	PHYPADRAFT_173530	8	1001.0	https://jaspar.elixir.no/matrix/MA1007.1/
+CORE	plants	MA1009.1	MA1009	1	ARF3	B3	ARF	O23661	24485461	Also known as ETT	24477691	PBM	3702	Arabidopsis thaliana	ARF3	8	1000.0	https://jaspar.elixir.no/matrix/MA1009.1/
+CORE	plants	MA1013.1	MA1013	1	GATA10	Other C4 zinc finger-type factors	C4-GATA-related	Q8VZP4	12504119		25215497	PBM	3702	Arabidopsis thaliana	GATA10	8	999.0	https://jaspar.elixir.no/matrix/MA1013.1/
+CORE	plants	MA1014.1	MA1014	1	GATA11	Other C4 zinc finger-type factors	C4-GATA-related	Q6DBP8	12504119		25215497	PBM	3702	Arabidopsis thaliana	GATA11	8	1000.0	https://jaspar.elixir.no/matrix/MA1014.1/
+CORE	plants	MA1020.1	MA1020	1	GT-1	Tryptophan cluster factors	Trihelix	Q9FX53	10437822		25215497	PBM	3702	Arabidopsis thaliana	GT-1	8	999.0	https://jaspar.elixir.no/matrix/MA1020.1/
+CORE	plants	MA1023.1	MA1023	1	PHYPADRAFT_28324	AP2/EREBP	ERF/DREB		15319480	No UniProt ID	25215497	PBM	3218	Physcomitrium patens	PHYPADRAFT_28324	8	1001.0	https://jaspar.elixir.no/matrix/MA1023.1/
+CORE	plants	MA1028.1	MA1028	1	KAN4	Tryptophan cluster factors	GARP_G2-like	Q9FJV5	20444210		24477691	PBM	3702	Arabidopsis thaliana	KAN4	8	1000.0	https://jaspar.elixir.no/matrix/MA1028.1/
+CORE	plants	MA1033.1	MA1033	1	OJ1058_F05.8	Basic leucine zipper factors (bZIP)	Group A	Q75HX9	8487298		25215497	PBM	39947	Oryza sativa Japonica Group	OJ1058_F05.8	8	999.0	https://jaspar.elixir.no/matrix/MA1033.1/
+CORE	plants	MA1034.1	MA1034	1	Os05g0497200	AP2/EREBP	ERF/DREB	Q75K84	15319480		25215497	PBM	39947	Oryza sativa Japonica Group	Os05g0497200	8	999.0	https://jaspar.elixir.no/matrix/MA1034.1/
+CORE	plants	MA1035.1	MA1035	1	TCP4	TCP		Q8LPR5	12000681		25215497	PBM	3702	Arabidopsis thaliana	TCP4	8	1000.0	https://jaspar.elixir.no/matrix/MA1035.1/
+CORE	plants	MA1046.1	MA1046	1	NTL9	GCM domain factors	NAC	F4JN35	24914054		25215497	DAP-seq	3702	Arabidopsis thaliana	NTL9	9	1001.0	https://jaspar.elixir.no/matrix/MA1046.1/
+CORE	plants	MA1050.1	MA1050	1	OsI_08196	TCP		A2X7K8	21241251		25215497	PBM	39946	Oryza sativa Indica Group	OsI_08196	8	1001.0	https://jaspar.elixir.no/matrix/MA1050.1/
+CORE	plants	MA1051.1	MA1051	1	RAP2-3	AP2/EREBP	ERF/DREB	P42736	15319480		24477691	PBM	3702	Arabidopsis thaliana	RAP2-3	8	1001.0	https://jaspar.elixir.no/matrix/MA1051.1/
+CORE	plants	MA1053.1	MA1053	1	ERF109	AP2/EREBP	ERF/DREB	Q9SZ06	25882345		24477691	PBM	3702	Arabidopsis thaliana	ERF109	8	999.0	https://jaspar.elixir.no/matrix/MA1053.1/
+CORE	plants	MA1066.1	MA1066	1	TCP23	TCP		Q9LQF0	21241251		24477691	PBM	3702	Arabidopsis thaliana	TCP23	8	1000.0	https://jaspar.elixir.no/matrix/MA1066.1/
+CORE	plants	MA1067.1	MA1067	1	TCP5	TCP		Q9FME3	21241251		25215497	PBM	3702	Arabidopsis thaliana	TCP5	8	999.0	https://jaspar.elixir.no/matrix/MA1067.1/
+CORE	plants	MA1075.1	MA1075	1	WRKY12	GCM domain factors	WRKY	Q93WY4	11449049		24477691	PBM	3702	Arabidopsis thaliana	WRKY12	8	1001.0	https://jaspar.elixir.no/matrix/MA1075.1/
+CORE	plants	MA1080.1	MA1080	1	WRKY23	GCM domain factors	WRKY	O22900	11449049		25215497	PBM	3702	Arabidopsis thaliana	WRKY23	8	1000.0	https://jaspar.elixir.no/matrix/MA1080.1/
+CORE	plants	MA1084.1	MA1084	1	WRKY38	GCM domain factors	WRKY	Q8GWF1	11449049		24477691	PBM	3702	Arabidopsis thaliana	WRKY38	8	1001.0	https://jaspar.elixir.no/matrix/MA1084.1/
+CORE	plants	MA1091.1	MA1091	1	WRKY62	GCM domain factors	WRKY	Q9LZV6	11449049		25215497	PBM	3702	Arabidopsis thaliana	WRKY62	8	1001.0	https://jaspar.elixir.no/matrix/MA1091.1/
+CORE	plants	MA1095.1	MA1095	1	ARALYDRAFT_495258	TCP		D7MRK3	21241251		25215497	PBM	81972	Arabidopsis lyrata subsp. lyrata	ARALYDRAFT_495258	8	999.0	https://jaspar.elixir.no/matrix/MA1095.1/
+CORE	plants	MA1096.1	MA1096	1	ARALYDRAFT_496250	TCP		D7MUG0	21241251		25215497	PBM	81972	Arabidopsis lyrata subsp. lyrata	ARALYDRAFT_496250	8	999.0	https://jaspar.elixir.no/matrix/MA1096.1/
+CORE	plants	MA1097.1	MA1097	1	ARALYDRAFT_493022	TCP		D7MCT1	21241251		25215497	PBM	81972	Arabidopsis lyrata subsp. lyrata	ARALYDRAFT_493022	8	999.0	https://jaspar.elixir.no/matrix/MA1097.1/
+CORE	plants	MA1098.1	MA1098	1	ARALYDRAFT_484486	TCP		D7LRC3	21241251		25215497	PBM	81972	Arabidopsis lyrata subsp. lyrata	ARALYDRAFT_484486	8	999.0	https://jaspar.elixir.no/matrix/MA1098.1/
+CORE	plants	MA1161.1	MA1161	1	TSO1	CPP		Q9LUI3	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	TSO1	15	264.0	https://jaspar.elixir.no/matrix/MA1161.1/
+CORE	plants	MA1162.1	MA1162	1	TCX2	CPP		F4JIF5	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	TCX2	15	599.0	https://jaspar.elixir.no/matrix/MA1162.1/
+CORE	plants	MA1221.1	MA1221	1	RAP2-6	AP2/EREBP	ERF/DREB	Q7G1L2	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	RAP2-6	15	597.0	https://jaspar.elixir.no/matrix/MA1221.1/
+CORE	plants	MA1222.1	MA1222	1	ERF014	AP2/EREBP	ERF/DREB	Q9LPE8	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF014	15	595.0	https://jaspar.elixir.no/matrix/MA1222.1/
+CORE	plants	MA1225.1	MA1225	1	ERF5	AP2/EREBP	ERF/DREB	O80341	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF5	15	580.0	https://jaspar.elixir.no/matrix/MA1225.1/
+CORE	plants	MA1235.1	MA1235	1	AIL7	AP2/EREBP	AP2	Q6J9N8	11058102		27203113	DAP-seq	3702	Arabidopsis thaliana	AIL7	11	539.0	https://jaspar.elixir.no/matrix/MA1235.1/
+CORE	plants	MA1242.1	MA1242	1	DREB2F	AP2/EREBP	ERF/DREB	Q9SVX5	15319480	Also known as ERF051	27203113	DAP-seq	3702	Arabidopsis thaliana	DREB2F	11	478.0	https://jaspar.elixir.no/matrix/MA1242.1/
+CORE	plants	MA1274.1	MA1274	1	DOF3.6	Other C4 zinc finger-type factors	DOF	Q9M2U1	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF3.6	21	600.0	https://jaspar.elixir.no/matrix/MA1274.1/
+CORE	plants	MA1290.1	MA1290	1	TCP17	TCP		Q9LEZ9	12000681		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP17	11	108.0	https://jaspar.elixir.no/matrix/MA1290.1/
+CORE	plants	MA1291.1	MA1291	1	TCP7	TCP		Q9FMX2	21241251		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP7	11	588.0	https://jaspar.elixir.no/matrix/MA1291.1/
+CORE	plants	MA1309.1	MA1309	1	WRKY3	GCM domain factors	WRKY	Q9ZQ70	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY3	11	598.0	https://jaspar.elixir.no/matrix/MA1309.1/
+CORE	plants	MA1324.1	MA1324	1	GATA20	Other C4 zinc finger-type factors	C4-GATA-related	Q9ZPX0	12504119		27203113	DAP-seq	3702	Arabidopsis thaliana	GATA20	8	76.0	https://jaspar.elixir.no/matrix/MA1324.1/
+CORE	plants	MA1328.1	MA1328	1	ZHD9	Homeo domain factors	PLINC	Q8LFD3	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ZHD9	15	600.0	https://jaspar.elixir.no/matrix/MA1328.1/
+CORE	plants	MA1335.1	MA1335	1	TGA4	Basic leucine zipper factors (bZIP)	Group D	Q39162	8487298		27203113	DAP-seq	3702	Arabidopsis thaliana	TGA4	11	600.0	https://jaspar.elixir.no/matrix/MA1335.1/
+CORE	plants	MA1339.1	MA1339	1	BZIP43	Basic leucine zipper factors (bZIP)	Group S	Q9FMC2	9680995		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP43	12	28.0	https://jaspar.elixir.no/matrix/MA1339.1/
+CORE	plants	MA1348.1	MA1348	1	TGA9	Basic leucine zipper factors (bZIP)	Group D	Q93XM6	8487298		27203113	DAP-seq	3702	Arabidopsis thaliana	TGA9	11	592.0	https://jaspar.elixir.no/matrix/MA1348.1/
+CORE	plants	MA1350.1	MA1350	1	BZIP42	Basic leucine zipper factors (bZIP)	Group S	Q9LW45	9680995		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP42	12	67.0	https://jaspar.elixir.no/matrix/MA1350.1/
+CORE	plants	MA1363.1	MA1363	1	LRL2	Basic helix-loop-helix factors (bHLH)	bHLH	Q8S3D5	21335373		27203113	DAP-seq	3702	Arabidopsis thaliana	LRL2	15	34.0	https://jaspar.elixir.no/matrix/MA1363.1/
+CORE	plants	MA1373.1	MA1373	1	GAF1	C2H2 zinc finger factors	IDD	Q9SCQ6	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	GAF1	15	94.0	https://jaspar.elixir.no/matrix/MA1373.1/
+CORE	plants	MA1379.1	MA1379	1	SOL1	CPP		Q9M9H7	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	SOL1	15	600.0	https://jaspar.elixir.no/matrix/MA1379.1/
+CORE	plants	MA1380.1	MA1380	1	TCX6	CPP		Q9SL70	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	TCX6	15	597.0	https://jaspar.elixir.no/matrix/MA1380.1/
+CORE	plants	MA1384.1	MA1384	1	PHL7	Tryptophan cluster factors	GARP_G2-like	Q9SJW0	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	PHL7	13	598.0	https://jaspar.elixir.no/matrix/MA1384.1/
+CORE	plants	MA1402.1	MA1402	1	BPC6	BBR/BPC		Q8L999	15722463		27203113	DAP-seq	3702	Arabidopsis thaliana	BPC6	21	188.0	https://jaspar.elixir.no/matrix/MA1402.1/
+CORE	plants	MA1403.1	MA1403	1	BPC5	BBR/BPC		F4JUI3	15722463		27203113	DAP-seq	3702	Arabidopsis thaliana	BPC5	30	102.0	https://jaspar.elixir.no/matrix/MA1403.1/
+CORE	plants	MA1404.1	MA1404	1	BPC1	BBR/BPC		Q9SKD0	15722463		27203113	DAP-seq	3702	Arabidopsis thaliana	BPC1	24	539.0	https://jaspar.elixir.no/matrix/MA1404.1/
+CORE	plants	MA1416.1	MA1416	1	RAMOSA1	C2H2 zinc finger factors	C2H2		16041362		24477691	PBM	4577	Zea mays	RAMOSA1	14	74844.0	https://jaspar.elixir.no/matrix/MA1416.1/
+CORE	plants	MA2055.1	MA2055	1	PK00315.1	Basic leucine zipper factors (bZIP)	Group I		23942522		31133749	PBM	3483	Cannabis sativa	PK00315.1	8	999.0	https://jaspar.elixir.no/matrix/MA2055.1/
+CORE	plants	MA2056.1	MA2056	1	PK01144.1	Other C4 zinc finger-type factors	DOF		10074718		31133749	PBM	3483	Cannabis sativa	PK01144.1	4	999.0	https://jaspar.elixir.no/matrix/MA2056.1/
+CORE	plants	MA2057.1	MA2057	1	PK01630.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		31133749	PBM	3483	Cannabis sativa	PK01630.1	7	998.0	https://jaspar.elixir.no/matrix/MA2057.1/
+CORE	plants	MA2058.1	MA2058	1	PK03929.1	Other C4 zinc finger-type factors	DOF		10074718		31133749	PBM	3483	Cannabis sativa	PK03929.1	5	998.0	https://jaspar.elixir.no/matrix/MA2058.1/
+CORE	plants	MA2059.1	MA2059	1	PK05432.1	GCM domain factors	WRKY		11449049		31133749	PBM	3483	Cannabis sativa	PK05432.1	6	998.0	https://jaspar.elixir.no/matrix/MA2059.1/
+CORE	plants	MA2060.1	MA2060	1	PK05451.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		31133749	PBM	3483	Cannabis sativa	PK05451.1	8	998.0	https://jaspar.elixir.no/matrix/MA2060.1/
+CORE	plants	MA2061.1	MA2061	1	PK06517.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		31133749	PBM	3483	Cannabis sativa	PK06517.1	7	997.0	https://jaspar.elixir.no/matrix/MA2061.1/
+CORE	plants	MA2062.1	MA2062	1	PK07031.1	Other C4 zinc finger-type factors	DOF		10758479		31133749	PBM	3483	Cannabis sativa	PK07031.1	4	998.0	https://jaspar.elixir.no/matrix/MA2062.1/
+CORE	plants	MA2063.1	MA2063	1	PK07402.1	AP2/EREBP			23868510		31133749	PBM	3483	Cannabis sativa	PK07402.1	6	999.0	https://jaspar.elixir.no/matrix/MA2063.1/
+CORE	plants	MA2064.1	MA2064	1	PK07858.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		31133749	PBM	3483	Cannabis sativa	PK07858.1	7	998.0	https://jaspar.elixir.no/matrix/MA2064.1/
+CORE	plants	MA2065.1	MA2065	1	PK08602.1	AP2/EREBP			15319480		31133749	PBM	3483	Cannabis sativa	PK08602.1	8	999.0	https://jaspar.elixir.no/matrix/MA2065.1/
+CORE	plants	MA2066.1	MA2066	1	PK09021.1	Basic leucine zipper factors (bZIP)	Group D		8487298		31133749	PBM	3483	Cannabis sativa	PK09021.1	8	999.0	https://jaspar.elixir.no/matrix/MA2066.1/
+CORE	plants	MA2067.1	MA2067	1	PK09702.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		31133749	PBM	3483	Cannabis sativa	PK09702.1	8	998.0	https://jaspar.elixir.no/matrix/MA2067.1/
+CORE	plants	MA2068.1	MA2068	1	PK10344.1	TCP			12000681		31133749	PBM	3483	Cannabis sativa	PK10344.1	8	998.0	https://jaspar.elixir.no/matrix/MA2068.1/
+CORE	plants	MA2069.1	MA2069	1	PK10955.1	Other C4 zinc finger-type factors	DOF		10758479		31133749	PBM	3483	Cannabis sativa	PK10955.1	5	999.0	https://jaspar.elixir.no/matrix/MA2069.1/
+CORE	plants	MA2070.1	MA2070	1	PK15337.1	Other C4 zinc finger-type factors	DOF		10758479		31133749	PBM	3483	Cannabis sativa	PK15337.1	4	998.0	https://jaspar.elixir.no/matrix/MA2070.1/
+CORE	plants	MA2071.1	MA2071	1	PK15505.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		31133749	PBM	3483	Cannabis sativa	PK15505.1	8	997.0	https://jaspar.elixir.no/matrix/MA2071.1/
+CORE	plants	MA2072.1	MA2072	1	PK16335.1	Basic leucine zipper factors (bZIP)	Group D		8487298		31133749	PBM	3483	Cannabis sativa	PK16335.1	8	997.0	https://jaspar.elixir.no/matrix/MA2072.1/
+CORE	plants	MA2073.1	MA2073	1	PK16340.1	Other C4 zinc finger-type factors	DOF		10758479		31133749	PBM	3483	Cannabis sativa	PK16340.1	4	998.0	https://jaspar.elixir.no/matrix/MA2073.1/
+CORE	plants	MA2074.1	MA2074	1	PK17878.1	AP2/EREBP	ERF/DREB		9756931		31133749	PBM	3483	Cannabis sativa	PK17878.1	8	998.0	https://jaspar.elixir.no/matrix/MA2074.1/
+CORE	plants	MA2075.1	MA2075	1	PK18009.1	Basic leucine zipper factors (bZIP)	Group A		8487298		31133749	PBM	3483	Cannabis sativa	PK18009.1	7	998.0	https://jaspar.elixir.no/matrix/MA2075.1/
+CORE	plants	MA2076.1	MA2076	1	PK18401.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		31133749	PBM	3483	Cannabis sativa	PK18401.1	8	997.0	https://jaspar.elixir.no/matrix/MA2076.1/
+CORE	plants	MA2077.1	MA2077	1	PK18474.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		31133749	PBM	3483	Cannabis sativa	PK18474.1	7	999.0	https://jaspar.elixir.no/matrix/MA2077.1/
+CORE	plants	MA2078.1	MA2078	1	PK19363.1	AP2/EREBP	ERF/DREB		15319480		25215497	PBM	3483	Cannabis sativa	PK19363.1	8	999.0	https://jaspar.elixir.no/matrix/MA2078.1/
+CORE	plants	MA2079.1	MA2079	1	PK19717.1	TCP			21241251		31133749	PBM	3483	Cannabis sativa	PK19717.1	9	999.0	https://jaspar.elixir.no/matrix/MA2079.1/
+CORE	plants	MA2080.1	MA2080	1	PK20225.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		31133749	PBM	3483	Cannabis sativa	PK20225.1	6	998.0	https://jaspar.elixir.no/matrix/MA2080.1/
+CORE	plants	MA2081.1	MA2081	1	PK20317.1	Other C4 zinc finger-type factors	DOF		10758479		31133749	PBM	3483	Cannabis sativa	PK20317.1	5	998.0	https://jaspar.elixir.no/matrix/MA2081.1/
+CORE	plants	MA2082.1	MA2082	1	PK20392.1	Homeo domain factors	HD-ZIP		11247607		31133749	PBM	3483	Cannabis sativa	PK20392.1	6	999.0	https://jaspar.elixir.no/matrix/MA2082.1/
+CORE	plants	MA2083.1	MA2083	1	PK21166.1	Tryptophan cluster factors	MYB		26484765		31133749	PBM	3483	Cannabis sativa	PK21166.1	8	999.0	https://jaspar.elixir.no/matrix/MA2083.1/
+CORE	plants	MA2084.1	MA2084	1	PK23009.1	Other C4 zinc finger-type factors	DOF		10758479		31133749	PBM	3483	Cannabis sativa	PK23009.1	5	998.0	https://jaspar.elixir.no/matrix/MA2084.1/
+CORE	plants	MA2085.1	MA2085	1	PK23763.1	Other C4 zinc finger-type factors	DOF		10758479		31133749	PBM	3483	Cannabis sativa	PK23763.1	5	998.0	https://jaspar.elixir.no/matrix/MA2085.1/
+CORE	plants	MA2086.1	MA2086	1	PK23964.1	Basic leucine zipper factors (bZIP)	Group G		8487298		31133749	PBM	3483	Cannabis sativa	PK23964.1	7	998.0	https://jaspar.elixir.no/matrix/MA2086.1/
+CORE	plants	MA2087.1	MA2087	1	PK24205.1	Basic leucine zipper factors (bZIP)	Group A		8487298		31133749	PBM	3483	Cannabis sativa	PK24205.1	8	997.0	https://jaspar.elixir.no/matrix/MA2087.1/
+CORE	plants	MA2088.1	MA2088	1	PK24580.1	AP2/EREBP	ERF/DREB		25220462		31133749	PBM	3483	Cannabis sativa	PK24580.1	7	998.0	https://jaspar.elixir.no/matrix/MA2088.1/
+CORE	plants	MA2089.1	MA2089	1	PK25870.1	GCM domain factors	WRKY		11449049		31133749	PBM	3483	Cannabis sativa	PK25870.1	7	998.0	https://jaspar.elixir.no/matrix/MA2089.1/
+CORE	plants	MA2090.1	MA2090	1	PK26523.1	Tryptophan cluster factors	GARP_G2-like		25215497		31133749	PBM	3483	Cannabis sativa	PK26523.1	5	999.0	https://jaspar.elixir.no/matrix/MA2090.1/
+CORE	plants	MA2091.1	MA2091	1	PK27109.1	Basic leucine zipper factors (bZIP)	Group I		8487298		31133749	PBM	3483	Cannabis sativa	PK27109.1	8	999.0	https://jaspar.elixir.no/matrix/MA2091.1/
+CORE	plants	MA2092.1	MA2092	1	PK27149.1	Basic leucine zipper factors (bZIP)	Group S		8487298		31133749	PBM	3483	Cannabis sativa	PK27149.1	8	998.0	https://jaspar.elixir.no/matrix/MA2092.1/
+CORE	plants	MA1732.1	MA1732	1	E2FD	Fork head/winged helix factors	E2F	Q9LFQ9	16126853		27203113	DAP-seq	3702	Arabidopsis thaliana	E2FD	15	1000.0	https://jaspar.elixir.no/matrix/MA1732.1/
+CORE	plants	MA1686.1	MA1686	1	ARF13	B3	ARF	D9HNU0	24485461		30375394	DAP-seq	4577	Zea mays	ARF13	14	8406.0	https://jaspar.elixir.no/matrix/MA1686.1/
+CORE	plants	MA1687.1	MA1687	1	ARF14	B3	ARF	D9HNU1	24485461		30375394	DAP-seq	4577	Zea mays	ARF14	16	11085.0	https://jaspar.elixir.no/matrix/MA1687.1/
+CORE	plants	MA1734.1	MA1734	1	AT1G19040	GCM domain factors	NAC	A0JQ66	20935069		27203113	DAP-seq	3702	Arabidopsis thaliana	AT1G19040	16	1000.0	https://jaspar.elixir.no/matrix/MA1734.1/
+CORE	plants	MA1741.1	MA1741	1	BRN2	GCM domain factors	NAC	Q9SV87	20935069		27203113	DAP-seq	3702	Arabidopsis thaliana	BRN2	16	999.0	https://jaspar.elixir.no/matrix/MA1741.1/
+CORE	plants	MA1746.1	MA1746	1	BZIP69	Basic leucine zipper factors (bZIP)	Group I	Q9LNE0	23942522		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP69	11	999.0	https://jaspar.elixir.no/matrix/MA1746.1/
+CORE	plants	MA1749.1	MA1749	1	E2FC	Fork head/winged helix factors	E2F	Q9FV70	16126853		27203113	DAP-seq	3702	Arabidopsis thaliana	E2FC	15	1000.0	https://jaspar.elixir.no/matrix/MA1749.1/
+CORE	plants	MA1750.1	MA1750	1	E2FE	Fork head/winged helix factors	E2F	Q8LSZ4	16126853		27203113	DAP-seq	3702	Arabidopsis thaliana	E2FE	15	1000.0	https://jaspar.elixir.no/matrix/MA1750.1/
+CORE	plants	MA1760.1	MA1760	1	HSFA6A	Heat shock factors	HSF	Q1PDN3	8689565		ReMap		3702	Arabidopsis thaliana	HSFA6A	13	1000.0	https://jaspar.elixir.no/matrix/MA1760.1/
+CORE	plants	MA1783.1	MA1783	1	NAC005	GCM domain factors	NAC	O81914	24914054		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC005	19	1000.0	https://jaspar.elixir.no/matrix/MA1783.1/
+CORE	plants	MA1784.1	MA1784	1	NAC011	GCM domain factors	NAC	Q9LQK5	24914054		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC011	21	1000.0	https://jaspar.elixir.no/matrix/MA1784.1/
+CORE	plants	MA1788.1	MA1788	1	NAC054	GCM domain factors	NAC	Q9FRV4	24914054		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC054	19	1000.0	https://jaspar.elixir.no/matrix/MA1788.1/
+CORE	plants	MA1789.1	MA1789	1	NAC071	GCM domain factors	NAC	O49697	24914054		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC071	15	1000.0	https://jaspar.elixir.no/matrix/MA1789.1/
+CORE	plants	MA1790.1	MA1790	1	NAC073	GCM domain factors	NAC	O49459	20935069		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC073	15	1000.0	https://jaspar.elixir.no/matrix/MA1790.1/
+CORE	plants	MA1791.1	MA1791	1	NAC087	GCM domain factors	NAC	Q9FK44	24914054		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC087	19	1000.0	https://jaspar.elixir.no/matrix/MA1791.1/
+CORE	plants	MA1792.1	MA1792	1	NAC098	GCM domain factors	NAC	O04017	24914054		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC098	16	1000.0	https://jaspar.elixir.no/matrix/MA1792.1/
+CORE	plants	MA1797.1	MA1797	1	RAV2	B3	RAV	P82280	9862967	Also known as RAP2-8, TEM2	25215497	PBM	3702	Arabidopsis thaliana	RAV2	8	999.0	https://jaspar.elixir.no/matrix/MA1797.1/
+CORE	plants	MA1800.1	MA1800	1	TEM1	B3	RAV	Q9C6M5	9862967		25215497	PBM	3702	Arabidopsis thaliana	TEM1	8	1000.0	https://jaspar.elixir.no/matrix/MA1800.1/
+CORE	plants	MA2103.1	MA2103	1	AT4G09450	Tryptophan cluster factors	MYB-related	Q9M0P7	25215497		25220462	PBM	3702	Arabidopsis thaliana	AT4G09450	6	1000.0	https://jaspar.elixir.no/matrix/MA2103.1/
+CORE	plants	MA2104.1	MA2104	1	IDD11	C2H2 zinc finger factors	IDD	Q9LRW7	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	IDD11	12	1000.0	https://jaspar.elixir.no/matrix/MA2104.1/
+CORE	plants	MA2105.1	MA2105	1	GLYMA-13G317000	Basic leucine zipper factors (bZIP)	Group A	K7M309	8487298		GSE101663	ChIP-seq	3847	Glycine max	GLYMA-13G317000	6	15919.0	https://jaspar.elixir.no/matrix/MA2105.1/
+CORE	plants	MA1818.1	MA1818	1	Zm00001d052229	AP2/EREBP	ERF/DREB	C4JBG6	24477691		33037196	ChIP-seq	4577	Zea mays	Zm00001d052229	10	8956.0	https://jaspar.elixir.no/matrix/MA1818.1/
+CORE	plants	MA2106.1	MA2106	1	Zm00001d024644	Tryptophan cluster factors	MYB-related	B4FLJ6	25215497		33037196	ChIP-seq	4577	Zea mays	Zm00001d024644	8	910.0	https://jaspar.elixir.no/matrix/MA2106.1/
+CORE	plants	MA2342.1	MA2342	1	URI	Basic helix-loop-helix factors (bHLH)	bHLH	Q9LT23	32692954	bHLH121	GTRD	ChIP-seq	3702	Arabidopsis thaliana	URI	6	1850.0	https://jaspar.elixir.no/matrix/MA2342.1/
+CORE	plants	MA2343.1	MA2343	1	MYB3R3	Tryptophan cluster factors	MYB	Q8H1P9	17287251		GTRD	ChIP-seq	3702	Arabidopsis thaliana	MYB3R3	8	781.0	https://jaspar.elixir.no/matrix/MA2343.1/
+CORE	plants	MA2345.1	MA2345	1	OS02G0104500	Tryptophan cluster factors	Trihelix	A0A0P0VDM9	10437822		25215497	PBM	4530	Oryza sativa	OS02G0104500	6	998.0	https://jaspar.elixir.no/matrix/MA2345.1/
+CORE	plants	MA2347.1	MA2347	1	OS04G0486400	Tryptophan cluster factors	Trihelix	Q7XUC2	10437822		25215497	PBM	4530	Oryza sativa	OS04G0486400	5	997.0	https://jaspar.elixir.no/matrix/MA2347.1/
+CORE	plants	MA2348.1	MA2348	1	IDD6	C2H2 zinc finger factors	IDD	Q8RWX7	24039602	Also known as BLJ	27203113	DAP-seq	3702	Arabidopsis thaliana	IDD6	16	998.0	https://jaspar.elixir.no/matrix/MA2348.1/
+CORE	plants	MA2349.1	MA2349	1	OsCCA1	Tryptophan cluster factors	MYB-related	A0A0P0XBU0	19218364		25215497	PBM	4530	Oryza sativa	OsCCA1	7	998.0	https://jaspar.elixir.no/matrix/MA2349.1/
+CORE	plants	MA2350.1	MA2350	1	OsFBH1	Basic helix-loop-helix factors (bHLH)	bHLH	Q6Z3R6	22334645		25215497	PBM	4530	Oryza sativa	OsFBH1	7	999.0	https://jaspar.elixir.no/matrix/MA2350.1/
+CORE	plants	MA2351.1	MA2351	1	OsEIL3	Other all-alpha-helical DNA-binding domains	EIL	Q0J0P1	19798512		25215497	PBM	4530	Oryza sativa	OsEIL3	8	997.0	https://jaspar.elixir.no/matrix/MA2351.1/
+CORE	plants	MA2353.1	MA2353	1	PK02532.1	Tryptophan cluster factors	MYB-related		27203113		25215497	PBM	3483	Cannabis sativa	PK02532.1	8	998.0	https://jaspar.elixir.no/matrix/MA2353.1/
+CORE	plants	MA2354.1	MA2354	1	PK06182.1	Tryptophan cluster factors	MYB		9628022		25215497	PBM	3483	Cannabis sativa	PK06182.1	8	998.0	https://jaspar.elixir.no/matrix/MA2354.1/
+CORE	plants	MA2355.1	MA2355	1	PK06791.1	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		25215497	PBM	3483	Cannabis sativa	PK06791.1	6	998.0	https://jaspar.elixir.no/matrix/MA2355.1/
+CORE	plants	MA2356.1	MA2356	1	PK20555.1	Other C4 zinc finger-type factors	DOF		10758479			PBM	3483	Cannabis sativa	PK20555.1	5	998.0	https://jaspar.elixir.no/matrix/MA2356.1/
+CORE	plants	MA2357.1	MA2357	1	PK21687.1	Tryptophan cluster factors	MYB-related		15364931			PBM	3483	Cannabis sativa	PK21687.1	7	997.0	https://jaspar.elixir.no/matrix/MA2357.1/
+CORE	plants	MA2358.1	MA2358	1	PK22320.1	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		25215497	PBM	3483	Cannabis sativa	PK22320.1	6	998.0	https://jaspar.elixir.no/matrix/MA2358.1/
+CORE	plants	MA2359.1	MA2359	1	PK23829.1	Tryptophan cluster factors	MYB-related		25215497		25215497	PBM	3483	Cannabis sativa	PK23829.1	7	998.0	https://jaspar.elixir.no/matrix/MA2359.1/
+CORE	plants	MA2360.1	MA2360	1	PK28565.1	Tryptophan cluster factors	MYB		27203113		25215497	PBM	3483	Cannabis sativa	PK28565.1	8	1000.0	https://jaspar.elixir.no/matrix/MA2360.1/
+CORE	plants	MA2361.1	MA2361	1	PRUPE_ppa000682mg	C3H(C),C2HC zinc-fingers like factors	SBP		18302343		25215497	PBM	3760	Prunus persica	PRUPE_ppa000682mg	6	998.0	https://jaspar.elixir.no/matrix/MA2361.1/
+CORE	plants	MA2362.1	MA2362	1	TEIL	EIL		Q9ZWK1	28119721		16381825	Transfac	4097	Nicotiana tabacum	TEIL	8	1000.0	https://jaspar.elixir.no/matrix/MA2362.1/
+CORE	plants	MA2364.1	MA2364	1	VIT_15s0048g01150	TCP		F6I360	21241251		25215497	PBM	29760	Vitis vinifera	VIT_15s0048g01150	8	999.0	https://jaspar.elixir.no/matrix/MA2364.1/
+CORE	plants	MA2365.1	MA2365	1	VIT_17s0000g10420	Tryptophan cluster factors	Trihelix	D7SH98	10437822		25215497	PBM	29760	Vitis vinifera	VIT_17s0000g10420	8	999.0	https://jaspar.elixir.no/matrix/MA2365.1/
+CORE	plants	MA2366.1	MA2366	1	VOZ2	GCM domain factors	VOZ	Q9SLB9	15295067		24914054	PBM	3702	Arabidopsis thaliana	VOZ2	4	997.0	https://jaspar.elixir.no/matrix/MA2366.1/
+CORE	plants	MA2367.1	MA2367	1	WIP5	C2H2 zinc finger factors	C2H2	Q8W031	32415243		27203113	DAP-seq	3702	Arabidopsis thaliana	WIP5	13	998.0	https://jaspar.elixir.no/matrix/MA2367.1/
+CORE	plants	MA2368.1	MA2368	1	WRKY51	GCM domain factors	WRKY	Q93WU9	11449049		25215497	PBM	3702	Arabidopsis thaliana	WRKY51	6	998.0	https://jaspar.elixir.no/matrix/MA2368.1/
+CORE	plants	MA2370.1	MA2370	1	MBD2	C2H2 zinc finger factors		Q8LA53	33139535		24477691	PBM	3702	Arabidopsis thaliana	MBD2	5	998.0	https://jaspar.elixir.no/matrix/MA2370.1/
+CORE	plants	MA2371.1	MA2371	1	MYB31	Tryptophan cluster factors	MYB	Q9CA52	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB31	15	1000.0	https://jaspar.elixir.no/matrix/MA2371.1/
+CORE	plants	MA2372.1	MA2372	1	AZF1	C2H2 zinc finger factors		Q9SSW1	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AZF1	9	999.0	https://jaspar.elixir.no/matrix/MA2372.1/
+CORE	plants	MA2373.1	MA2373	1	AZF2	C2H2 zinc finger factors		Q9SSW2	27203113		25215497	PBM	3702	Arabidopsis thaliana	AZF2	4	998.0	https://jaspar.elixir.no/matrix/MA2373.1/
+CORE	plants	MA2374.1	MA2374	1	AHL13	A.T hook factors	AHL	Q940I0	22442143		25215497	PBM	3702	Arabidopsis thaliana	AHL13	8	998.0	https://jaspar.elixir.no/matrix/MA2374.1/
+CORE	plants	MA2375.1	MA2375	1	BMY2	Basic helix-loop-helix factors (bHLH)	BES/BZR	Q9FH80	21214652		27203113	DAP-seq	3702	Arabidopsis thaliana	BMY2	11	999.0	https://jaspar.elixir.no/matrix/MA2375.1/
+CORE	plants	MA2376.1	MA2376	1	CAMTA5	GCM domain factors	CAMTA	O23463	17689537		27203113	DAP-seq	3702	Arabidopsis thaliana	CAMTA5	16	1000.0	https://jaspar.elixir.no/matrix/MA2376.1/
+CORE	plants	MA2377.1	MA2377	1	cassava45561.m1	TCP			21241251		25215497	PBM	3983	Manihot esculenta	cassava45561.m1	9	998.0	https://jaspar.elixir.no/matrix/MA2377.1/
+CORE	plants	MA2378.1	MA2378	1	CRF3	AP2/EREBP	ERF/DREB	Q9FK12	9756931		25215497	PBM	3702	Arabidopsis thaliana	CRF3	4	999.0	https://jaspar.elixir.no/matrix/MA2378.1/
+CORE	plants	MA2379.1	MA2379	1	DOF3.1	Other C4 zinc finger-type factors	DOF	Q94AR6	10758479		25215497	PBM	3702	Arabidopsis thaliana	DOF3.1	4	998.0	https://jaspar.elixir.no/matrix/MA2379.1/
+CORE	plants	MA2380.1	MA2380	1	DOF4.7	Other C4 zinc finger-type factors	DOF	Q84K52	20466844		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF4.7	9	998.0	https://jaspar.elixir.no/matrix/MA2380.1/
+CORE	plants	MA2381.1	MA2381	1	e_gw1.170.52.1	Other C4 zinc finger-type factors	DOF		10758479		25215497	PBM	3218	Physcomitrium patens	e_gw1.170.52.1	4	997.0	https://jaspar.elixir.no/matrix/MA2381.1/
+CORE	plants	MA2382.1	MA2382	1	e_gw1.209.40.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		25215497	PBM	3218	Physcomitrium patens	e_gw1.209.40.1	6	998.0	https://jaspar.elixir.no/matrix/MA2382.1/
+CORE	plants	MA2383.1	MA2383	1	e_gw1.392.16.1	Other C4 zinc finger-type factors	DOF		10758479		25215497	PBM	3218	Physcomitrium patens	e_gw1.392.16.1	5	997.0	https://jaspar.elixir.no/matrix/MA2383.1/
+CORE	plants	MA2384.1	MA2384	1	estExt_Genewise1.C_2060077	Basic leucine zipper factors (bZIP)	bZIP		8487298		25215497	PBM	3218	Physcomitrium patens	estExt_Genewise1.C_2060077	7	998.0	https://jaspar.elixir.no/matrix/MA2384.1/
+CORE	plants	MA2386.1	MA2386	1	estExt_gwp_gw1.C_550163	AP2/EREBP	ERF/DREB		9756931		25215497	PBM	3218	Physcomitrium patens	estExt_gwp_gw1.C_550163	7	999.0	https://jaspar.elixir.no/matrix/MA2386.1/
+CORE	plants	MA2387.1	MA2387	1	NAC094	GCM domain factors	NAC	Q9FIW5	24914054		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC094	16	998.0	https://jaspar.elixir.no/matrix/MA2387.1/
+CORE	plants	MA2388.1	MA2388	1	GATA1	Other C4 zinc finger-type factors	C4-GATA-related	Q8LAU9	12504119		27203113	DAP-seq	3702	Arabidopsis thaliana	GATA1	10	997.0	https://jaspar.elixir.no/matrix/MA2388.1/
+CORE	plants	MA2389.1	MA2389	1	GBF1	Basic leucine zipper factors (bZIP)		P42774	1563344		25215497	PBM	3702	Arabidopsis thaliana	GBF1	7	999.0	https://jaspar.elixir.no/matrix/MA2389.1/
+CORE	plants	MA2390.1	MA2390	1	GLYMA19G26560	Basic leucine zipper factors (bZIP)		I1N7U7	22074922		25215497	PBM	3847	Glycine max	GLYMA19G26560	8	998.0	https://jaspar.elixir.no/matrix/MA2390.1/
+CORE	plants	MA2391.1	MA2391	1	Lg3	Homeo domain factors	TALE-type HD	Q9SYT6	19567707		25215497	PBM	4577	Zea mays	Lg3	7	999.0	https://jaspar.elixir.no/matrix/MA2391.1/
+CORE	plants	MA2392.1	MA2392	1	GRMZM2G135447	Homeo domain factors	TALE-type HD	B4FHU3	19567707		25215497	PBM	4577	Zea mays	GRMZM2G135447	7	999.0	https://jaspar.elixir.no/matrix/MA2392.1/
+CORE	plants	MA2393.1	MA2393	1	PHYPA_008731	Basic helix-loop-helix factors (bHLH)		A0A2K1KF05	27203113		25215497	PBM	3218	Physcomitrium patens	PHYPA_008731	7	998.0	https://jaspar.elixir.no/matrix/MA2393.1/
+CORE	plants	MA2394.1	MA2394	1	PpDof6	Other C4 zinc finger-type factors	DOF	H1ACT2	10758479		25215497	PBM	3218	Physcomitrium patens	PpDof6	4	998.0	https://jaspar.elixir.no/matrix/MA2394.1/
+CORE	plants	MA2395.1	MA2395	1	PHYPA_011264	AP2/EREBP	ERF/DREB	A0A2K1K6H1	18643985		25215497	PBM	3218	Physcomitrium patens	PHYPA_011264	8	1000.0	https://jaspar.elixir.no/matrix/MA2395.1/
+CORE	plants	MA2396.1	MA2396	1	IDD1	C2H2 zinc finger factors	IDD	Q9LVQ7	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	IDD1	12	998.0	https://jaspar.elixir.no/matrix/MA2396.1/
+CORE	plants	MA2397.1	MA2397	1	ILR3	Basic helix-loop-helix factors (bHLH)		Q9FH37	12897250		25215497	PBM	3702	Arabidopsis thaliana	ILR3	6	998.0	https://jaspar.elixir.no/matrix/MA2397.1/
+CORE	plants	MA2398.1	MA2398	1	AS2	Other C4 zinc finger-type factors	LBD	O04479	17913740		27203113	DAP-seq	3702	Arabidopsis thaliana	AS2	18	999.0	https://jaspar.elixir.no/matrix/MA2398.1/
+CORE	plants	MA2399.1	MA2399	1	LjSGA_053525.1	TCP			12000681		25215497	PBM	34305	Lotus japonicus	LjSGA_053525.1	8	999.0	https://jaspar.elixir.no/matrix/MA2399.1/
+CORE	plants	MA2400.1	MA2400	1	LjTCP20	TCP			12000681		25215497	PBM	34305	Lotus japonicus	LjTCP20	8	1000.0	https://jaspar.elixir.no/matrix/MA2400.1/
+CORE	plants	MA2401.1	MA2401	1	Os05g0437700	Basic leucine zipper factors (bZIP)		Q75HX9	27203113		25215497	PBM	4530	Oryza sativa	Os05g0437700	8	999.0	https://jaspar.elixir.no/matrix/MA2401.1/
+CORE	plants	MA2402.1	MA2402	1	OsERF104	AP2/EREBP	ERF/DREB	Q0J525	24477691		25215497	PBM	4530	Oryza sativa	OsERF104	5	999.0	https://jaspar.elixir.no/matrix/MA2402.1/
+CORE	plants	MA2403.1	MA2403	1	DVH24_040989	Tryptophan cluster factors	Trihelix	A0A498ICG5	31044078		25215497	PBM	3750	Malus domestica	DVH24_040989	6	998.0	https://jaspar.elixir.no/matrix/MA2403.1/
+CORE	plants	MA2404.1	MA2404	1	OsTRBF3	Tryptophan cluster factors	MYB-related	Q0JJZ1	18477473		25215497	PBM	4530	Oryza sativa	OsTRBF3	7	998.0	https://jaspar.elixir.no/matrix/MA2404.1/
+CORE	plants	MA2405.1	MA2405	1	OsMSL08	Tryptophan cluster factors	Trihelix	Q6ZHM5	27203113		25215497	PBM	4530	Oryza sativa	OsMSL08	6	998.0	https://jaspar.elixir.no/matrix/MA2405.1/
+CORE	plants	MA2406.1	MA2406	1	PK03576.1	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		31133749	PBM	3483	Cannabis sativa	PK03576.1	7	999.0	https://jaspar.elixir.no/matrix/MA2406.1/
+CORE	plants	MA2407.1	MA2407	1	PK24978.1	Basic leucine zipper factors (bZIP)	Group A		8487298			PBM	3483	Cannabis sativa	PK24978.1	7	998.0	https://jaspar.elixir.no/matrix/MA2407.1/
+CORE	plants	MA2408.1	MA2408	1	BAD1	TCP		B4F7W2	21241251		GSE120304	DAP-seq	4577	Zea mays	BAD1	12	7684.0	https://jaspar.elixir.no/matrix/MA2408.1/
+CORE	plants	MA2409.1	MA2409	1	ZmbZIP25	Basic leucine zipper factors (bZIP)	D		9225852		GSE120304	DAP-seq	4577	Zea mays	ZmbZIP25	10	28430.0	https://jaspar.elixir.no/matrix/MA2409.1/
+CORE	plants	MA2410.1	MA2410	1	ZmbZIP54	Basic leucine zipper factors (bZIP)	S		9225852		GSE120304	DAP-seq	4577	Zea mays	ZmbZIP54	8	8458.0	https://jaspar.elixir.no/matrix/MA2410.1/
+CORE	plants	MA2411.1	MA2411	1	ZmbZIP57	Basic leucine zipper factors (bZIP)	S		9225852		GSE120304	DAP-seq	4577	Zea mays	ZmbZIP57	10	18313.0	https://jaspar.elixir.no/matrix/MA2411.1/
+CORE	plants	MA2412.1	MA2412	1	ZmbZIP72	Basic leucine zipper factors (bZIP)	S		9225852		GSE120304	DAP-seq	4577	Zea mays	ZmbZIP72	10	19175.0	https://jaspar.elixir.no/matrix/MA2412.1/
+CORE	plants	MA2413.1	MA2413	1	ZmbZIP96	Basic leucine zipper factors (bZIP)	D		9225852		GSE120304	DAP-seq	4577	Zea mays	ZmbZIP96	11	1259.0	https://jaspar.elixir.no/matrix/MA2413.1/
+CORE	plants	MA2414.1	MA2414	1	EREB127	AP2/EREBP	ERF/DREB	K7UY40	15319480		GSE120304	DAP-seq	4577	Zea mays	EREB127	8	4895.0	https://jaspar.elixir.no/matrix/MA2414.1/
+CORE	plants	MA2415.1	MA2415	1	EREB138	AP2/EREBP	ERF/DREB	A0A060D2G6	9756931		GSE120304	DAP-seq	4577	Zea mays	EREB138	10	6356.0	https://jaspar.elixir.no/matrix/MA2415.1/
+CORE	plants	MA2416.1	MA2416	1	EREB29	AP2/EREBP	ERF/DREB		9756931		GSE120304	DAP-seq	4577	Zea mays	EREB29	10	23173.0	https://jaspar.elixir.no/matrix/MA2416.1/
+CORE	plants	MA2417.1	MA2417	1	EREB71	AP2/EREBP	ERF/DREB	B4FZ51	9756931		GSE120304	DAP-seq	4577	Zea mays	EREB71	10	3760.0	https://jaspar.elixir.no/matrix/MA2417.1/
+CORE	plants	MA2418.1	MA2418	1	IG1	Other C4 zinc finger-type factors	LBD	Q32SG3	17913740		GSE120304	DAP-seq	4577	Zea mays	IG1	9	8167.0	https://jaspar.elixir.no/matrix/MA2418.1/
+CORE	plants	MA2419.1	MA2419	1	UB3	C3H(C),C2HC zinc-fingers like factors	SBP		16095614		GSE120304	DAP-seq	4577	Zea mays	UB3	10	20130.0	https://jaspar.elixir.no/matrix/MA2419.1/
+CORE	plants	MA2420.1	MA2420	1	SBP6	C3H(C),C2HC zinc-fingers like factors	SBP	Q9SM14	16554053		GSE120304	DAP-seq	4577	Zea mays	SBP6	8	13165.0	https://jaspar.elixir.no/matrix/MA2420.1/
+CORE	plants	MA2421.1	MA2421	1	SBP8	C3H(C),C2HC zinc-fingers like factors	SBP	A0A060CV13	16095614		GSE120304	DAP-seq	4577	Zea mays	SBP8	8	48400.0	https://jaspar.elixir.no/matrix/MA2421.1/
+CORE	plants	MA2422.1	MA2422	1	OsbZIP42	Basic leucine zipper factors (bZIP)	Group A	Q0DH66	27203113		GSE207402	DAP-seq	4530	Oryza sativa	OsbZIP42	10	9701.0	https://jaspar.elixir.no/matrix/MA2422.1/
+CORE	plants	MA2423.1	MA2423	1	OsbZIP69	Basic leucine zipper factors (bZIP)	Group A	C7J6C6	27203113		GSE207402	DAP-seq	4530	Oryza sativa	OsbZIP69	12	845.0	https://jaspar.elixir.no/matrix/MA2423.1/
+CORE	plants	MA2424.1	MA2424	1	OsbZIP77	Basic leucine zipper factors (bZIP)	Group A	C7J717	27203113		GSE207402	DAP-seq	4530	Oryza sativa	OsbZIP77	12	1297.0	https://jaspar.elixir.no/matrix/MA2424.1/
+CORE	plants	MA2425.1	MA2425	1	SPL11A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL11A	12	124065.0	https://jaspar.elixir.no/matrix/MA2425.1/
+CORE	plants	MA2426.1	MA2426	1	SPL11B	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL11B	15	85531.0	https://jaspar.elixir.no/matrix/MA2426.1/
+CORE	plants	MA2427.1	MA2427	1	SPL12B	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL12B	14	96506.0	https://jaspar.elixir.no/matrix/MA2427.1/
+CORE	plants	MA2428.1	MA2428	1	SPL13B	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL13B	13	96129.0	https://jaspar.elixir.no/matrix/MA2428.1/
+CORE	plants	MA2429.1	MA2429	1	SPL13D	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL13D	15	71960.0	https://jaspar.elixir.no/matrix/MA2429.1/
+CORE	plants	MA2430.1	MA2430	1	SPL14B	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL14B	13	119286.0	https://jaspar.elixir.no/matrix/MA2430.1/
+CORE	plants	MA2431.1	MA2431	1	SPL15A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL15A	14	81996.0	https://jaspar.elixir.no/matrix/MA2431.1/
+CORE	plants	MA2433.1	MA2433	1	SPL15D	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL15D	10	138842.0	https://jaspar.elixir.no/matrix/MA2433.1/
+CORE	plants	MA2434.1	MA2434	1	SPL16A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL16A	11	90894.0	https://jaspar.elixir.no/matrix/MA2434.1/
+CORE	plants	MA2435.1	MA2435	1	SPL16D	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL16D	13	111941.0	https://jaspar.elixir.no/matrix/MA2435.1/
+CORE	plants	MA2436.1	MA2436	1	SPL18A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL18A	14	95076.0	https://jaspar.elixir.no/matrix/MA2436.1/
+CORE	plants	MA2437.1	MA2437	1	SPL19B	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL19B	13	66973.0	https://jaspar.elixir.no/matrix/MA2437.1/
+CORE	plants	MA2438.1	MA2438	1	SPL1D	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL1D	14	122025.0	https://jaspar.elixir.no/matrix/MA2438.1/
+CORE	plants	MA2439.1	MA2439	1	SPL2A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL2A	13	85345.0	https://jaspar.elixir.no/matrix/MA2439.1/
+CORE	plants	MA2440.1	MA2440	1	SPL2B	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL2B	13	123167.0	https://jaspar.elixir.no/matrix/MA2440.1/
+CORE	plants	MA2441.1	MA2441	1	SPL3A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL3A	12	126299.0	https://jaspar.elixir.no/matrix/MA2441.1/
+CORE	plants	MA2442.1	MA2442	1	SPL3B	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL3B	14	89497.0	https://jaspar.elixir.no/matrix/MA2442.1/
+CORE	plants	MA2443.1	MA2443	1	SPL3D	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL3D	13	106096.0	https://jaspar.elixir.no/matrix/MA2443.1/
+CORE	plants	MA2444.1	MA2444	1	SPL4A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL4A	13	110981.0	https://jaspar.elixir.no/matrix/MA2444.1/
+CORE	plants	MA2445.1	MA2445	1	SPL4D	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL4D	12	128217.0	https://jaspar.elixir.no/matrix/MA2445.1/
+CORE	plants	MA2446.1	MA2446	1	SPL5A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL5A	13	105380.0	https://jaspar.elixir.no/matrix/MA2446.1/
+CORE	plants	MA2448.1	MA2448	1	SPL5D	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL5D	14	80534.0	https://jaspar.elixir.no/matrix/MA2448.1/
+CORE	plants	MA2449.1	MA2449	1	SPL6A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL6A	11	113171.0	https://jaspar.elixir.no/matrix/MA2449.1/
+CORE	plants	MA2450.1	MA2450	1	SPL7A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL7A	11	74179.0	https://jaspar.elixir.no/matrix/MA2450.1/
+CORE	plants	MA2451.1	MA2451	1	SPL7B	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL7B	15	82322.0	https://jaspar.elixir.no/matrix/MA2451.1/
+CORE	plants	MA2452.1	MA2452	1	SPL8A	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL8A	9	19743.0	https://jaspar.elixir.no/matrix/MA2452.1/
+CORE	plants	MA2453.1	MA2453	1	SPL8B	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL8B	9	18271.0	https://jaspar.elixir.no/matrix/MA2453.1/
+CORE	plants	MA2454.1	MA2454	1	SPL8D1	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL8D1	10	46400.0	https://jaspar.elixir.no/matrix/MA2454.1/
+CORE	plants	MA2455.1	MA2455	1	SPL9D	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		GSE188699	DAP-seq	4565	Triticum aestivum	SPL9D	14	94355.0	https://jaspar.elixir.no/matrix/MA2455.1/
+CORE	plants	MA2005.2	MA2005	2	NAC016	GCM domain factors	NAC	A4FVP6	24914054		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC016	15	1000.0	https://jaspar.elixir.no/matrix/MA2005.2/
+CORE	plants	MA1376.2	MA1376	2	DEAR3	AP2/EREBP	ERF/DREB	O22174	15319480	also known as ERF008	24477691	PBM	3702	Arabidopsis thaliana	DEAR3	7	1000.0	https://jaspar.elixir.no/matrix/MA1376.2/
+CORE	plants	MA1751.2	MA1751	2	EIL3	EIL		O23116	28119721		27203113	DAP-seq	3702	Arabidopsis thaliana	EIL3	8	999.0	https://jaspar.elixir.no/matrix/MA1751.2/
+CORE	plants	MA0571.2	MA0571	2	ANT	AP2/EREBP	AP2	Q38914	11058102			SELEX	3702	Arabidopsis thaliana	ANT	16	34.0	https://jaspar.elixir.no/matrix/MA0571.2/
+CORE	plants	MA1377.2	MA1377	2	PLT1	AP2/EREBP	AP2	Q5YGP8	11058102		27203113	DAP-seq	3702	Arabidopsis thaliana	PLT1	16	195.0	https://jaspar.elixir.no/matrix/MA1377.2/
+CORE	plants	MA0971.2	MA0971	2	DREB1A	AP2/EREBP	ERF/DREB	Q9M0L0	9952441		25215497	PBM	3702	Arabidopsis thaliana	DREB1A	8	1000.0	https://jaspar.elixir.no/matrix/MA0971.2/
+CORE	plants	MA0976.3	MA0976	3	CRF4	AP2/EREBP	ERF/DREB	Q9SUE3	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	CRF4	10	1900.0	https://jaspar.elixir.no/matrix/MA0976.3/
+CORE	plants	MA0980.3	MA0980	3	RAP2-10	AP2/EREBP	ERF/DREB	Q9SW63	24477691	Also known as ERF009	27203113	DAP-seq	3702	Arabidopsis thaliana	RAP2-10	7	2568.0	https://jaspar.elixir.no/matrix/MA0980.3/
+CORE	plants	MA0992.3	MA0992	3	ERF4	AP2/EREBP	ERF/DREB	O80340	9756931	Also known as ERF078, RAP2-5	27203113	DAP-seq	3702	Arabidopsis thaliana	ERF4	9	1023.0	https://jaspar.elixir.no/matrix/MA0992.3/
+CORE	plants	MA0993.2	MA0993	2	ERF7	AP2/EREBP	ERF/DREB	Q9LDE4	9756931	Also known as ERF083	25215497	PBM	3702	Arabidopsis thaliana	ERF7	4	1000.0	https://jaspar.elixir.no/matrix/MA0993.2/
+CORE	plants	MA0994.3	MA0994	3	ERF8	AP2/EREBP	ERF/DREB	Q9MAI5	9756931		ReMap		3702	Arabidopsis thaliana	ERF8	11	743.0	https://jaspar.elixir.no/matrix/MA0994.3/
+CORE	plants	MA0995.3	MA0995	3	ERF039	AP2/EREBP	ERF/DREB	Q9SUK8	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF039	7	1644.0	https://jaspar.elixir.no/matrix/MA0995.3/
+CORE	plants	MA0997.2	MA0997	2	ERF069	AP2/EREBP	ERF/DREB	Q8W4I5	9756931		25215497	PBM	3702	Arabidopsis thaliana	ERF069	4	1000.0	https://jaspar.elixir.no/matrix/MA0997.2/
+CORE	plants	MA0998.2	MA0998	2	ERF096	AP2/EREBP	ERF/DREB	Q9LSX0	9756931		25215497	PBM	3702	Arabidopsis thaliana	ERF096	6	999.0	https://jaspar.elixir.no/matrix/MA0998.2/
+CORE	plants	MA1000.3	MA1000	3	ERF105	AP2/EREBP	ERF/DREB	Q8VY90	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF105	10	586.0	https://jaspar.elixir.no/matrix/MA1000.3/
+CORE	plants	MA1001.4	MA1001	4	ERF076	AP2/EREBP	ERF/DREB	Q9C5I3	9756931	also know as ERF11 or ERF-11	ReMap		3702	Arabidopsis thaliana	ERF076	10	1373.0	https://jaspar.elixir.no/matrix/MA1001.4/
+CORE	plants	MA1004.2	MA1004	2	ERF13	AP2/EREBP	ERF/DREB	Q8L9K1	9756931		25215497	PBM	3702	Arabidopsis thaliana	ERF13	7	1000.0	https://jaspar.elixir.no/matrix/MA1004.2/
+CORE	plants	MA1005.3	MA1005	3	ERF082	AP2/EREBP	ERF/DREB	O80339	9756931	also know as ERF3	27203113	DAP-seq	3702	Arabidopsis thaliana	ERF082	9	1883.0	https://jaspar.elixir.no/matrix/MA1005.3/
+CORE	plants	MA1008.2	MA1008	2	PHYPADRAFT_182268	AP2/EREBP	ERF/DREB	A9S898	15319480		25215497	PBM	3218	Physcomitrium patens	PHYPADRAFT_182268	7	1000.0	https://jaspar.elixir.no/matrix/MA1008.2/
+CORE	plants	MA1010.2	MA1010	2	PHYPADRAFT_64121	AP2/EREBP	ERF/DREB	A9RC32	15319480		25215497	PBM	3218	Physcomitrium patens	PHYPADRAFT_64121	8	1000.0	https://jaspar.elixir.no/matrix/MA1010.2/
+CORE	plants	MA1032.2	MA1032	2	DREB1G	AP2/EREBP	ERF/DREB	Q6EP77	15319480		25215497	PBM	39947	Oryza sativa Japonica Group	DREB1G	8	999.0	https://jaspar.elixir.no/matrix/MA1032.2/
+CORE	plants	MA1049.2	MA1049	2	ERF094	AP2/EREBP	ERF/DREB	Q9LND1	15319480		25215497	PBM	3702	Arabidopsis thaliana	ERF094	7	999.0	https://jaspar.elixir.no/matrix/MA1049.2/
+CORE	plants	MA1218.2	MA1218	2	DREB1D	AP2/EREBP	ERF/DREB	Q9FJ93	9952441		27203113	DAP-seq	3702	Arabidopsis thaliana	DREB1D	8	597.0	https://jaspar.elixir.no/matrix/MA1218.2/
+CORE	plants	MA1219.3	MA1219	3	ERF011	AP2/EREBP	ERF/DREB	Q9SNE1	15319480::9952441		ReMap		3702	Arabidopsis thaliana	ERF011	7	2446.0	https://jaspar.elixir.no/matrix/MA1219.3/
+CORE	plants	MA1220.2	MA1220	2	TINY	AP2/EREBP	ERF/DREB	Q39127	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	TINY	9	596.0	https://jaspar.elixir.no/matrix/MA1220.2/
+CORE	plants	MA1223.2	MA1223	2	ERF035	AP2/EREBP	ERF/DREB	Q9M210	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF035	9	585.0	https://jaspar.elixir.no/matrix/MA1223.2/
+CORE	plants	MA1226.2	MA1226	2	DREB2G	AP2/EREBP	ERF/DREB	P61827	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	DREB2G	14	587.0	https://jaspar.elixir.no/matrix/MA1226.2/
+CORE	plants	MA1227.3	MA1227	3	ERF027	AP2/EREBP	ERF/DREB	Q38Q39	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF027	7	8165.0	https://jaspar.elixir.no/matrix/MA1227.3/
+CORE	plants	MA1228.2	MA1228	2	ERF091	AP2/EREBP	ERF/DREB	Q8LBQ7	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF091	13	537.0	https://jaspar.elixir.no/matrix/MA1228.2/
+CORE	plants	MA1229.2	MA1229	2	ERF034	AP2/EREBP	ERF/DREB	Q8LBQ7	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF034	9	560.0	https://jaspar.elixir.no/matrix/MA1229.2/
+CORE	plants	MA1230.2	MA1230	2	ERF037	AP2/EREBP	ERF/DREB	O80654	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF037	9	598.0	https://jaspar.elixir.no/matrix/MA1230.2/
+CORE	plants	MA1231.3	MA1231	3	ERF15	AP2/EREBP	ERF/DREB	Q8VYM0	9756931		ReMap		3702	Arabidopsis thaliana	ERF15	8	2133.0	https://jaspar.elixir.no/matrix/MA1231.3/
+CORE	plants	MA1232.2	MA1232	2	ERF054	AP2/EREBP	ERF/DREB	Q9M0J3	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF054	8	567.0	https://jaspar.elixir.no/matrix/MA1232.2/
+CORE	plants	MA1233.3	MA1233	3	ERF021	AP2/EREBP	ERF/DREB	Q9C9I2	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF021	8	3159.0	https://jaspar.elixir.no/matrix/MA1233.3/
+CORE	plants	MA1234.2	MA1234	2	ERF017	AP2/EREBP	ERF/DREB	Q84QC2	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF017	9	599.0	https://jaspar.elixir.no/matrix/MA1234.2/
+CORE	plants	MA1238.3	MA1238	3	ERF038	AP2/EREBP	ERF/DREB	Q9ZQP3	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF038	8	1910.0	https://jaspar.elixir.no/matrix/MA1238.3/
+CORE	plants	MA1239.2	MA1239	2	ERF104	AP2/EREBP	ERF/DREB	Q9FKG1	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF104	16	557.0	https://jaspar.elixir.no/matrix/MA1239.2/
+CORE	plants	MA1240.2	MA1240	2	ERF077	AP2/EREBP	ERF/DREB	Q9ZWA2	9756931	Also known as ERF10	27203113	DAP-seq	3702	Arabidopsis thaliana	ERF077	10	571.0	https://jaspar.elixir.no/matrix/MA1240.2/
+CORE	plants	MA1241.2	MA1241	2	ERF043	AP2/EREBP	ERF/DREB	Q9M080	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF043	9	591.0	https://jaspar.elixir.no/matrix/MA1241.2/
+CORE	plants	MA1243.2	MA1243	2	DREB2E	AP2/EREBP	ERF/DREB	O80917	9952441	Also known as DREB19 or ERF046	27203113	DAP-seq	3702	Arabidopsis thaliana	DREB2E	10	597.0	https://jaspar.elixir.no/matrix/MA1243.2/
+CORE	plants	MA1244.2	MA1244	2	ABR1	AP2/EREBP	ERF/DREB	Q9FGF8	9756931	Also known as ERF111	27203113	DAP-seq	3702	Arabidopsis thaliana	ABR1	12	600.0	https://jaspar.elixir.no/matrix/MA1244.2/
+CORE	plants	MA1245.3	MA1245	3	ERF112	AP2/EREBP	ERF/DREB	P93007	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF112	9	2495.0	https://jaspar.elixir.no/matrix/MA1245.3/
+CORE	plants	MA1246.2	MA1246	2	LEP	AP2/EREBP	ERF/DREB	Q9M644	9756931	Also known as ERF085	27203113	DAP-seq	3702	Arabidopsis thaliana	LEP	10	490.0	https://jaspar.elixir.no/matrix/MA1246.2/
+CORE	plants	MA1247.2	MA1247	2	ERF087	AP2/EREBP	ERF/DREB	Q9FZ90	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF087	10	595.0	https://jaspar.elixir.no/matrix/MA1247.2/
+CORE	plants	MA1248.2	MA1248	2	ERF012	AP2/EREBP	ERF/DREB	Q9SFE4	9952441	Also known as DREB26	27203113	DAP-seq	3702	Arabidopsis thaliana	ERF012	8	568.0	https://jaspar.elixir.no/matrix/MA1248.2/
+CORE	plants	MA1250.2	MA1250	2	DREB2D	AP2/EREBP	ERF/DREB	Q9LQZ2	15319480	Also known as ERF049	27203113	DAP-seq	3702	Arabidopsis thaliana	DREB2D	14	557.0	https://jaspar.elixir.no/matrix/MA1250.2/
+CORE	plants	MA1251.2	MA1251	2	RAP2-9	AP2/EREBP	ERF/DREB	Q8W3M3	9952441	Also known as ERF007	27203113	DAP-seq	3702	Arabidopsis thaliana	RAP2-9	9	593.0	https://jaspar.elixir.no/matrix/MA1251.2/
+CORE	plants	MA1252.2	MA1252	2	ERF086	AP2/EREBP	ERF/DREB	Q6J9Q2	9756931	Also known as PUCHI	27203113	DAP-seq	3702	Arabidopsis thaliana	ERF086	10	478.0	https://jaspar.elixir.no/matrix/MA1252.2/
+CORE	plants	MA1253.2	MA1253	2	ERF036	AP2/EREBP	ERF/DREB	Q9LU18	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF036	8	561.0	https://jaspar.elixir.no/matrix/MA1253.2/
+CORE	plants	MA1256.2	MA1256	2	RAP2-12	AP2/EREBP	ERF/DREB	Q9SSA8	9756931	Also known as ERF074	27203113	DAP-seq	3702	Arabidopsis thaliana	RAP2-12	11	597.0	https://jaspar.elixir.no/matrix/MA1256.2/
+CORE	plants	MA1257.2	MA1257	2	ERF9	AP2/EREBP	ERF/DREB	Q9FE67	9756931	Also known as ERF080	27203113	DAP-seq	3702	Arabidopsis thaliana	ERF9	19	555.0	https://jaspar.elixir.no/matrix/MA1257.2/
+CORE	plants	MA1258.2	MA1258	2	DREB2A	AP2/EREBP	ERF/DREB	O82132	9952441	Also known as ERF045	27203113	DAP-seq	3702	Arabidopsis thaliana	DREB2A	9	581.0	https://jaspar.elixir.no/matrix/MA1258.2/
+CORE	plants	MA1259.2	MA1259	2	ERF023	AP2/EREBP	ERF/DREB	Q1ECI2	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF023	9	572.0	https://jaspar.elixir.no/matrix/MA1259.2/
+CORE	plants	MA1260.2	MA1260	2	ERF013	AP2/EREBP	ERF/DREB	Q9CAP4	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF013	9	541.0	https://jaspar.elixir.no/matrix/MA1260.2/
+CORE	plants	MA1261.2	MA1261	2	ERF122	AP2/EREBP	ERF/DREB	Q38Q40	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF122	10	138.0	https://jaspar.elixir.no/matrix/MA1261.2/
+CORE	plants	MA1262.2	MA1262	2	ERF2	AP2/EREBP	ERF/DREB	O80338	9756931	Also known as ERF101	27203113	DAP-seq	3702	Arabidopsis thaliana	ERF2	13	595.0	https://jaspar.elixir.no/matrix/MA1262.2/
+CORE	plants	MA1263.2	MA1263	2	ERF055	AP2/EREBP	ERF/DREB	Q9SKW5	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF055	9	598.0	https://jaspar.elixir.no/matrix/MA1263.2/
+CORE	plants	MA1264.2	MA1264	2	ERF095	AP2/EREBP	ERF/DREB	Q9LTC6	9756931	Also known as ESE1	27203113	DAP-seq	3702	Arabidopsis thaliana	ERF095	13	591.0	https://jaspar.elixir.no/matrix/MA1264.2/
+CORE	plants	MA1265.3	MA1265	3	ERF015	AP2/EREBP	ERF/DREB	Q6NLD5	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF015	8	1218.0	https://jaspar.elixir.no/matrix/MA1265.3/
+CORE	plants	MA1266.2	MA1266	2	RAP2-11	AP2/EREBP	ERF/DREB	Q6J9S1	9756931	Also known as ERF002	27203113	DAP-seq	3702	Arabidopsis thaliana	RAP2-11	11	588.0	https://jaspar.elixir.no/matrix/MA1266.2/
+CORE	plants	MA1424.2	MA1424	2	ERF019	AP2/EREBP	ERF/DREB	O80542	31133749		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF019	9	998.0	https://jaspar.elixir.no/matrix/MA1424.2/
+CORE	plants	MA1669.2	MA1669	2	DREB1B	AP2/EREBP	ERF/DREB	P93835	19761621	Also known as CBF2, ERF030	27203113	DAP-seq	3702	Arabidopsis thaliana	DREB1B	8	2736.0	https://jaspar.elixir.no/matrix/MA1669.2/
+CORE	plants	MA1670.2	MA1670	2	DREB1C	AP2/EREBP	ERF/DREB	Q9SYS6	25215497	Also known as CBF1, ERF030	27203113	DAP-seq	3702	Arabidopsis thaliana	DREB1C	8	8452.0	https://jaspar.elixir.no/matrix/MA1670.2/
+CORE	plants	MA1671.2	MA1671	2	ERF118	AP2/EREBP	ERF/DREB	Q9CA27	25220462		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF118	8	3399.0	https://jaspar.elixir.no/matrix/MA1671.2/
+CORE	plants	MA1679.2	MA1679	2	RAP2-1	AP2/EREBP	ERF/DREB	Q8LC30	20230648	Also known as ERF006	27203113	DAP-seq	3702	Arabidopsis thaliana	RAP2-1	8	899.0	https://jaspar.elixir.no/matrix/MA1679.2/
+CORE	plants	MA1748.2	MA1748	2	DREB1F	AP2/EREBP	ERF/DREB	Q9LN86	18643985	Also known as DDF2, ERF033	26103993	PBM	3702	Arabidopsis thaliana	DREB1F	6	1000.0	https://jaspar.elixir.no/matrix/MA1748.2/
+CORE	plants	MA1752.2	MA1752	2	ERF025	AP2/EREBP	ERF/DREB	Q9FJ90	15319480		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF025	8	1001.0	https://jaspar.elixir.no/matrix/MA1752.2/
+CORE	plants	MA1753.2	MA1753	2	ERF057	AP2/EREBP	ERF/DREB	Q9FJQ2	9756931		27203113	DAP-seq	3702	Arabidopsis thaliana	ERF057	14	1001.0	https://jaspar.elixir.no/matrix/MA1753.2/
+CORE	plants	MA1754.2	MA1754	2	ERF073	AP2/EREBP	ERF/DREB	Q8H0T5	9756931	Also known as HRE1	27203113	DAP-seq	3702	Arabidopsis thaliana	ERF073	11	999.0	https://jaspar.elixir.no/matrix/MA1754.2/
+CORE	plants	MA1795.2	MA1795	2	RAP2-4	AP2/EREBP	ERF/DREB	Q8H1E4	15319480	Also known as ERF059	25215497	PBM	3702	Arabidopsis thaliana	RAP2-4	8	1001.0	https://jaspar.elixir.no/matrix/MA1795.2/
+CORE	plants	MA1804.2	MA1804	2	WIN1	AP2/EREBP	ERF/DREB	Q9XI33	9756931	Also known as SHN1, ERF001	25215497	PBM	3702	Arabidopsis thaliana	WIN1	6	1000.0	https://jaspar.elixir.no/matrix/MA1804.2/
+CORE	plants	MA1817.2	MA1817	2	Zm00001d020267	AP2/EREBP	ERF/DREB	A0A060D1F1	26303437	Also known as EREB109	33037196	ChIP-seq	4577	Zea mays	Zm00001d020267	10	14801.0	https://jaspar.elixir.no/matrix/MA1817.2/
+CORE	plants	MA1819.2	MA1819	2	Zm00001d005892	AP2/EREBP	ERF/DREB	A0A1D6ERG6	24477691		33037196	ChIP-seq	4577	Zea mays	Zm00001d005892	8	27373.0	https://jaspar.elixir.no/matrix/MA1819.2/
+CORE	plants	MA1820.2	MA1820	2	Zm00001d024324	AP2/EREBP	ERF/DREB	K7TL41	24477691	Also known as EREB54	33037196	ChIP-seq	4577	Zea mays	Zm00001d024324	9	22719.0	https://jaspar.elixir.no/matrix/MA1820.2/
+CORE	plants	MA1821.2	MA1821	2	Zm00001d020595	AP2/EREBP	ERF/DREB	A0A1D6I4Y7	24477691		33037196	ChIP-seq	4577	Zea mays	Zm00001d020595	10	7064.0	https://jaspar.elixir.no/matrix/MA1821.2/
+CORE	plants	MA1831.2	MA1831	2	Zm00001d031796	AP2/EREBP	ERF/DREB	A0A060D609	24477691	Also known as EREB172	33037196	ChIP-seq	4577	Zea mays	Zm00001d031796	10	13821.0	https://jaspar.elixir.no/matrix/MA1831.2/
+CORE	plants	MA1832.2	MA1832	2	Zm00001d002364	AP2/EREBP	ERF/DREB	C4J4G2	9159183	Also known as EREB97	33037196	ChIP-seq	4577	Zea mays	Zm00001d002364	10	19090.0	https://jaspar.elixir.no/matrix/MA1832.2/
+CORE	plants	MA1833.2	MA1833	2	Zm00001d049364	AP2/EREBP	ERF/DREB	B6TYT8	9159183	Also known as EREB209	33037196	ChIP-seq	4577	Zea mays	Zm00001d049364	11	18606.0	https://jaspar.elixir.no/matrix/MA1833.2/
+CORE	plants	MA2011.2	MA2011	2	ERF010	AP2/EREBP	ERF/DREB	Q9FH94	15319480		ReMap		3702	Arabidopsis thaliana	ERF010	8	999.0	https://jaspar.elixir.no/matrix/MA2011.2/
+CORE	plants	MA2013.2	MA2013	2	ERF115	AP2/EREBP	ERF/DREB	Q9LY29	9756931		ReMap		3702	Arabidopsis thaliana	ERF115	11	905.0	https://jaspar.elixir.no/matrix/MA2013.2/
+CORE	plants	MA0564.2	MA0564	2	ABI3	B3	LAV	Q01593	30183137			PBM	3702	Arabidopsis thaliana	ABI3	6	100.0	https://jaspar.elixir.no/matrix/MA0564.2/
+CORE	plants	MA0565.3	MA0565	3	FUS3	B3	LAV	Q9LW31	23314941		27203113	DAP-seq	3702	Arabidopsis thaliana	FUS3	7	1146.0	https://jaspar.elixir.no/matrix/MA0565.3/
+CORE	plants	MA0581.2	MA0581	2	LEC2	B3	LAV	Q1PFR7	16492731			SELEX	3702	Arabidopsis thaliana	LEC2	6	487.0	https://jaspar.elixir.no/matrix/MA0581.2/
+CORE	plants	MA1810.2	MA1810	2	GLYMA-08G357600	B3	LAV	I1KZD3	29660015		GSE101649	ChIP-seq	3847	Glycine max	GLYMA-08G357600	9	189.0	https://jaspar.elixir.no/matrix/MA1810.2/
+CORE	plants	MA0942.2	MA0942	2	ARF1	B3	ARF	Q8L7G0	9188533		24485461	PBM	3702	Arabidopsis thaliana	ARF1	7	1001.0	https://jaspar.elixir.no/matrix/MA0942.2/
+CORE	plants	MA0943.2	MA0943	2	ARF5	B3	ARF	P93024	25002510	Also known as MP	24485461	PBM	3702	Arabidopsis thaliana	ARF5	7	999.0	https://jaspar.elixir.no/matrix/MA0943.2/
+CORE	plants	MA0944.2	MA0944	2	ARF8	B3	ARF	Q9FGV1	24485461	Also known as FWF	25215497	PBM	3702	Arabidopsis thaliana	ARF8	6	1000.0	https://jaspar.elixir.no/matrix/MA0944.2/
+CORE	plants	MA1206.2	MA1206	2	ARF2	B3	ARF	Q94JM3	25002510	Also known as MNT	27203113	DAP-seq	3702	Arabidopsis thaliana	ARF2	6	599.0	https://jaspar.elixir.no/matrix/MA1206.2/
+CORE	plants	MA1685.2	MA1685	2	ARF10	B3	ARF	D9HNT7	24485461		30375394	DAP-seq	4577	Zea mays	ARF10	11	19758.0	https://jaspar.elixir.no/matrix/MA1685.2/
+CORE	plants	MA1688.2	MA1688	2	ARF16	B3	ARF	K7URZ7	24485461		30375394	DAP-seq	4577	Zea mays	ARF16	10	7832.0	https://jaspar.elixir.no/matrix/MA1688.2/
+CORE	plants	MA1689.2	MA1689	2	ARF18	B3	ARF	A0A060CYJ7	24485461		30375394	DAP-seq	4577	Zea mays	ARF18	8	2797.0	https://jaspar.elixir.no/matrix/MA1689.2/
+CORE	plants	MA1690.2	MA1690	2	ARF25	B3	ARF	C0PH36	24485461		30375394	DAP-seq	4577	Zea mays	ARF25	12	19440.0	https://jaspar.elixir.no/matrix/MA1690.2/
+CORE	plants	MA1691.2	MA1691	2	ARF27	B3	ARF	D9HNV4	24485461		30375394	DAP-seq	4577	Zea mays	ARF27	8	6830.0	https://jaspar.elixir.no/matrix/MA1691.2/
+CORE	plants	MA1692.2	MA1692	2	ARF29	B3	ARF	D9HNV6	24485461		30375394	DAP-seq	4577	Zea mays	ARF29	8	5241.0	https://jaspar.elixir.no/matrix/MA1692.2/
+CORE	plants	MA1693.2	MA1693	2	ARF34	B3	ARF	A0A060D7X7	24485461		30375394	DAP-seq	4577	Zea mays	ARF34	8	14250.0	https://jaspar.elixir.no/matrix/MA1693.2/
+CORE	plants	MA1694.2	MA1694	2	ARF35	B3	ARF		24485461		30375394	DAP-seq	4577	Zea mays	ARF35	9	5022.0	https://jaspar.elixir.no/matrix/MA1694.2/
+CORE	plants	MA1695.2	MA1695	2	ARF36	B3	ARF		24485461		30375394	DAP-seq	4577	Zea mays	ARF36	12	11250.0	https://jaspar.elixir.no/matrix/MA1695.2/
+CORE	plants	MA1696.2	MA1696	2	ARF39	B3	ARF		24485461		30375394	DAP-seq	4577	Zea mays	ARF39	11	4068.0	https://jaspar.elixir.no/matrix/MA1696.2/
+CORE	plants	MA1697.2	MA1697	2	ARF4	B3	ARF	D9HNT1	24485461		30375394	DAP-seq	4577	Zea mays	ARF4	8	6666.0	https://jaspar.elixir.no/matrix/MA1697.2/
+CORE	plants	MA1698.2	MA1698	2	ARF7	B3	ARF	D9HNT4	24485461		30375394	DAP-seq	4577	Zea mays	ARF7	9	4065.0	https://jaspar.elixir.no/matrix/MA1698.2/
+CORE	plants	MA0582.2	MA0582	2	RAV1	B3	RAV	Q9ZWM9	9862967	TF has several motif variants.		SELEX	3702	Arabidopsis thaliana	RAV1	6	57.0	https://jaspar.elixir.no/matrix/MA0582.2/
+CORE	plants	MA0552.2	MA0552	2	PIF1	Basic helix-loop-helix factors (bHLH)	bHLH	Q8GZM7	15448264			ChIP-chip	3702	Arabidopsis thaliana	PIF1	6	114.0	https://jaspar.elixir.no/matrix/MA0552.2/
+CORE	plants	MA0560.2	MA0560	2	PIF3	Basic helix-loop-helix factors (bHLH)	bHLH	O80536	10797009			ChIP-seq	3702	Arabidopsis thaliana	PIF3	7	527.0	https://jaspar.elixir.no/matrix/MA0560.2/
+CORE	plants	MA0568.2	MA0568	2	MYC3	Basic helix-loop-helix factors (bHLH)	bHLH	Q9FIP9	21335373			PBM	3702	Arabidopsis thaliana	MYC3	6	99.0	https://jaspar.elixir.no/matrix/MA0568.2/
+CORE	plants	MA0569.2	MA0569	2	MYC4	Basic helix-loop-helix factors (bHLH)	bHLH	O49687	21335373			PBM	3702	Arabidopsis thaliana	MYC4	7	100.0	https://jaspar.elixir.no/matrix/MA0569.2/
+CORE	plants	MA0956.2	MA0956	2	BEE2	Basic helix-loop-helix factors (bHLH)	bHLH	Q93VJ4	12897250		25215497	PBM	3702	Arabidopsis thaliana	BEE2	6	1000.0	https://jaspar.elixir.no/matrix/MA0956.2/
+CORE	plants	MA0961.2	MA0961	2	bHLH112	Basic helix-loop-helix factors (bHLH)	bHLH	Q94JL3	21335373		25215497	PBM	39947	Oryza sativa Japonica Group	bHLH112	7	1000.0	https://jaspar.elixir.no/matrix/MA0961.2/
+CORE	plants	MA0962.2	MA0962	2	bHLH34	Basic helix-loop-helix factors (bHLH)	bHLH	Q9LTC7	21335373		25215497	PBM	3702	Arabidopsis thaliana	bHLH34	7	1000.0	https://jaspar.elixir.no/matrix/MA0962.2/
+CORE	plants	MA0964.3	MA0964	3	BIM1	Basic helix-loop-helix factors (bHLH)	bHLH	Q9LEZ3	15680330		ReMap		3702	Arabidopsis thaliana	BIM1	8	1388.0	https://jaspar.elixir.no/matrix/MA0964.3/
+CORE	plants	MA0965.3	MA0965	3	BIM2	Basic helix-loop-helix factors (bHLH)	bHLH	Q9CAA4	15680330		ReMap		3702	Arabidopsis thaliana	BIM2	6	10378.0	https://jaspar.elixir.no/matrix/MA0965.3/
+CORE	plants	MA0966.2	MA0966	2	BIM3	Basic helix-loop-helix factors (bHLH)	bHLH	Q9FMB6	15680330		25215497	PBM	3702	Arabidopsis thaliana	BIM3	6	999.0	https://jaspar.elixir.no/matrix/MA0966.2/
+CORE	plants	MA1025.2	MA1025	2	HBI1	Basic helix-loop-helix factors (bHLH)	bHLH	Q9ZPW3	24550223		25215497	PBM	3702	Arabidopsis thaliana	HBI1	7	1000.0	https://jaspar.elixir.no/matrix/MA1025.2/
+CORE	plants	MA1061.2	MA1061	2	SPT	Basic helix-loop-helix factors (bHLH)	bHLH	Q9FUA4	21335373		25215497	PBM	3702	Arabidopsis thaliana	SPT	7	999.0	https://jaspar.elixir.no/matrix/MA1061.2/
+CORE	plants	MA1074.2	MA1074	2	UNE10	Basic helix-loop-helix factors (bHLH)	bHLH	Q8GZ38	21335373		25215497	PBM	3702	Arabidopsis thaliana	UNE10	7	999.0	https://jaspar.elixir.no/matrix/MA1074.2/
+CORE	plants	MA1357.2	MA1357	2	bHLH80	Basic helix-loop-helix factors (bHLH)	bHLH	Q9C8P8	21335373		27203113	DAP-seq	3702	Arabidopsis thaliana	bHLH80	9	595.0	https://jaspar.elixir.no/matrix/MA1357.2/
+CORE	plants	MA1358.2	MA1358	2	bHLH130	Basic helix-loop-helix factors (bHLH)	bHLH	Q66GR3	21335373		27203113	DAP-seq	3702	Arabidopsis thaliana	bHLH130	8	185.0	https://jaspar.elixir.no/matrix/MA1358.2/
+CORE	plants	MA1359.3	MA1359	3	BPE	Basic helix-loop-helix factors (bHLH)	bHLH	Q0JXE7	21335373		ReMap		3702	Arabidopsis thaliana	BPE	6	396.0	https://jaspar.elixir.no/matrix/MA1359.3/
+CORE	plants	MA1360.3	MA1360	3	bHLH74	Basic helix-loop-helix factors (bHLH)	bHLH	Q6NKN9	21335373		ReMap		3702	Arabidopsis thaliana	bHLH74	6	439.0	https://jaspar.elixir.no/matrix/MA1360.3/
+CORE	plants	MA1361.2	MA1361	2	bHLH18	Basic helix-loop-helix factors (bHLH)	bHLH	Q1PF17	21335373		27203113	DAP-seq	3702	Arabidopsis thaliana	bHLH18	15	201.0	https://jaspar.elixir.no/matrix/MA1361.2/
+CORE	plants	MA1362.2	MA1362	2	bHLH77	Basic helix-loop-helix factors (bHLH)	bHLH	Q9LK48	21335373		27203113	DAP-seq	3702	Arabidopsis thaliana	bHLH77	12	75.0	https://jaspar.elixir.no/matrix/MA1362.2/
+CORE	plants	MA1364.2	MA1364	2	BHLH72	Basic helix-loop-helix factors (bHLH)	bHLH	Q570R7	15448264		27203113	DAP-seq	3702	Arabidopsis thaliana	BHLH72	9	112.0	https://jaspar.elixir.no/matrix/MA1364.2/
+CORE	plants	MA1411.2	MA1411	2	TSAR1	Basic helix-loop-helix factors (bHLH)	bHLH		15448264		26589673	PBM	3880	Medicago truncatula	TSAR1	8	100000.0	https://jaspar.elixir.no/matrix/MA1411.2/
+CORE	plants	MA1412.2	MA1412	2	TSAR2	Basic helix-loop-helix factors (bHLH)	bHLH		15448264		26589673	PBM	3880	Medicago truncatula	TSAR2	8	100000.0	https://jaspar.elixir.no/matrix/MA1412.2/
+CORE	plants	MA1739.2	MA1739	2	BHLH122	Basic helix-loop-helix factors (bHLH)	bHLH	Q9C690	24261563		27203113	DAP-seq	3702	Arabidopsis thaliana	BHLH122	7	1000.0	https://jaspar.elixir.no/matrix/MA1739.2/
+CORE	plants	MA1740.2	MA1740	2	BHLH49	Basic helix-loop-helix factors (bHLH)	bHLH	Q9CAA9	12897250		25220462	PBM	3702	Arabidopsis thaliana	BHLH49	7	1000.0	https://jaspar.elixir.no/matrix/MA1740.2/
+CORE	plants	MA1816.2	MA1816	2	O11	Basic helix-loop-helix factors (bHLH)	bHLH	A0A1D6EAS7	7742856		29436476	ChIP-seq	4577	Zea mays	O11	6	5460.0	https://jaspar.elixir.no/matrix/MA1816.2/
+CORE	plants	MA1834.2	MA1834	2	Zm00001d034298	Basic helix-loop-helix factors (bHLH)	bHLH	A0A1D6L6L0	24477691		33037196	ChIP-seq	4577	Zea mays	Zm00001d034298	7	6602.0	https://jaspar.elixir.no/matrix/MA1834.2/
+CORE	plants	MA0549.2	MA0549	2	BZR2	Basic helix-loop-helix factors (bHLH)	BES/BZR	Q9LN63	15680330			ChIP-chip	3702	Arabidopsis thaliana	BZR2	10	99.0	https://jaspar.elixir.no/matrix/MA0549.2/
+CORE	plants	MA0550.3	MA0550	3	BZR1	Basic helix-loop-helix factors (bHLH)	BES/BZR	Q8S307	15681342		27203113	ChIP-chip	3702	Arabidopsis thaliana	BZR1	10	588.0	https://jaspar.elixir.no/matrix/MA0550.3/
+CORE	plants	MA1331.2	MA1331	2	BEH4	Basic helix-loop-helix factors (bHLH)	BES/BZR	Q9ZV88	15681342		27203113	DAP-seq	3702	Arabidopsis thaliana	BEH4	10	598.0	https://jaspar.elixir.no/matrix/MA1331.2/
+CORE	plants	MA1332.2	MA1332	2	BEH2	Basic helix-loop-helix factors (bHLH)	BES/BZR	Q94A43	15681342		27203113	DAP-seq	3702	Arabidopsis thaliana	BEH2	10	599.0	https://jaspar.elixir.no/matrix/MA1332.2/
+CORE	plants	MA1333.2	MA1333	2	BEH3	Basic helix-loop-helix factors (bHLH)	BES/BZR	O49404	15681342		27203113	DAP-seq	3702	Arabidopsis thaliana	BEH3	10	590.0	https://jaspar.elixir.no/matrix/MA1333.2/
+CORE	plants	MA2014.2	MA2014	2	BAM8	Basic helix-loop-helix factors (bHLH)	BES/BZR	Q9FH80	21487098		ReMap		3702	Arabidopsis thaliana	BAM8	9	1876.0	https://jaspar.elixir.no/matrix/MA2014.2/
+CORE	plants	MA0587.2	MA0587	2	TCP16	TCP		Q9M1U4	22074922			SELEX	3702	Arabidopsis thaliana	TCP16	8	64.0	https://jaspar.elixir.no/matrix/MA0587.2/
+CORE	plants	MA1019.2	MA1019	2	Glyma19g26560.1	TCP		I1N7U7	21241251		25215497	PBM	3847	Glycine max	Glyma19g26560.1	8	1000.0	https://jaspar.elixir.no/matrix/MA1019.2/
+CORE	plants	MA1031.2	MA1031	2	OJ1581_H09.2	TCP		Q6H878	21241251		25215497	PBM	39947	Oryza sativa Japonica Group	OJ1581_H09.2	6	1000.0	https://jaspar.elixir.no/matrix/MA1031.2/
+CORE	plants	MA1054.2	MA1054	2	ARALYDRAFT_897773	TCP		D7L3Y2	21241251		25215497	PBM	81972	Arabidopsis lyrata subsp. lyrata	ARALYDRAFT_897773	9	999.0	https://jaspar.elixir.no/matrix/MA1054.2/
+CORE	plants	MA1062.3	MA1062	3	TCP15	TCP		Q9C9L2	24477691		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP15	11	827.0	https://jaspar.elixir.no/matrix/MA1062.3/
+CORE	plants	MA1063.2	MA1063	2	TCP19	TCP		Q9LT89	21241251		25215497	PBM	3702	Arabidopsis thaliana	TCP19	8	1000.0	https://jaspar.elixir.no/matrix/MA1063.2/
+CORE	plants	MA1064.2	MA1064	2	TCP2	TCP		Q93V43	21241251		25215497	PBM	3702	Arabidopsis thaliana	TCP2	8	1000.0	https://jaspar.elixir.no/matrix/MA1064.2/
+CORE	plants	MA1065.3	MA1065	3	TCP20	TCP		Q9LSD5	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP20	11	970.0	https://jaspar.elixir.no/matrix/MA1065.3/
+CORE	plants	MA1282.2	MA1282	2	TCP13	TCP		Q9S7W5	12000681		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP13	11	130.0	https://jaspar.elixir.no/matrix/MA1282.2/
+CORE	plants	MA1283.2	MA1283	2	TCP14	TCP		Q93Z00	21241251		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP14	18	47.0	https://jaspar.elixir.no/matrix/MA1283.2/
+CORE	plants	MA1284.2	MA1284	2	TCP1	TCP		Q9FYG7	21241251		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP1	11	95.0	https://jaspar.elixir.no/matrix/MA1284.2/
+CORE	plants	MA1285.2	MA1285	2	TCP9	TCP		O64647	21241251		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP9	11	395.0	https://jaspar.elixir.no/matrix/MA1285.2/
+CORE	plants	MA1286.2	MA1286	2	TCP24	TCP		Q9C758	21241251		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP24	8	594.0	https://jaspar.elixir.no/matrix/MA1286.2/
+CORE	plants	MA1287.2	MA1287	2	TCP21	TCP		Q9FTA2	21241251		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP21	11	598.0	https://jaspar.elixir.no/matrix/MA1287.2/
+CORE	plants	MA1288.2	MA1288	2	TCP22	TCP		Q9C7G4	21241251		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP22	11	595.0	https://jaspar.elixir.no/matrix/MA1288.2/
+CORE	plants	MA1289.2	MA1289	2	TCP3	TCP		Q9MAH8	12000681		27203113	DAP-seq	3702	Arabidopsis thaliana	TCP3	8	582.0	https://jaspar.elixir.no/matrix/MA1289.2/
+CORE	plants	MA1410.2	MA1410	2	StBRC1	TCP			21241251		26119747	PBM	4081	Solanum lycopersicum	StBRC1	7	100000.0	https://jaspar.elixir.no/matrix/MA1410.2/
+CORE	plants	MA1428.2	MA1428	2	TCP8	TCP		Q9C518	25702611		31133749	PBM	3702	Arabidopsis thaliana	TCP8	8	997.0	https://jaspar.elixir.no/matrix/MA1428.2/
+CORE	plants	MA1430.2	MA1430	2	TB1	TCP		Q8LN68	12000681		31133749	PBM	4530	Oryza sativa	TB1	9	999.0	https://jaspar.elixir.no/matrix/MA1430.2/
+CORE	plants	MA1828.2	MA1828	2	Zm00001d038683	TCP		C0HEC8	18816164		33037196	ChIP-seq	4577	Zea mays	Zm00001d038683	8	1796.0	https://jaspar.elixir.no/matrix/MA1828.2/
+CORE	plants	MA1822.2	MA1822	2	Zm00001d018571	Basic leucine zipper factors (bZIP)		A0A1D6HQE4	8487298		33037196	ChIP-seq	4577	Zea mays	Zm00001d018571	8	714.0	https://jaspar.elixir.no/matrix/MA1822.2/
+CORE	plants	MA0570.3	MA0570	3	ABF1	Basic leucine zipper factors (bZIP)	Group A	Q9M7Q5	10636868		30445619	ChIP-seq	3702	Arabidopsis thaliana	ABF1	10	1141.0	https://jaspar.elixir.no/matrix/MA0570.3/
+CORE	plants	MA0930.3	MA0930	3	ABF3	Basic leucine zipper factors (bZIP)	Group A	Q9M7Q3	11005831		ReMap		3702	Arabidopsis thaliana	ABF3	7	8592.0	https://jaspar.elixir.no/matrix/MA0930.3/
+CORE	plants	MA0931.2	MA0931	2	ABI5	Basic leucine zipper factors (bZIP)	Group A	Q9SJN0	12376636		25215497	PBM	3702	Arabidopsis thaliana	ABI5	8	1001.0	https://jaspar.elixir.no/matrix/MA0931.2/
+CORE	plants	MA0941.2	MA0941	2	ABF2	Basic leucine zipper factors (bZIP)	Group A	Q9M7Q4	11005831		25215497	PBM	3702	Arabidopsis thaliana	ABF2	7	1000.0	https://jaspar.elixir.no/matrix/MA0941.2/
+CORE	plants	MA1338.3	MA1338	3	DPBF3	Basic leucine zipper factors (bZIP)	Group A	Q9LES3	10636868		ReMap		3702	Arabidopsis thaliana	DPBF3	11	2429.0	https://jaspar.elixir.no/matrix/MA1338.3/
+CORE	plants	MA1659.2	MA1659	2	ABF4	Basic leucine zipper factors (bZIP)	Group A	Q9M7Q2	25220462		27203113	DAP-seq	3702	Arabidopsis thaliana	ABF4	7	6046.0	https://jaspar.elixir.no/matrix/MA1659.2/
+CORE	plants	MA1344.2	MA1344	2	BZIP28	Basic leucine zipper factors (bZIP)	Group B	Q9SG86	8487298		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP28	10	548.0	https://jaspar.elixir.no/matrix/MA1344.2/
+CORE	plants	MA1417.2	MA1417	2	O2	Basic leucine zipper factors (bZIP)	Group C	P12959	25215497		25691733	ChIP-seq	4577	Zea mays	O2	12	2038.0	https://jaspar.elixir.no/matrix/MA1417.2/
+CORE	plants	MA1745.2	MA1745	2	BZIP63	Basic leucine zipper factors (bZIP)	Group C	B9DGI8	8487298		25215497	PBM	3702	Arabidopsis thaliana	BZIP63	8	1000.0	https://jaspar.elixir.no/matrix/MA1745.2/
+CORE	plants	MA0588.2	MA0588	2	TGA1	Basic leucine zipper factors (bZIP)	Group D	Q39237	1446171			SELEX	3702	Arabidopsis thaliana	TGA1	8	29.0	https://jaspar.elixir.no/matrix/MA0588.2/
+CORE	plants	MA1047.3	MA1047	3	TGA5	Basic leucine zipper factors (bZIP)	Group D	Q39163	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	TGA5	9	3112.0	https://jaspar.elixir.no/matrix/MA1047.3/
+CORE	plants	MA1068.3	MA1068	3	TGA2	Basic leucine zipper factors (bZIP)	Group D	P43273	10662863		ReMap		3702	Arabidopsis thaliana	TGA2	10	1230.0	https://jaspar.elixir.no/matrix/MA1068.3/
+CORE	plants	MA1069.3	MA1069	3	TGA6	Basic leucine zipper factors (bZIP)	Group D	Q39140	8487298		ReMap		3702	Arabidopsis thaliana	TGA6	10	1903.0	https://jaspar.elixir.no/matrix/MA1069.3/
+CORE	plants	MA1070.3	MA1070	3	TGA7	Basic leucine zipper factors (bZIP)	Group D	Q93ZE2	8487298		ReMap		3702	Arabidopsis thaliana	TGA7	10	1759.0	https://jaspar.elixir.no/matrix/MA1070.3/
+CORE	plants	MA1336.2	MA1336	2	TGA3	Basic leucine zipper factors (bZIP)	Group D	Q39234	8487298		27203113	DAP-seq	3702	Arabidopsis thaliana	TGA3	11	598.0	https://jaspar.elixir.no/matrix/MA1336.2/
+CORE	plants	MA1346.2	MA1346	2	TGA10	Basic leucine zipper factors (bZIP)	Group D	E3VNM4	8487298		27203113	DAP-seq	3702	Arabidopsis thaliana	TGA10	10	593.0	https://jaspar.elixir.no/matrix/MA1346.2/
+CORE	plants	MA1835.2	MA1835	2	TFLG2-Zm00001d042777	Basic leucine zipper factors (bZIP)	Group D	O49067	8487298		33037196	ChIP-seq	4577	Zea mays	TFLG2-Zm00001d042777	8	662.0	https://jaspar.elixir.no/matrix/MA1835.2/
+CORE	plants	MA0968.3	MA0968	3	BZIP68	Basic leucine zipper factors (bZIP)	Group G	Q84LG2	9680995		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP68	10	600.0	https://jaspar.elixir.no/matrix/MA0968.3/
+CORE	plants	MA1349.2	MA1349	2	BZIP16	Basic leucine zipper factors (bZIP)	Group G	Q501B2	8487298		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP16	10	594.0	https://jaspar.elixir.no/matrix/MA1349.2/
+CORE	plants	MA1351.3	MA1351	3	GBF3	Basic leucine zipper factors (bZIP)	Group G	P42776	9680995		ReMap		3702	Arabidopsis thaliana	GBF3	8	9461.0	https://jaspar.elixir.no/matrix/MA1351.3/
+CORE	plants	MA0551.2	MA0551	2	HY5	Basic leucine zipper factors (bZIP)	Group H	O24646	18287490			ChIP-chip	3702	Arabidopsis thaliana	HY5	12	320.0	https://jaspar.elixir.no/matrix/MA0551.2/
+CORE	plants	MA1425.2	MA1425	2	HYH	Basic leucine zipper factors (bZIP)	Group H	Q8W191	12023303		31133749	PBM	3702	Arabidopsis thaliana	HYH	7	998.0	https://jaspar.elixir.no/matrix/MA1425.2/
+CORE	plants	MA1343.2	MA1343	2	BZIP52	Basic leucine zipper factors (bZIP)	Group I	Q8VWG0	8487298		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP52	8	599.0	https://jaspar.elixir.no/matrix/MA1343.2/
+CORE	plants	MA1744.2	MA1744	2	BZIP30	Basic leucine zipper factors (bZIP)	Group I	Q9SIG8	23942522		25215497	PBM	3702	Arabidopsis thaliana	BZIP30	9	1000.0	https://jaspar.elixir.no/matrix/MA1744.2/
+CORE	plants	MA1803.2	MA1803	2	VIP1	Basic leucine zipper factors (bZIP)	Group I	Q9MA75	23942522		27203113	DAP-seq	3702	Arabidopsis thaliana	VIP1	10	999.0	https://jaspar.elixir.no/matrix/MA1803.2/
+CORE	plants	MA1334.2	MA1334	2	BZIP11	Basic leucine zipper factors (bZIP)	Group S	O65683	9680995		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP11	13	591.0	https://jaspar.elixir.no/matrix/MA1334.2/
+CORE	plants	MA1337.2	MA1337	2	BZIP44	Basic leucine zipper factors (bZIP)	Group S	C0Z2L5	9680995		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP44	13	528.0	https://jaspar.elixir.no/matrix/MA1337.2/
+CORE	plants	MA1340.2	MA1340	2	BZIP3	Basic leucine zipper factors (bZIP)	Group S	Q9LFU3	8487298		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP3	13	574.0	https://jaspar.elixir.no/matrix/MA1340.2/
+CORE	plants	MA1341.2	MA1341	2	BZIP53	Basic leucine zipper factors (bZIP)	Group S	Q9LZP8	9680995		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP53	13	598.0	https://jaspar.elixir.no/matrix/MA1341.2/
+CORE	plants	MA1345.2	MA1345	2	BZIP48	Basic leucine zipper factors (bZIP)	Group S	Q8RU59	9680995		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP48	12	453.0	https://jaspar.elixir.no/matrix/MA1345.2/
+CORE	plants	MA1743.2	MA1743	2	BZIP2	Basic leucine zipper factors (bZIP)	Group S	Q9SI15	9680995		27203113	DAP-seq	3702	Arabidopsis thaliana	BZIP2	13	1000.0	https://jaspar.elixir.no/matrix/MA1743.2/
+CORE	plants	MA2015.2	MA2015	2	NAC002	GCM domain factors	NAC	Q39013	24914054		ReMap		3702	Arabidopsis thaliana	NAC002	8	1169.0	https://jaspar.elixir.no/matrix/MA2015.2/
+CORE	plants	MA1156.2	MA1156	2	JKD	C2H2 zinc finger factors	IDD	Q700D2	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	JKD	12	596.0	https://jaspar.elixir.no/matrix/MA1156.2/
+CORE	plants	MA1157.2	MA1157	2	NUC	C2H2 zinc finger factors	IDD	Q9FFH3	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	NUC	12	570.0	https://jaspar.elixir.no/matrix/MA1157.2/
+CORE	plants	MA1158.2	MA1158	2	MGP	C2H2 zinc finger factors	IDD	Q9ZWA6	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	MGP	13	594.0	https://jaspar.elixir.no/matrix/MA1158.2/
+CORE	plants	MA1159.2	MA1159	2	SGR5	C2H2 zinc finger factors	IDD	F4IPE3	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	SGR5	13	600.0	https://jaspar.elixir.no/matrix/MA1159.2/
+CORE	plants	MA1160.2	MA1160	2	IDD6	C2H2 zinc finger factors	IDD	Q8RWX7	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	IDD6	16	242.0	https://jaspar.elixir.no/matrix/MA1160.2/
+CORE	plants	MA1370.2	MA1370	2	IDD5	C2H2 zinc finger factors	IDD	Q9ZUL3	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	IDD5	14	160.0	https://jaspar.elixir.no/matrix/MA1370.2/
+CORE	plants	MA1371.2	MA1371	2	IDD4	C2H2 zinc finger factors	IDD	Q8GYC1	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	IDD4	15	591.0	https://jaspar.elixir.no/matrix/MA1371.2/
+CORE	plants	MA1372.2	MA1372	2	ZAT10	C2H2 zinc finger factors	C2H2	Q96289	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	ZAT10	10	600.0	https://jaspar.elixir.no/matrix/MA1372.2/
+CORE	plants	MA1374.2	MA1374	2	IDD7	C2H2 zinc finger factors	IDD	Q8H1F5	24039602		27203113	DAP-seq	3702	Arabidopsis thaliana	IDD7	14	585.0	https://jaspar.elixir.no/matrix/MA1374.2/
+CORE	plants	MA1381.2	MA1381	2	AT3G46070	C2H2 zinc finger factors	C2H2	Q9LX86	24567191		27203113	DAP-seq	3702	Arabidopsis thaliana	AT3G46070	7	202.0	https://jaspar.elixir.no/matrix/MA1381.2/
+CORE	plants	MA1405.2	MA1405	2	SIZF2	C2H2 zinc finger factors	C2H2	I3NN78	9421523		24477691	PBM	4081	Solanum lycopersicum	SIZF2	9	100000.0	https://jaspar.elixir.no/matrix/MA1405.2/
+CORE	plants	MA1415.2	MA1415	2	REF6	C2H2 zinc finger factors	Jumonji	Q9STM3	27111034		27111035	ChIP-seq	3702	Arabidopsis thaliana	REF6	9	3687.0	https://jaspar.elixir.no/matrix/MA1415.2/
+CORE	plants	MA1736.2	MA1736	2	AT5G04390	C2H2 zinc finger factors	C2H2	Q84K31	27203113		25215497	PBM	3702	Arabidopsis thaliana	AT5G04390	5	999.0	https://jaspar.elixir.no/matrix/MA1736.2/
+CORE	plants	MA1801.2	MA1801	2	TREE1	C2H2 zinc finger factors	C2H2	O81793	33139535		24477691	PBM	3702	Arabidopsis thaliana	TREE1	5	1000.0	https://jaspar.elixir.no/matrix/MA1801.2/
+CORE	plants	MA2052.2	MA2052	2	ZAT6	C2H2 zinc finger factors	C2H2	O22533	24834923		ReMap		3702	Arabidopsis thaliana	ZAT6	8	8584.0	https://jaspar.elixir.no/matrix/MA2052.2/
+CORE	plants	MA2016.2	MA2016	2	GRF6	C3H zinc finger factors	GRF	Q9ZQ12	22942381		ReMap		3702	Arabidopsis thaliana	GRF6	7	1246.0	https://jaspar.elixir.no/matrix/MA2016.2/
+CORE	plants	MA0969.2	MA0969	2	CAMTA2	GCM domain factors	CAMTA	Q6NPP4	17689537		25215497	PBM	3702	Arabidopsis thaliana	CAMTA2	6	1000.0	https://jaspar.elixir.no/matrix/MA0969.2/
+CORE	plants	MA0970.2	MA0970	2	CAMTA3	GCM domain factors	CAMTA	Q8GSA7	17689537		25215497	PBM	3702	Arabidopsis thaliana	CAMTA3	6	1000.0	https://jaspar.elixir.no/matrix/MA0970.2/
+CORE	plants	MA1197.2	MA1197	2	CAMTA1	GCM domain factors	CAMTA	Q9FY74	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	CAMTA1	9	598.0	https://jaspar.elixir.no/matrix/MA1197.2/
+CORE	plants	MA1756.2	MA1756	2	GRF9	C3H zinc finger factors	GRF	Q8S9M3	22942381		27203113	DAP-seq	3702	Arabidopsis thaliana	GRF9	7	1000.0	https://jaspar.elixir.no/matrix/MA1756.2/
+CORE	plants	MA1809.2	MA1809	2	GLYMA-07G038400	C3H zinc finger factors	GRF	I1KHB3	29985961		GSE152313	ChIP-seq	3847	Glycine max	GLYMA-07G038400	7	7533.0	https://jaspar.elixir.no/matrix/MA1809.2/
+CORE	plants	MA1682.2	MA1682	2	TCX3	CPP		Q8L548	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	TCX3	12	971.0	https://jaspar.elixir.no/matrix/MA1682.2/
+CORE	plants	MA1813.2	MA1813	2	EIL4	EIL		Q76DI3	15811366		30250279	ChIP-seq	4081	Solanum lycopersicum	EIL4	9	481.0	https://jaspar.elixir.no/matrix/MA1813.2/
+CORE	plants	MA1414.2	MA1414	2	E2FA	Fork head/winged helix factors	E2F	Q9FNY0	27203113		24453163	ChIP-seq	3702	Arabidopsis thaliana	E2FA	6	1451.0	https://jaspar.elixir.no/matrix/MA1414.2/
+CORE	plants	MA0938.3	MA0938	3	NAC058	GCM domain factors	NAC	Q9LS50	24914054		ReMap		3702	Arabidopsis thaliana	NAC058	19	1107.0	https://jaspar.elixir.no/matrix/MA0938.3/
+CORE	plants	MA1043.2	MA1043	2	NAC083	GCM domain factors	NAC	Q9FY93	24914054		25215497	PBM	3702	Arabidopsis thaliana	NAC083	7	1000.0	https://jaspar.elixir.no/matrix/MA1043.2/
+CORE	plants	MA1044.2	MA1044	2	NAC92	GCM domain factors	NAC	Q9FKA0	24914054		25215497	PBM	3702	Arabidopsis thaliana	NAC92	8	1001.0	https://jaspar.elixir.no/matrix/MA1044.2/
+CORE	plants	MA1045.2	MA1045	2	NAC043	GCM domain factors	NAC	Q84WP6	24914054		25215497	PBM	3702	Arabidopsis thaliana	NAC043	8	1001.0	https://jaspar.elixir.no/matrix/MA1045.2/
+CORE	plants	MA1427.3	MA1427	3	NAC028	GCM domain factors	NAC	Q9SRZ8	24914054::27203113		ReMap		3702	Arabidopsis thaliana	NAC028	7	1302.0	https://jaspar.elixir.no/matrix/MA1427.3/
+CORE	plants	MA1660.2	MA1660	2	NAC013	GCM domain factors	NAC	F4IED2	24045019		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC013	19	1196.0	https://jaspar.elixir.no/matrix/MA1660.2/
+CORE	plants	MA1663.3	MA1663	3	NAC050	GCM domain factors	NAC	Q9SQX9	24914054::26617990		ReMap		3702	Arabidopsis thaliana	NAC050	8	4269.0	https://jaspar.elixir.no/matrix/MA1663.3/
+CORE	plants	MA1674.3	MA1674	3	NAC017	GCM domain factors	NAC	Q9XIC5	24045017		ReMap		3702	Arabidopsis thaliana	NAC017	7	997.0	https://jaspar.elixir.no/matrix/MA1674.3/
+CORE	plants	MA1675.2	MA1675	2	NAC029	GCM domain factors	NAC	O49255	24477691		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC029	8	446.0	https://jaspar.elixir.no/matrix/MA1675.2/
+CORE	plants	MA1676.3	MA1676	3	NAC062	GCM domain factors	NAC	Q9SCK6	24914054		ReMap		3702	Arabidopsis thaliana	NAC062	7	540.0	https://jaspar.elixir.no/matrix/MA1676.3/
+CORE	plants	MA1677.2	MA1677	2	NAC078	GCM domain factors	NAC	Q84K00	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC078	7	5836.0	https://jaspar.elixir.no/matrix/MA1677.2/
+CORE	plants	MA1678.3	MA1678	3	NTL8	GCM domain factors	NAC	Q9XIN7	24914054		ReMap		3702	Arabidopsis thaliana	NTL8	8	982.0	https://jaspar.elixir.no/matrix/MA1678.3/
+CORE	plants	MA1785.2	MA1785	2	NAC018	GCM domain factors	NAC	Q9ZNU2	24914054		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC018	10	1001.0	https://jaspar.elixir.no/matrix/MA1785.2/
+CORE	plants	MA1786.2	MA1786	2	NAC019	GCM domain factors	NAC	Q9C932	27203113		24914054	PBM	3702	Arabidopsis thaliana	NAC019	7	1000.0	https://jaspar.elixir.no/matrix/MA1786.2/
+CORE	plants	MA1787.2	MA1787	2	NAC047	GCM domain factors	NAC	Q84TD6	24914054		27203113	DAP-seq	3702	Arabidopsis thaliana	NAC047	10	1000.0	https://jaspar.elixir.no/matrix/MA1787.2/
+CORE	plants	MA2006.2	MA2006	2	NAC020	GCM domain factors	NAC	Q67Z40	24914054		ReMap		3702	Arabidopsis thaliana	NAC020	21	922.0	https://jaspar.elixir.no/matrix/MA2006.2/
+CORE	plants	MA2009.2	MA2009	2	NAC010	GCM domain factors	NAC	F4HY61	20935069		ReMap		3702	Arabidopsis thaliana	NAC010	21	810.0	https://jaspar.elixir.no/matrix/MA2009.2/
+CORE	plants	MA2010.2	MA2010	2	SMB	GCM domain factors	NAC	Q9MA17	20935069		27203113	DAP-seq	3702	Arabidopsis thaliana	SMB	7	3602.0	https://jaspar.elixir.no/matrix/MA2010.2/
+CORE	plants	MA2017.2	MA2017	2	JUB1	GCM domain factors	NAC	Q9SK55	22345491		ReMap		3702	Arabidopsis thaliana	JUB1	7	509.0	https://jaspar.elixir.no/matrix/MA2017.2/
+CORE	plants	MA2018.2	MA2018	2	NAC69	GCM domain factors	NAC	Q9M126	24914054		ReMap		3702	Arabidopsis thaliana	NAC69	8	362.0	https://jaspar.elixir.no/matrix/MA2018.2/
+CORE	plants	MA2033.2	MA2033	2	NAC038	GCM domain factors	NAC	Q9ZQ25	24914054		ReMap		3702	Arabidopsis thaliana	NAC038	19	430.0	https://jaspar.elixir.no/matrix/MA2033.2/
+CORE	plants	MA2034.2	MA2034	2	NAC057	GCM domain factors	NAC	Q9LSH5	24914054		ReMap		3702	Arabidopsis thaliana	NAC057	7	2582.0	https://jaspar.elixir.no/matrix/MA2034.2/
+CORE	plants	MA2035.2	MA2035	2	NAC075	GCM domain factors	NAC	Q9M0F8	20935069		ReMap		3702	Arabidopsis thaliana	NAC075	20	793.0	https://jaspar.elixir.no/matrix/MA2035.2/
+CORE	plants	MA2036.2	MA2036	2	NAC076	GCM domain factors	NAC	O65508	20935069		ReMap		3702	Arabidopsis thaliana	NAC076	7	3247.0	https://jaspar.elixir.no/matrix/MA2036.2/
+CORE	plants	MA2037.2	MA2037	2	NAC096	GCM domain factors	NAC	Q9LS24	24914054		ReMap		3702	Arabidopsis thaliana	NAC096	7	1144.0	https://jaspar.elixir.no/matrix/MA2037.2/
+CORE	plants	MA2038.2	MA2038	2	NAC103	GCM domain factors	NAC	Q9FMJ1	24914054		ReMap		3702	Arabidopsis thaliana	NAC103	7	1465.0	https://jaspar.elixir.no/matrix/MA2038.2/
+CORE	plants	MA2043.2	MA2043	2	NAC004	GCM domain factors	NAC	O81913	24914054		ReMap		3702	Arabidopsis thaliana	NAC004	7	925.0	https://jaspar.elixir.no/matrix/MA2043.2/
+CORE	plants	MA2044.2	MA2044	2	NAC007	GCM domain factors	NAC	Q9FWX2	20935069		ReMap		3702	Arabidopsis thaliana	NAC007	7	2173.0	https://jaspar.elixir.no/matrix/MA2044.2/
+CORE	plants	MA2045.2	MA2045	2	NAC031	GCM domain factors	NAC	Q9S851	24914054		ReMap		3702	Arabidopsis thaliana	NAC031	19	913.0	https://jaspar.elixir.no/matrix/MA2045.2/
+CORE	plants	MA2046.2	MA2046	2	NAC035	GCM domain factors	NAC	Q9ZVP8	22345491		ReMap		3702	Arabidopsis thaliana	NAC035	7	813.0	https://jaspar.elixir.no/matrix/MA2046.2/
+CORE	plants	MA2047.2	MA2047	2	NAC037	GCM domain factors	NAC	Q9SL41	20935069		ReMap		3702	Arabidopsis thaliana	NAC037	7	1987.0	https://jaspar.elixir.no/matrix/MA2047.2/
+CORE	plants	MA2048.2	MA2048	2	NAC045	GCM domain factors	NAC	A4VCM0	24914054		ReMap		3702	Arabidopsis thaliana	NAC045	8	1404.0	https://jaspar.elixir.no/matrix/MA2048.2/
+CORE	plants	MA2049.2	MA2049	2	NAC053	GCM domain factors	NAC	Q949N0	24914054		ReMap		3702	Arabidopsis thaliana	NAC053	7	3962.0	https://jaspar.elixir.no/matrix/MA2049.2/
+CORE	plants	MA2050.2	MA2050	2	NAC101	GCM domain factors	NAC	Q9LVA1	24914054		ReMap		3702	Arabidopsis thaliana	NAC101	7	2649.0	https://jaspar.elixir.no/matrix/MA2050.2/
+CORE	plants	MA2051.2	MA2051	2	NAC68	GCM domain factors	NAC	A8MQY1	24914054		ReMap		3702	Arabidopsis thaliana	NAC68	8	1306.0	https://jaspar.elixir.no/matrix/MA2051.2/
+CORE	plants	MA2053.2	MA2053	2	NAC105	GCM domain factors	NAC	Q9FH59	24914054		ReMap		3702	Arabidopsis thaliana	NAC105	9	1201.0	https://jaspar.elixir.no/matrix/MA2053.2/
+CORE	plants	MA0589.2	MA0589	2	WRKY1	GCM domain factors	WRKY	Q9SI37	8972846			SELEX	3702	Arabidopsis thaliana	WRKY1	10	50.0	https://jaspar.elixir.no/matrix/MA0589.2/
+CORE	plants	MA1076.3	MA1076	3	WRKY15	GCM domain factors	WRKY	O22176	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY15	8	1240.0	https://jaspar.elixir.no/matrix/MA1076.3/
+CORE	plants	MA1077.2	MA1077	2	WRKY18	GCM domain factors	WRKY	Q9C5T4	11449049		24477691	PBM	3702	Arabidopsis thaliana	WRKY18	6	1001.0	https://jaspar.elixir.no/matrix/MA1077.2/
+CORE	plants	MA1078.2	MA1078	2	WRKY2	GCM domain factors	WRKY	Q9FG77	11449049		25215497	PBM	3702	Arabidopsis thaliana	WRKY2	7	1001.0	https://jaspar.elixir.no/matrix/MA1078.2/
+CORE	plants	MA1079.3	MA1079	3	WRKY21	GCM domain factors	WRKY	O04336	11449049		ReMap		3702	Arabidopsis thaliana	WRKY21	11	239.0	https://jaspar.elixir.no/matrix/MA1079.3/
+CORE	plants	MA1081.3	MA1081	3	WRKY25	GCM domain factors	WRKY	O22921	11449049		ReMap		3702	Arabidopsis thaliana	WRKY25	8	1228.0	https://jaspar.elixir.no/matrix/MA1081.3/
+CORE	plants	MA1083.3	MA1083	3	WRKY30	GCM domain factors	WRKY	Q9FL62	11449049		ReMap		3702	Arabidopsis thaliana	WRKY30	9	2554.0	https://jaspar.elixir.no/matrix/MA1083.3/
+CORE	plants	MA1085.3	MA1085	3	WRKY40	GCM domain factors	WRKY	Q9SAH7	27203113		28011690	ChIP-seq	3702	Arabidopsis thaliana	WRKY40	6	234.0	https://jaspar.elixir.no/matrix/MA1085.3/
+CORE	plants	MA1086.2	MA1086	2	WRKY43	GCM domain factors	WRKY	Q8GY11	11449049		25215497	PBM	3702	Arabidopsis thaliana	WRKY43	6	1001.0	https://jaspar.elixir.no/matrix/MA1086.2/
+CORE	plants	MA1087.3	MA1087	3	WRKY45	GCM domain factors	WRKY	Q9S763	11449049		ReMap		3702	Arabidopsis thaliana	WRKY45	10	2194.0	https://jaspar.elixir.no/matrix/MA1087.3/
+CORE	plants	MA1088.2	MA1088	2	WRKY48	GCM domain factors	WRKY	Q9FGZ4	11449049		25215497	PBM	3702	Arabidopsis thaliana	WRKY48	5	1000.0	https://jaspar.elixir.no/matrix/MA1088.2/
+CORE	plants	MA1089.2	MA1089	2	WRKY57	GCM domain factors	WRKY	Q9C983	11449049		25215497	PBM	3702	Arabidopsis thaliana	WRKY57	6	1001.0	https://jaspar.elixir.no/matrix/MA1089.2/
+CORE	plants	MA1090.2	MA1090	2	WRKY60	GCM domain factors	WRKY	Q9SK33	11449049		25215497	PBM	3702	Arabidopsis thaliana	WRKY60	7	1000.0	https://jaspar.elixir.no/matrix/MA1090.2/
+CORE	plants	MA1092.2	MA1092	2	WRKY63	GCM domain factors	WRKY	Q9C6H5	11449049		25215497	PBM	3702	Arabidopsis thaliana	WRKY63	6	1000.0	https://jaspar.elixir.no/matrix/MA1092.2/
+CORE	plants	MA1093.2	MA1093	2	WRKY75	GCM domain factors	WRKY	Q9FYA2	11449049		25215497	PBM	3702	Arabidopsis thaliana	WRKY75	7	1000.0	https://jaspar.elixir.no/matrix/MA1093.2/
+CORE	plants	MA1094.3	MA1094	3	WRKY8	GCM domain factors	WRKY	Q9FL26	11449049		ReMap		3702	Arabidopsis thaliana	WRKY8	11	860.0	https://jaspar.elixir.no/matrix/MA1094.3/
+CORE	plants	MA1295.2	MA1295	2	WRKY20	GCM domain factors	WRKY	Q93WV0	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY20	8	600.0	https://jaspar.elixir.no/matrix/MA1295.2/
+CORE	plants	MA1296.2	MA1296	2	WRKY46	GCM domain factors	WRKY	Q9SKD9	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY46	10	22.0	https://jaspar.elixir.no/matrix/MA1296.2/
+CORE	plants	MA1297.2	MA1297	2	WRKY26	GCM domain factors	WRKY	Q9C5T3	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY26	11	84.0	https://jaspar.elixir.no/matrix/MA1297.2/
+CORE	plants	MA1298.2	MA1298	2	WRKY29	GCM domain factors	WRKY	Q9SUS1	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY29	9	594.0	https://jaspar.elixir.no/matrix/MA1298.2/
+CORE	plants	MA1299.2	MA1299	2	WRKY17	GCM domain factors	WRKY	Q9SJA8	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY17	10	127.0	https://jaspar.elixir.no/matrix/MA1299.2/
+CORE	plants	MA1300.2	MA1300	2	WRKY6	GCM domain factors	WRKY	Q9C519	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY6	8	285.0	https://jaspar.elixir.no/matrix/MA1300.2/
+CORE	plants	MA1301.2	MA1301	2	WRKY33	GCM domain factors	WRKY	Q8S8P5	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY33	10	598.0	https://jaspar.elixir.no/matrix/MA1301.2/
+CORE	plants	MA1302.2	MA1302	2	WRKY65	GCM domain factors	WRKY	Q9LP56	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY65	10	600.0	https://jaspar.elixir.no/matrix/MA1302.2/
+CORE	plants	MA1303.2	MA1303	2	WRKY22	GCM domain factors	WRKY	O04609	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY22	10	599.0	https://jaspar.elixir.no/matrix/MA1303.2/
+CORE	plants	MA1304.2	MA1304	2	WRKY59	GCM domain factors	WRKY	Q9SJ09	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY59	10	173.0	https://jaspar.elixir.no/matrix/MA1304.2/
+CORE	plants	MA1305.2	MA1305	2	WRKY55	GCM domain factors	WRKY	Q9SHB5	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY55	9	599.0	https://jaspar.elixir.no/matrix/MA1305.2/
+CORE	plants	MA1306.2	MA1306	2	WRKY11	GCM domain factors	WRKY	Q9SV15	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY11	11	597.0	https://jaspar.elixir.no/matrix/MA1306.2/
+CORE	plants	MA1307.3	MA1307	3	WRKY31	GCM domain factors	WRKY	Q93WT0	11449049		ReMap		3702	Arabidopsis thaliana	WRKY31	8	299.0	https://jaspar.elixir.no/matrix/MA1307.3/
+CORE	plants	MA1308.2	MA1308	2	WRKY70	GCM domain factors	WRKY	Q9LY00	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY70	10	599.0	https://jaspar.elixir.no/matrix/MA1308.2/
+CORE	plants	MA1310.2	MA1310	2	WRKY42	GCM domain factors	WRKY	Q9XEC3	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY42	8	309.0	https://jaspar.elixir.no/matrix/MA1310.2/
+CORE	plants	MA1311.3	MA1311	3	WRKY28	GCM domain factors	WRKY	Q8VWJ2	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY28	7	2092.0	https://jaspar.elixir.no/matrix/MA1311.3/
+CORE	plants	MA1312.2	MA1312	2	WRKY47	GCM domain factors	WRKY	Q9ZSI7	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY47	9	88.0	https://jaspar.elixir.no/matrix/MA1312.2/
+CORE	plants	MA1313.2	MA1313	2	WRKY7	GCM domain factors	WRKY	Q9STX0	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY7	11	594.0	https://jaspar.elixir.no/matrix/MA1313.2/
+CORE	plants	MA1314.2	MA1314	2	WRKY14	GCM domain factors	WRKY	Q9SA80	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY14	10	598.0	https://jaspar.elixir.no/matrix/MA1314.2/
+CORE	plants	MA1315.2	MA1315	2	WRKY24	GCM domain factors	WRKY	Q9FFS3	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY24	11	600.0	https://jaspar.elixir.no/matrix/MA1315.2/
+CORE	plants	MA1316.2	MA1316	2	WRKY71	GCM domain factors	WRKY	Q93WV4	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY71	10	598.0	https://jaspar.elixir.no/matrix/MA1316.2/
+CORE	plants	MA1317.2	MA1317	2	WRKY50	GCM domain factors	WRKY	Q8VWQ5	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY50	9	568.0	https://jaspar.elixir.no/matrix/MA1317.2/
+CORE	plants	MA1318.2	MA1318	2	WRKY27	GCM domain factors	WRKY	Q9FLX8	11449049		27203113	DAP-seq	3702	Arabidopsis thaliana	WRKY27	11	600.0	https://jaspar.elixir.no/matrix/MA1318.2/
+CORE	plants	MA1805.2	MA1805	2	WRKY53	GCM domain factors	WRKY	Q9SUP6	11449049		25220462	PBM	3702	Arabidopsis thaliana	WRKY53	7	1000.0	https://jaspar.elixir.no/matrix/MA1805.2/
+CORE	plants	MA0557.2	MA0557	2	FHY3	GCM domain factors	FRS/FRF	Q9LIE5	21803941			ChIP-seq	3702	Arabidopsis thaliana	FHY3	8	235.0	https://jaspar.elixir.no/matrix/MA0557.2/
+CORE	plants	MA1382.2	MA1382	2	FAR1	GCM domain factors	FRS/FRF	Q9SWG3	18033885		27203113	DAP-seq	3702	Arabidopsis thaliana	FAR1	9	591.0	https://jaspar.elixir.no/matrix/MA1382.2/
+CORE	plants	MA1664.3	MA1664	3	HSFA6B	Heat shock factors	HSF	Q9LUH8	27493213		ReMap		3702	Arabidopsis thaliana	HSFA6B	8	1156.0	https://jaspar.elixir.no/matrix/MA1664.3/
+CORE	plants	MA1665.3	MA1665	3	HSFB2A	Heat shock factors	HSF	Q9SCW4	24477691		ReMap		3702	Arabidopsis thaliana	HSFB2A	10	887.0	https://jaspar.elixir.no/matrix/MA1665.3/
+CORE	plants	MA1666.3	MA1666	3	HSFB2B	Heat shock factors	HSF	Q9T0D3	8689565		ReMap		3702	Arabidopsis thaliana	HSFB2B	11	1300.0	https://jaspar.elixir.no/matrix/MA1666.3/
+CORE	plants	MA1667.3	MA1667	3	HSFC1	Heat shock factors	HSF	Q9LV52	8689565		ReMap		3702	Arabidopsis thaliana	HSFC1	8	1580.0	https://jaspar.elixir.no/matrix/MA1667.3/
+CORE	plants	MA1758.2	MA1758	2	HSFA1E	Heat shock factors	HSF	Q9SCW5	8689565		ReMap		3702	Arabidopsis thaliana	HSFA1E	14	1000.0	https://jaspar.elixir.no/matrix/MA1758.2/
+CORE	plants	MA1759.2	MA1759	2	HSFA4A	Heat shock factors	HSF	O49403	8689565		ReMap		3702	Arabidopsis thaliana	HSFA4A	14	999.0	https://jaspar.elixir.no/matrix/MA1759.2/
+CORE	plants	MA1761.2	MA1761	2	HSFB3	Heat shock factors	HSF	O22230	8689565		ReMap		3702	Arabidopsis thaliana	HSFB3	12	1000.0	https://jaspar.elixir.no/matrix/MA1761.2/
+CORE	plants	MA2019.2	MA2019	2	HSFA1B	Heat shock factors	HSF	O81821	27493213		ReMap		3702	Arabidopsis thaliana	HSFA1B	8	7660.0	https://jaspar.elixir.no/matrix/MA2019.2/
+CORE	plants	MA2020.2	MA2020	2	HSFB4	Heat shock factors	HSF	Q9C635	8689565		ReMap		3702	Arabidopsis thaliana	HSFB4	10	89.0	https://jaspar.elixir.no/matrix/MA2020.2/
+CORE	plants	MA0008.4	MA0008	4	HAT5	Homeo domain factors	HD-ZIP	Q02283	8253077		ReMap		3702	Arabidopsis thaliana	HAT5	9	191.0	https://jaspar.elixir.no/matrix/MA0008.4/
+CORE	plants	MA0110.4	MA0110	4	ATHB-5	Homeo domain factors	HD-ZIP	P46667	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ATHB-5	8	10122.0	https://jaspar.elixir.no/matrix/MA0110.4/
+CORE	plants	MA0573.2	MA0573	2	ATHB-9	Homeo domain factors	HD-ZIP	O04292	9747806			SELEX	3702	Arabidopsis thaliana	ATHB-9	15	26.0	https://jaspar.elixir.no/matrix/MA0573.2/
+CORE	plants	MA0953.2	MA0953	2	ATHB-6	Homeo domain factors	HD-ZIP	P46668	11247607		25215497	PBM	3702	Arabidopsis thaliana	ATHB-6	7	1001.0	https://jaspar.elixir.no/matrix/MA0953.2/
+CORE	plants	MA0954.3	MA0954	3	ATHB-7	Homeo domain factors	HD-ZIP	P46897	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ATHB-7	11	600.0	https://jaspar.elixir.no/matrix/MA0954.3/
+CORE	plants	MA0990.2	MA0990	2	HDG11	Homeo domain factors	HD-ZIP	Q9FX31	11247607		25215497	PBM	3702	Arabidopsis thaliana	HDG11	9	999.0	https://jaspar.elixir.no/matrix/MA0990.2/
+CORE	plants	MA1024.2	MA1024	2	HAT1	Homeo domain factors	HD-ZIP	P46600	8253077		25215497	PBM	3702	Arabidopsis thaliana	HAT1	8	1000.0	https://jaspar.elixir.no/matrix/MA1024.2/
+CORE	plants	MA1026.3	MA1026	3	ATHB-15	Homeo domain factors	HD-ZIP	Q9ZU11	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ATHB-15	13	590.0	https://jaspar.elixir.no/matrix/MA1026.3/
+CORE	plants	MA1198.2	MA1198	2	HAT2	Homeo domain factors	HD-ZIP	P46601	8253077		27203113	DAP-seq	3702	Arabidopsis thaliana	HAT2	8	598.0	https://jaspar.elixir.no/matrix/MA1198.2/
+CORE	plants	MA1209.2	MA1209	2	ATHB-20	Homeo domain factors	HD-ZIP	Q8LAT0	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ATHB-20	8	230.0	https://jaspar.elixir.no/matrix/MA1209.2/
+CORE	plants	MA1210.3	MA1210	3	HAT22	Homeo domain factors	HD-ZIP	P46604	8253077		ReMap		3702	Arabidopsis thaliana	HAT22	9	3216.0	https://jaspar.elixir.no/matrix/MA1210.3/
+CORE	plants	MA1211.2	MA1211	2	ATHB-X	Homeo domain factors	HD-ZIP	A9Z1E8	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ATHB-X	9	595.0	https://jaspar.elixir.no/matrix/MA1211.2/
+CORE	plants	MA1212.2	MA1212	2	ATHB-13	Homeo domain factors	HD-ZIP	Q8LC03	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ATHB-13	8	600.0	https://jaspar.elixir.no/matrix/MA1212.2/
+CORE	plants	MA1214.2	MA1214	2	ATHB-40	Homeo domain factors	HD-ZIP	O23208	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ATHB-40	11	600.0	https://jaspar.elixir.no/matrix/MA1214.2/
+CORE	plants	MA1215.2	MA1215	2	ATHB-53	Homeo domain factors	HD-ZIP	Q9LVR0	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ATHB-53	9	599.0	https://jaspar.elixir.no/matrix/MA1215.2/
+CORE	plants	MA1327.3	MA1327	3	ATHB-23	Homeo domain factors	HD-ZIP	Q8LFD3	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ATHB-23	7	2432.0	https://jaspar.elixir.no/matrix/MA1327.3/
+CORE	plants	MA1369.2	MA1369	2	HDG1	Homeo domain factors	HD-ZIP	Q9M2E8	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	HDG1	10	599.0	https://jaspar.elixir.no/matrix/MA1369.2/
+CORE	plants	MA1375.2	MA1375	2	ANL2	Homeo domain factors	HD-ZIP	Q0WV12	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	ANL2	10	598.0	https://jaspar.elixir.no/matrix/MA1375.2/
+CORE	plants	MA1406.2	MA1406	2	ATHB-4	Homeo domain factors	HD-ZIP	P92953	11247607		28805249	PBM	3702	Arabidopsis thaliana	ATHB-4	9	100000.0	https://jaspar.elixir.no/matrix/MA1406.2/
+CORE	plants	MA1757.2	MA1757	2	HDG7	Homeo domain factors	HD-ZIP	Q9LTK3	16778018		27203113	DAP-seq	3702	Arabidopsis thaliana	HDG7	10	999.0	https://jaspar.elixir.no/matrix/MA1757.2/
+CORE	plants	MA1824.2	MA1824	2	Zm00001d005692	Homeo domain factors	HD-ZIP	C0PNY4	8253077		33037196	ChIP-seq	4577	Zea mays	Zm00001d005692	8	3256.0	https://jaspar.elixir.no/matrix/MA1824.2/
+CORE	plants	MA1213.3	MA1213	3	ZHD3	Homeo domain factors	PLINC	O64722	11247607		ReMap		3702	Arabidopsis thaliana	ZHD3	9	7497.0	https://jaspar.elixir.no/matrix/MA1213.3/
+CORE	plants	MA1326.2	MA1326	2	ZHD5	Homeo domain factors	PLINC	Q9FRL5	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ZHD5	8	600.0	https://jaspar.elixir.no/matrix/MA1326.2/
+CORE	plants	MA1329.3	MA1329	3	ZHD1	Homeo domain factors	PLINC	Q9SB61	11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ZHD1	9	2472.0	https://jaspar.elixir.no/matrix/MA1329.3/
+CORE	plants	MA1330.2	MA1330	2	ZHD6	Homeo domain factors	PLINC		11247607		27203113	DAP-seq	3702	Arabidopsis thaliana	ZHD6	12	600.0	https://jaspar.elixir.no/matrix/MA1330.2/
+CORE	plants	MA1807.2	MA1807	2	ZHD10	Homeo domain factors	PLINC	Q9FIW9	21059647		27203113	DAP-seq	3702	Arabidopsis thaliana	ZHD10	8	1000.0	https://jaspar.elixir.no/matrix/MA1807.2/
+CORE	plants	MA0001.3	MA0001	3	AGL3	MADS box factors	Type II	P29383	8597661				3702	Arabidopsis thaliana	AGL3	10	95.0	https://jaspar.elixir.no/matrix/MA0001.3/
+CORE	plants	MA0005.3	MA0005	3	AG	MADS box factors	Type II	P17839	7901838				3702	Arabidopsis thaliana	AG	16	66.0	https://jaspar.elixir.no/matrix/MA0005.3/
+CORE	plants	MA0082.2	MA0082	2	squamosa	MADS box factors	Type II	Q38742	9826749				4151	Antirrhinum majus	squamosa	13	30.0	https://jaspar.elixir.no/matrix/MA0082.2/
+CORE	plants	MA0548.3	MA0548	3	AGL15	MADS box factors	Type II	Q38847	12743119				3702	Arabidopsis thaliana	AGL15	16	599.0	https://jaspar.elixir.no/matrix/MA0548.3/
+CORE	plants	MA0554.2	MA0554	2	SOC1	MADS box factors	Type II	O64645	8774892				3702	Arabidopsis thaliana	SOC1	13	888.0	https://jaspar.elixir.no/matrix/MA0554.2/
+CORE	plants	MA0555.2	MA0555	2	SVP	MADS box factors	Type II	Q9FVC1	8774892				3702	Arabidopsis thaliana	SVP	16	92.0	https://jaspar.elixir.no/matrix/MA0555.2/
+CORE	plants	MA0556.2	MA0556	2	AP3	MADS box factors	Type II	P35632	8774892				3702	Arabidopsis thaliana	AP3	13	291.0	https://jaspar.elixir.no/matrix/MA0556.2/
+CORE	plants	MA0558.2	MA0558	2	FLC	MADS box factors	Type II	Q5Q9J1	21464308	TF has several motif variants.			3702	Arabidopsis thaliana	FLC	14	275.0	https://jaspar.elixir.no/matrix/MA0558.2/
+CORE	plants	MA0563.2	MA0563	2	SEP3	MADS box factors	Type II	O22456	19033361				3702	Arabidopsis thaliana	SEP3	10	150.0	https://jaspar.elixir.no/matrix/MA0563.2/
+CORE	plants	MA0584.2	MA0584	2	SEP1	MADS box factors	Type II	P29382	8597661				3702	Arabidopsis thaliana	SEP1	13	51.0	https://jaspar.elixir.no/matrix/MA0584.2/
+CORE	plants	MA0585.2	MA0585	2	AGL1	MADS box factors	Type II	P29381	8597661				3702	Arabidopsis thaliana	AGL1	16	65.0	https://jaspar.elixir.no/matrix/MA0585.2/
+CORE	plants	MA1814.2	MA1814	2	RIN	MADS box factors	Type II	Q8S4L4	18363783				4081	Solanum lycopersicum	RIN	10	4823.0	https://jaspar.elixir.no/matrix/MA1814.2/
+CORE	plants	MA1015.2	MA1015	2	GATA12	Other C4 zinc finger-type factors	C4-GATA-related	P69781	12504119		24477691	PBM	3702	Arabidopsis thaliana	GATA12	6	1000.0	https://jaspar.elixir.no/matrix/MA1015.2/
+CORE	plants	MA1016.2	MA1016	2	GATA15	Other C4 zinc finger-type factors	C4-GATA-related	Q8LG10	12504119		25215497	PBM	3702	Arabidopsis thaliana	GATA15	4	1000.0	https://jaspar.elixir.no/matrix/MA1016.2/
+CORE	plants	MA1017.2	MA1017	2	GATA8	Other C4 zinc finger-type factors	C4-GATA-related	Q9SV30	12504119		25215497	PBM	3702	Arabidopsis thaliana	GATA8	5	1000.0	https://jaspar.elixir.no/matrix/MA1017.2/
+CORE	plants	MA1018.2	MA1018	2	GATA9	Other C4 zinc finger-type factors	C4-GATA-related	O82632	12504119		25215497	PBM	3702	Arabidopsis thaliana	GATA9	6	999.0	https://jaspar.elixir.no/matrix/MA1018.2/
+CORE	plants	MA1323.2	MA1323	2	GATA19	Other C4 zinc finger-type factors	C4-GATA-related	Q6QPM2	12504119		27203113	DAP-seq	3702	Arabidopsis thaliana	GATA19	9	202.0	https://jaspar.elixir.no/matrix/MA1323.2/
+CORE	plants	MA1325.2	MA1325	2	GATA14	Other C4 zinc finger-type factors	C4-GATA-related	Q9M1U2	12504119		27203113	DAP-seq	3702	Arabidopsis thaliana	GATA14	8	551.0	https://jaspar.elixir.no/matrix/MA1325.2/
+CORE	plants	MA1396.2	MA1396	2	GATA6	Other C4 zinc finger-type factors	C4-GATA-related	Q9SD38	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	GATA6	10	417.0	https://jaspar.elixir.no/matrix/MA1396.2/
+CORE	plants	MA1755.2	MA1755	2	GATA4	Other C4 zinc finger-type factors	C4-GATA-related	O49743	27203113		23795294	PBM	3702	Arabidopsis thaliana	GATA4	4	999.0	https://jaspar.elixir.no/matrix/MA1755.2/
+CORE	plants	MA0020.2	MA0020	2	Dof2	Other C4 zinc finger-type factors	DOF	Q41800	10074718			SELEX	4577	Zea mays	Dof2	5	21.0	https://jaspar.elixir.no/matrix/MA0020.2/
+CORE	plants	MA0973.2	MA0973	2	CDF2	Other C4 zinc finger-type factors	DOF	Q93ZL5	7995527		25215497	PBM	3702	Arabidopsis thaliana	CDF2	7	1000.0	https://jaspar.elixir.no/matrix/MA0973.2/
+CORE	plants	MA0974.3	MA0974	3	CDF3	Other C4 zinc finger-type factors	DOF	Q8LFV3	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	CDF3	8	1157.0	https://jaspar.elixir.no/matrix/MA0974.3/
+CORE	plants	MA0981.2	MA0981	2	DOF1.8	Other C4 zinc finger-type factors	DOF	Q84JQ8	10758479		25215497	PBM	3702	Arabidopsis thaliana	DOF1.8	4	999.0	https://jaspar.elixir.no/matrix/MA0981.2/
+CORE	plants	MA0982.2	MA0982	2	DOF2.4	Other C4 zinc finger-type factors	DOF	O80928	10758479		25215497	PBM	3702	Arabidopsis thaliana	DOF2.4	4	1000.0	https://jaspar.elixir.no/matrix/MA0982.2/
+CORE	plants	MA0983.2	MA0983	2	DOF5.6	Other C4 zinc finger-type factors	DOF	Q9FM03	10758479		25215497	PBM	3702	Arabidopsis thaliana	DOF5.6	4	1001.0	https://jaspar.elixir.no/matrix/MA0983.2/
+CORE	plants	MA0984.2	MA0984	2	DOF5.7	Other C4 zinc finger-type factors	DOF	Q9LSL6	10758479		24477691	PBM	3702	Arabidopsis thaliana	DOF5.7	5	1000.0	https://jaspar.elixir.no/matrix/MA0984.2/
+CORE	plants	MA0987.2	MA0987	2	PHYPADRAFT_140773	Other C4 zinc finger-type factors	DOF		10758479	No UniProt ID	25215497	PBM	3218	Physcomitrium patens	PHYPADRAFT_140773	4	1001.0	https://jaspar.elixir.no/matrix/MA0987.2/
+CORE	plants	MA0989.2	MA0989	2	PHYPADRAFT_153324	Other C4 zinc finger-type factors	DOF		10758479	No UniProt ID	25215497	PBM	3218	Physcomitrium patens	PHYPADRAFT_153324	5	1001.0	https://jaspar.elixir.no/matrix/MA0989.2/
+CORE	plants	MA1022.2	MA1022	2	PHYPADRAFT_38837	Other C4 zinc finger-type factors	DOF		10758479	No UniProt ID	25215497	PBM	3218	Physcomitrium patens	PHYPADRAFT_38837	4	1001.0	https://jaspar.elixir.no/matrix/MA1022.2/
+CORE	plants	MA1071.2	MA1071	2	DOF5.3	Other C4 zinc finger-type factors	DOF	Q84TE9	10758479		25215497	PBM	3702	Arabidopsis thaliana	DOF5.3	4	1001.0	https://jaspar.elixir.no/matrix/MA1071.2/
+CORE	plants	MA1267.2	MA1267	2	DOF5.8	Other C4 zinc finger-type factors	DOF	Q9FGD6	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF5.8	19	597.0	https://jaspar.elixir.no/matrix/MA1267.2/
+CORE	plants	MA1268.2	MA1268	2	CDF5	Other C4 zinc finger-type factors	DOF	Q9SEZ3	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	CDF5	21	596.0	https://jaspar.elixir.no/matrix/MA1268.2/
+CORE	plants	MA1269.2	MA1269	2	DOF4.5	Other C4 zinc finger-type factors	DOF	O49550	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF4.5	13	600.0	https://jaspar.elixir.no/matrix/MA1269.2/
+CORE	plants	MA1270.2	MA1270	2	DOF3.2	Other C4 zinc finger-type factors	DOF	Q9M1E6	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF3.2	16	600.0	https://jaspar.elixir.no/matrix/MA1270.2/
+CORE	plants	MA1272.3	MA1272	3	DOF2.2	Other C4 zinc finger-type factors	DOF	Q9ZV33	10758479		ReMap		3702	Arabidopsis thaliana	DOF2.2	6	1086.0	https://jaspar.elixir.no/matrix/MA1272.3/
+CORE	plants	MA1273.2	MA1273	2	DOF4.2	Other C4 zinc finger-type factors	DOF	Q9SUB1	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF4.2	11	598.0	https://jaspar.elixir.no/matrix/MA1273.2/
+CORE	plants	MA1275.2	MA1275	2	DOF1.6	Other C4 zinc finger-type factors	DOF	Q9SX97	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF1.6	8	600.0	https://jaspar.elixir.no/matrix/MA1275.2/
+CORE	plants	MA1276.2	MA1276	2	DOF3.5	Other C4 zinc finger-type factors	DOF	Q9SVC5	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF3.5	7	599.0	https://jaspar.elixir.no/matrix/MA1276.2/
+CORE	plants	MA1277.2	MA1277	2	DOF1.7	Other C4 zinc finger-type factors	DOF	O82155	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF1.7	11	595.0	https://jaspar.elixir.no/matrix/MA1277.2/
+CORE	plants	MA1278.2	MA1278	2	DOF3.4	Other C4 zinc finger-type factors	DOF	Q39088	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF3.4	17	600.0	https://jaspar.elixir.no/matrix/MA1278.2/
+CORE	plants	MA1279.2	MA1279	2	DOF1.5	Other C4 zinc finger-type factors	DOF	P68350	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF1.5	16	600.0	https://jaspar.elixir.no/matrix/MA1279.2/
+CORE	plants	MA1280.2	MA1280	2	DOF5.4	Other C4 zinc finger-type factors	DOF	Q8LDR0	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF5.4	7	600.0	https://jaspar.elixir.no/matrix/MA1280.2/
+CORE	plants	MA1281.2	MA1281	2	DOF5.1	Other C4 zinc finger-type factors	DOF	Q9LZ56	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF5.1	19	515.0	https://jaspar.elixir.no/matrix/MA1281.2/
+CORE	plants	MA1747.2	MA1747	2	DOF4.3	Other C4 zinc finger-type factors	DOF	Q9SUB0	10758479		27203113	DAP-seq	3702	Arabidopsis thaliana	DOF4.3	13	1000.0	https://jaspar.elixir.no/matrix/MA1747.2/
+CORE	plants	MA1823.2	MA1823	2	Zm00001d027846	Other C4 zinc finger-type factors	DOF	B4FDH4	10074718		33037196	ChIP-seq	4577	Zea mays	Zm00001d027846	8	987.0	https://jaspar.elixir.no/matrix/MA1823.2/
+CORE	plants	MA1673.2	MA1673	2	LBD18	Other C4 zinc finger-type factors	LBD	O22131	29681137		27203113	DAP-seq	3702	Arabidopsis thaliana	LBD18	8	5865.0	https://jaspar.elixir.no/matrix/MA1673.2/
+CORE	plants	MA2021.2	MA2021	2	LBD13	Other C4 zinc finger-type factors	LBD	Q9AT61	17913740		ReMap		3702	Arabidopsis thaliana	LBD13	8	1055.0	https://jaspar.elixir.no/matrix/MA2021.2/
+CORE	plants	MA2022.2	MA2022	2	LOB	Other C4 zinc finger-type factors	LBD	Q9FML4	17913740		ReMap		3702	Arabidopsis thaliana	LOB	13	795.0	https://jaspar.elixir.no/matrix/MA2022.2/
+CORE	plants	MA1794.2	MA1794	2	NLP7	RWP-RK		Q84TH9	23511481		27203113	DAP-seq	3702	Arabidopsis thaliana	NLP7	8	1001.0	https://jaspar.elixir.no/matrix/MA1794.2/
+CORE	plants	MA0121.2	MA0121	2	ARR10	Tryptophan cluster factors	GARP_ARR-B	O49397	12215502			SELEX	3702	Arabidopsis thaliana	ARR10	7	15.0	https://jaspar.elixir.no/matrix/MA0121.2/
+CORE	plants	MA0945.2	MA0945	2	ARR1	Tryptophan cluster factors	GARP_ARR-B	Q940D0	11135105		25215497	PBM	3702	Arabidopsis thaliana	ARR1	6	1000.0	https://jaspar.elixir.no/matrix/MA0945.2/
+CORE	plants	MA0948.2	MA0948	2	ARR18	Tryptophan cluster factors	GARP_ARR-B	Q9FGT7	25215497		25215497	PBM	3702	Arabidopsis thaliana	ARR18	7	999.0	https://jaspar.elixir.no/matrix/MA0948.2/
+CORE	plants	MA0949.2	MA0949	2	ARR2	Tryptophan cluster factors	GARP_ARR-B	Q9ZWJ9	25215497		25215497	PBM	3702	Arabidopsis thaliana	ARR2	8	1000.0	https://jaspar.elixir.no/matrix/MA0949.2/
+CORE	plants	MA1409.2	MA1409	2	OsRR22	Tryptophan cluster factors	GARP_ARR-B	Q5SML5	12610214		27931185	PBM	4530	Oryza sativa	OsRR22	9	100000.0	https://jaspar.elixir.no/matrix/MA1409.2/
+CORE	plants	MA1027.2	MA1027	2	KAN1	Tryptophan cluster factors	GARP_G2-like	Q93WJ9	24464295		24477691	PBM	3702	Arabidopsis thaliana	KAN1	6	1000.0	https://jaspar.elixir.no/matrix/MA1027.2/
+CORE	plants	MA1163.3	MA1163	3	PHL11	Tryptophan cluster factors	GARP_G2-like	C0SVS4	25215497		ReMap		3702	Arabidopsis thaliana	PHL11	10	2113.0	https://jaspar.elixir.no/matrix/MA1163.3/
+CORE	plants	MA1164.2	MA1164	2	HHO5	Tryptophan cluster factors	GARP_G2-like	F4JRB0	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	HHO5	8	600.0	https://jaspar.elixir.no/matrix/MA1164.2/
+CORE	plants	MA1165.3	MA1165	3	HHO6	Tryptophan cluster factors	GARP_G2-like	Q9FX84	25215497		ReMap		3702	Arabidopsis thaliana	HHO6	7	10595.0	https://jaspar.elixir.no/matrix/MA1165.3/
+CORE	plants	MA1166.2	MA1166	2	PHL12	Tryptophan cluster factors	GARP_G2-like	Q8VYI2	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	PHL12	12	105.0	https://jaspar.elixir.no/matrix/MA1166.2/
+CORE	plants	MA1167.2	MA1167	2	EFM	Tryptophan cluster factors	GARP_G2-like	Q9ZQ85	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	EFM	9	600.0	https://jaspar.elixir.no/matrix/MA1167.2/
+CORE	plants	MA1168.2	MA1168	2	MYR2	Tryptophan cluster factors	GARP_G2-like	Q9SQQ9	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYR2	8	598.0	https://jaspar.elixir.no/matrix/MA1168.2/
+CORE	plants	MA1383.2	MA1383	2	KAN2	Tryptophan cluster factors	GARP_G2-like	Q9C616	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	KAN2	10	214.0	https://jaspar.elixir.no/matrix/MA1383.2/
+CORE	plants	MA1385.2	MA1385	2	AT2G40260	Tryptophan cluster factors	GARP_G2-like		25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AT2G40260	10	600.0	https://jaspar.elixir.no/matrix/MA1385.2/
+CORE	plants	MA1386.3	MA1386	3	HHO3	Tryptophan cluster factors	GARP_G2-like	Q9FPE8	25215497		ReMap		3702	Arabidopsis thaliana	HHO3	8	2248.0	https://jaspar.elixir.no/matrix/MA1386.3/
+CORE	plants	MA1387.2	MA1387	2	HRS1	Tryptophan cluster factors	GARP_G2-like	Q9FX67	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	HRS1	12	596.0	https://jaspar.elixir.no/matrix/MA1387.2/
+CORE	plants	MA1388.2	MA1388	2	PHL2	Tryptophan cluster factors	GARP_G2-like	Q94A57	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	PHL2	7	600.0	https://jaspar.elixir.no/matrix/MA1388.2/
+CORE	plants	MA1389.2	MA1389	2	PHL1	Tryptophan cluster factors	GARP_G2-like	Q8GUN5	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	PHL1	12	600.0	https://jaspar.elixir.no/matrix/MA1389.2/
+CORE	plants	MA1390.3	MA1390	3	HHO2	Tryptophan cluster factors	GARP_G2-like	Q8VZS3	25215497		ReMap		3702	Arabidopsis thaliana	HHO2	8	1538.0	https://jaspar.elixir.no/matrix/MA1390.3/
+CORE	plants	MA1706.2	MA1706	2	AT1G14600	Tryptophan cluster factors	GARP_G2-like	Q700D9	24464295		31133749	PBM	3702	Arabidopsis thaliana	AT1G14600	8	1001.0	https://jaspar.elixir.no/matrix/MA1706.2/
+CORE	plants	MA1735.2	MA1735	2	AT2G38300	Tryptophan cluster factors	GARP_G2-like	Q8GYE4	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AT2G38300	10	1000.0	https://jaspar.elixir.no/matrix/MA1735.2/
+CORE	plants	MA1737.2	MA1737	2	AT5G05090	Tryptophan cluster factors	GARP_G2-like	Q9FF65	24477691		25215497	PBM	3702	Arabidopsis thaliana	AT5G05090	7	1001.0	https://jaspar.elixir.no/matrix/MA1737.2/
+CORE	plants	MA1830.2	MA1830	2	Zm00001d015407	Tryptophan cluster factors	GARP_G2-like	A0A060D7H5	24477691		33037196	ChIP-seq	4577	Zea mays	Zm00001d015407	16	556.0	https://jaspar.elixir.no/matrix/MA1830.2/
+CORE	plants	MA2023.2	MA2023	2	PHL4	Tryptophan cluster factors	GARP_G2-like	Q8GXC2	30327661		ReMap		3702	Arabidopsis thaliana	PHL4	10	187.0	https://jaspar.elixir.no/matrix/MA2023.2/
+CORE	plants	MA0034.2	MA0034	2	Gam1	Tryptophan cluster factors	MYB	Q96464	10069063			SELEX	4513	Hordeum vulgare	Gam1	8	25.0	https://jaspar.elixir.no/matrix/MA0034.2/
+CORE	plants	MA0575.2	MA0575	2	MYB77	Tryptophan cluster factors	MYB	Q9SN12	9628022			SELEX	3702	Arabidopsis thaliana	MYB77	9	100.0	https://jaspar.elixir.no/matrix/MA0575.2/
+CORE	plants	MA0576.2	MA0576	2	RAX3	Tryptophan cluster factors	MYB	Q9M2Y9	9628022			SELEX	3702	Arabidopsis thaliana	RAX3	12	100.0	https://jaspar.elixir.no/matrix/MA0576.2/
+CORE	plants	MA1030.2	MA1030	2	P0510F09.23	Tryptophan cluster factors	MYB	Q5N9C9	22197883		25215497	PBM	39947	Oryza sativa Japonica Group	P0510F09.23	7	1000.0	https://jaspar.elixir.no/matrix/MA1030.2/
+CORE	plants	MA1037.2	MA1037	2	MYB24	Tryptophan cluster factors	MYB	Q9SPG9	22197883		25215497	PBM	3702	Arabidopsis thaliana	MYB24	7	1000.0	https://jaspar.elixir.no/matrix/MA1037.2/
+CORE	plants	MA1038.2	MA1038	2	MYB3	Tryptophan cluster factors	MYB	Q9S9K9	22197883		25215497	PBM	3702	Arabidopsis thaliana	MYB3	8	1000.0	https://jaspar.elixir.no/matrix/MA1038.2/
+CORE	plants	MA1170.2	MA1170	2	MYB118	Tryptophan cluster factors	MYB	Q9LVW4	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB118	12	278.0	https://jaspar.elixir.no/matrix/MA1170.2/
+CORE	plants	MA1171.2	MA1171	2	MYB52	Tryptophan cluster factors	MYB	Q6R0C4	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB52	7	109.0	https://jaspar.elixir.no/matrix/MA1171.2/
+CORE	plants	MA1172.2	MA1172	2	MYB3R5	Tryptophan cluster factors	MYB	Q6R032	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB3R5	14	566.0	https://jaspar.elixir.no/matrix/MA1172.2/
+CORE	plants	MA1173.2	MA1173	2	MYB101	Tryptophan cluster factors	MYB	O80883	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB101	9	600.0	https://jaspar.elixir.no/matrix/MA1173.2/
+CORE	plants	MA1174.2	MA1174	2	MYB56	Tryptophan cluster factors	MYB	Q6R053	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB56	10	600.0	https://jaspar.elixir.no/matrix/MA1174.2/
+CORE	plants	MA1175.2	MA1175	2	MYB81	Tryptophan cluster factors	MYB	Q9SLH1	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB81	9	600.0	https://jaspar.elixir.no/matrix/MA1175.2/
+CORE	plants	MA1176.2	MA1176	2	MYB119	Tryptophan cluster factors	MYB	Q9FIM4	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB119	10	598.0	https://jaspar.elixir.no/matrix/MA1176.2/
+CORE	plants	MA1177.2	MA1177	2	MYB65	Tryptophan cluster factors	MYB	Q9FR97	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB65	8	599.0	https://jaspar.elixir.no/matrix/MA1177.2/
+CORE	plants	MA1178.3	MA1178	3	MYB3R1	Tryptophan cluster factors	MYB	Q9S7G7	25215497		ReMap		3702	Arabidopsis thaliana	MYB3R1	8	3557.0	https://jaspar.elixir.no/matrix/MA1178.3/
+CORE	plants	MA1179.2	MA1179	2	MYB1	Tryptophan cluster factors	MYB	Q42575	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB1	7	144.0	https://jaspar.elixir.no/matrix/MA1179.2/
+CORE	plants	MA1180.2	MA1180	2	MYB3R4	Tryptophan cluster factors	MYB	Q94FL9	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB3R4	12	595.0	https://jaspar.elixir.no/matrix/MA1180.2/
+CORE	plants	MA1181.2	MA1181	2	MYB113	Tryptophan cluster factors	MYB	Q9FNV9	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB113	10	586.0	https://jaspar.elixir.no/matrix/MA1181.2/
+CORE	plants	MA1292.2	MA1292	2	MYB27	Tryptophan cluster factors	MYB	Q9SCP1	22197883		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB27	12	596.0	https://jaspar.elixir.no/matrix/MA1292.2/
+CORE	plants	MA1293.2	MA1293	2	MYB57	Tryptophan cluster factors	MYB	Q9SSA1	22197883		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB57	10	597.0	https://jaspar.elixir.no/matrix/MA1293.2/
+CORE	plants	MA1294.2	MA1294	2	MYB62	Tryptophan cluster factors	MYB	Q9C9G7	22197883		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB62	9	440.0	https://jaspar.elixir.no/matrix/MA1294.2/
+CORE	plants	MA1391.3	MA1391	3	MYB33	Tryptophan cluster factors	MYB	Q8W1W6	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB33	10	622.0	https://jaspar.elixir.no/matrix/MA1391.3/
+CORE	plants	MA1392.3	MA1392	3	MYB98	Tryptophan cluster factors	MYB	Q9S7L2	25215497		ReMap		3702	Arabidopsis thaliana	MYB98	8	1019.0	https://jaspar.elixir.no/matrix/MA1392.3/
+CORE	plants	MA1393.3	MA1393	3	MYB70	Tryptophan cluster factors	MYB	O22179	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB70	7	1870.0	https://jaspar.elixir.no/matrix/MA1393.3/
+CORE	plants	MA1394.3	MA1394	3	MYB73	Tryptophan cluster factors	MYB	O23160	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB73	8	1066.0	https://jaspar.elixir.no/matrix/MA1394.3/
+CORE	plants	MA1762.2	MA1762	2	MYB10	Tryptophan cluster factors	MYB	Q9LTV4	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB10	10	1000.0	https://jaspar.elixir.no/matrix/MA1762.2/
+CORE	plants	MA1764.2	MA1764	2	MYB116	Tryptophan cluster factors	MYB	Q94FU0	22197883		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB116	10	1001.0	https://jaspar.elixir.no/matrix/MA1764.2/
+CORE	plants	MA1765.2	MA1765	2	MYB121	Tryptophan cluster factors	MYB	Q9LRU5	22197883		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB121	9	999.0	https://jaspar.elixir.no/matrix/MA1765.2/
+CORE	plants	MA1766.2	MA1766	2	MYB17	Tryptophan cluster factors	MYB	Q9M2D9	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB17	11	1000.0	https://jaspar.elixir.no/matrix/MA1766.2/
+CORE	plants	MA1767.2	MA1767	2	MYB23	Tryptophan cluster factors	MYB	Q96276	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB23	6	1000.0	https://jaspar.elixir.no/matrix/MA1767.2/
+CORE	plants	MA1768.2	MA1768	2	MYB30	Tryptophan cluster factors	MYB	Q9SCU7	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB30	12	999.0	https://jaspar.elixir.no/matrix/MA1768.2/
+CORE	plants	MA1769.2	MA1769	2	MYB39	Tryptophan cluster factors	MYB	Q8GWP0	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB39	12	1000.0	https://jaspar.elixir.no/matrix/MA1769.2/
+CORE	plants	MA1770.2	MA1770	2	MYB40	Tryptophan cluster factors	MYB	F4K6R6	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB40	10	1000.0	https://jaspar.elixir.no/matrix/MA1770.2/
+CORE	plants	MA1771.2	MA1771	2	MYB41	Tryptophan cluster factors	MYB	Q9M0J5	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB41	10	1000.0	https://jaspar.elixir.no/matrix/MA1771.2/
+CORE	plants	MA1772.2	MA1772	2	MYB43	Tryptophan cluster factors	MYB	Q9SPG7	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB43	12	999.0	https://jaspar.elixir.no/matrix/MA1772.2/
+CORE	plants	MA1773.2	MA1773	2	MYB51	Tryptophan cluster factors	MYB	O49782	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB51	11	1000.0	https://jaspar.elixir.no/matrix/MA1773.2/
+CORE	plants	MA1774.2	MA1774	2	MYB60	Tryptophan cluster factors	MYB	Q8GYP5	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB60	10	1000.0	https://jaspar.elixir.no/matrix/MA1774.2/
+CORE	plants	MA1775.2	MA1775	2	MYB61	Tryptophan cluster factors	MYB	Q8VZQ2	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB61	8	1001.0	https://jaspar.elixir.no/matrix/MA1775.2/
+CORE	plants	MA1777.2	MA1777	2	MYB74	Tryptophan cluster factors	MYB	Q9M0Y5	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB74	11	1000.0	https://jaspar.elixir.no/matrix/MA1777.2/
+CORE	plants	MA1778.2	MA1778	2	MYB80	Tryptophan cluster factors	MYB	Q9XHV0	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB80	12	1000.0	https://jaspar.elixir.no/matrix/MA1778.2/
+CORE	plants	MA1779.2	MA1779	2	MYB83	Tryptophan cluster factors	MYB	Q9C6U1	25220462		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB83	8	1001.0	https://jaspar.elixir.no/matrix/MA1779.2/
+CORE	plants	MA1780.2	MA1780	2	MYB92	Tryptophan cluster factors	MYB	Q9SBF3	9628022		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB92	7	1000.0	https://jaspar.elixir.no/matrix/MA1780.2/
+CORE	plants	MA1781.2	MA1781	2	MYB94	Tryptophan cluster factors	MYB	Q9SN78	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB94	10	1000.0	https://jaspar.elixir.no/matrix/MA1781.2/
+CORE	plants	MA1829.2	MA1829	2	Zm00001d035604	Tryptophan cluster factors	MYB	A0A1D6LHJ4	31009122		33037196	ChIP-seq	4577	Zea mays	Zm00001d035604	7	284.0	https://jaspar.elixir.no/matrix/MA1829.2/
+CORE	plants	MA2007.2	MA2007	2	MYB107	Tryptophan cluster factors	MYB	Q9LDI5	9628022		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB107	8	580.0	https://jaspar.elixir.no/matrix/MA2007.2/
+CORE	plants	MA2008.2	MA2008	2	MYB99	Tryptophan cluster factors	MYB	Q9SNW9	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB99	8	1023.0	https://jaspar.elixir.no/matrix/MA2008.2/
+CORE	plants	MA2024.2	MA2024	2	MYB63	Tryptophan cluster factors	MYB	Q6R0A6	19122102		ReMap		3702	Arabidopsis thaliana	MYB63	11	119.0	https://jaspar.elixir.no/matrix/MA2024.2/
+CORE	plants	MA2025.2	MA2025	2	MYB93	Tryptophan cluster factors	MYB	Q9S9Z2	32246506		ReMap		3702	Arabidopsis thaliana	MYB93	8	533.0	https://jaspar.elixir.no/matrix/MA2025.2/
+CORE	plants	MA2026.2	MA2026	2	MYB108	Tryptophan cluster factors	MYB	Q9LDE1	26484765		ReMap		3702	Arabidopsis thaliana	MYB108	10	108.0	https://jaspar.elixir.no/matrix/MA2026.2/
+CORE	plants	MA2027.2	MA2027	2	MYB44	Tryptophan cluster factors	MYB	Q9FDW1	25220462		ReMap		3702	Arabidopsis thaliana	MYB44	9	673.0	https://jaspar.elixir.no/matrix/MA2027.2/
+CORE	plants	MA2028.2	MA2028	2	MYB49	Tryptophan cluster factors	MYB	Q9SPG6	26484765		ReMap		3702	Arabidopsis thaliana	MYB49	11	188.0	https://jaspar.elixir.no/matrix/MA2028.2/
+CORE	plants	MA2029.2	MA2029	2	MYB88	Tryptophan cluster factors	MYB	F4IRB4	26484765		ReMap		3702	Arabidopsis thaliana	MYB88	9	168.0	https://jaspar.elixir.no/matrix/MA2029.2/
+CORE	plants	MA2030.2	MA2030	2	MYB96	Tryptophan cluster factors	MYB	Q24JK1	26484765		ReMap		3702	Arabidopsis thaliana	MYB96	11	133.0	https://jaspar.elixir.no/matrix/MA2030.2/
+CORE	plants	MA2041.2	MA2041	2	MYB13	Tryptophan cluster factors	MYB	Q9LNC9	19122102		ReMap		3702	Arabidopsis thaliana	MYB13	10	1148.0	https://jaspar.elixir.no/matrix/MA2041.2/
+CORE	plants	MA2042.2	MA2042	2	MYB58	Tryptophan cluster factors	MYB	Q9SA47	26484765		ReMap		3702	Arabidopsis thaliana	MYB58	9	1551.0	https://jaspar.elixir.no/matrix/MA2042.2/
+CORE	plants	MA0579.2	MA0579	2	CDC5	Tryptophan cluster factors	MYB-related	P92948	8917598			SELEX	3702	Arabidopsis thaliana	CDC5	9	100.0	https://jaspar.elixir.no/matrix/MA0579.2/
+CORE	plants	MA1182.2	MA1182	2	RVE8	Tryptophan cluster factors	MYB-related	Q8RWU3	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	RVE8	9	593.0	https://jaspar.elixir.no/matrix/MA1182.2/
+CORE	plants	MA1183.2	MA1183	2	RVE6	Tryptophan cluster factors	MYB-related	Q8H0W3	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	RVE6	9	596.0	https://jaspar.elixir.no/matrix/MA1183.2/
+CORE	plants	MA1184.2	MA1184	2	RVE1	Tryptophan cluster factors	MYB-related	F4KGY6	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	RVE1	9	600.0	https://jaspar.elixir.no/matrix/MA1184.2/
+CORE	plants	MA1185.2	MA1185	2	LHY	Tryptophan cluster factors	MYB-related	F4HQG9	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	LHY	9	599.0	https://jaspar.elixir.no/matrix/MA1185.2/
+CORE	plants	MA1186.2	MA1186	2	YAB4	Tryptophan cluster factors	MYB-related	Q9M9A3	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	YAB4	11	599.0	https://jaspar.elixir.no/matrix/MA1186.2/
+CORE	plants	MA1187.2	MA1187	2	RVE4	Tryptophan cluster factors	MYB-related	Q6R0G4	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	RVE4	9	561.0	https://jaspar.elixir.no/matrix/MA1187.2/
+CORE	plants	MA1189.2	MA1189	2	AT5G61620	Tryptophan cluster factors	MYB-related	Q9FKF9	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AT5G61620	14	599.0	https://jaspar.elixir.no/matrix/MA1189.2/
+CORE	plants	MA1190.2	MA1190	2	RVE5	Tryptophan cluster factors	MYB-related	C0SVG5	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	RVE5	9	599.0	https://jaspar.elixir.no/matrix/MA1190.2/
+CORE	plants	MA1191.2	MA1191	2	RVE7L	Tryptophan cluster factors	MYB-related	F4J2J6	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	RVE7L	9	599.0	https://jaspar.elixir.no/matrix/MA1191.2/
+CORE	plants	MA1192.2	MA1192	2	DIV1	Tryptophan cluster factors	MYB-related		25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	DIV1	11	580.0	https://jaspar.elixir.no/matrix/MA1192.2/
+CORE	plants	MA1193.2	MA1193	2	AT2G38090	Tryptophan cluster factors	MYB-related		25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AT2G38090	13	64.0	https://jaspar.elixir.no/matrix/MA1193.2/
+CORE	plants	MA1194.2	MA1194	2	AT3G10580	Tryptophan cluster factors	MYB-related		25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AT3G10580	14	140.0	https://jaspar.elixir.no/matrix/MA1194.2/
+CORE	plants	MA1195.2	MA1195	2	AT5G56840	Tryptophan cluster factors	MYB-related		25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AT5G56840	14	600.0	https://jaspar.elixir.no/matrix/MA1195.2/
+CORE	plants	MA1196.2	MA1196	2	AT5G05790	Tryptophan cluster factors	MYB-related		25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AT5G05790	14	587.0	https://jaspar.elixir.no/matrix/MA1196.2/
+CORE	plants	MA1397.2	MA1397	2	AT1G74840	Tryptophan cluster factors	MYB-related		25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AT1G74840	9	600.0	https://jaspar.elixir.no/matrix/MA1397.2/
+CORE	plants	MA1398.3	MA1398	3	KUA1	Tryptophan cluster factors	MYB-related	Q9LVS0	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	KUA1	8	1817.0	https://jaspar.elixir.no/matrix/MA1398.3/
+CORE	plants	MA1400.2	MA1400	2	AT1G19000	Tryptophan cluster factors	MYB-related		25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AT1G19000	13	599.0	https://jaspar.elixir.no/matrix/MA1400.2/
+CORE	plants	MA1401.2	MA1401	2	RVE7	Tryptophan cluster factors	MYB-related	B3H5A8	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	RVE7	9	597.0	https://jaspar.elixir.no/matrix/MA1401.2/
+CORE	plants	MA1408.2	MA1408	2	FaEOBII	Tryptophan cluster factors	MYB-related		22197883		25931522	PBM	3747	Fragaria x ananassa	FaEOBII	8	100000.0	https://jaspar.elixir.no/matrix/MA1408.2/
+CORE	plants	MA1793.2	MA1793	2	NID1	Tryptophan cluster factors	MYB-related	Q84TG2	27203113		25215497	PBM	3702	Arabidopsis thaliana	NID1	6	1000.0	https://jaspar.elixir.no/matrix/MA1793.2/
+CORE	plants	MA1802.2	MA1802	2	TRP5	Tryptophan cluster factors	MYB-related	Q6R0E3	15364931		31133749	PBM	3702	Arabidopsis thaliana	TRP5	7	999.0	https://jaspar.elixir.no/matrix/MA1802.2/
+CORE	plants	MA1812.2	MA1812	2	ASR1	Tryptophan cluster factors	MYB-related	A0A3Q7EM19	15101820		24423251	ChIP-seq	4081	Solanum lycopersicum	ASR1	9	156.0	https://jaspar.elixir.no/matrix/MA1812.2/
+CORE	plants	MA1825.2	MA1825	2	Zm00001d044409	Tryptophan cluster factors	MYB-related	A0A1D6NLI6	10652136		33037196	ChIP-seq	4577	Zea mays	Zm00001d044409	6	3123.0	https://jaspar.elixir.no/matrix/MA1825.2/
+CORE	plants	MA2031.2	MA2031	2	AT5G04760	Tryptophan cluster factors	MYB-related	Q9LZ21	25215497		ReMap		3702	Arabidopsis thaliana	AT5G04760	7	4175.0	https://jaspar.elixir.no/matrix/MA2031.2/
+CORE	plants	MA2032.2	MA2032	2	TRB1	Tryptophan cluster factors	MYB-related	Q8VWK4	26597966		ReMap		3702	Arabidopsis thaliana	TRB1	9	4943.0	https://jaspar.elixir.no/matrix/MA2032.2/
+CORE	plants	MA1208.2	MA1208	2	GT-2	Tryptophan cluster factors	Trihelix	Q39117	10437822		27203113	DAP-seq	3702	Arabidopsis thaliana	GT-2	11	598.0	https://jaspar.elixir.no/matrix/MA1208.2/
+CORE	plants	MA1365.3	MA1365	3	AT5G47660	Tryptophan cluster factors	Trihelix	Q9FGJ1	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	AT5G47660	7	5429.0	https://jaspar.elixir.no/matrix/MA1365.3/
+CORE	plants	MA1366.2	MA1366	2	DF1	Tryptophan cluster factors	Trihelix	Q9C6K3	2255908		27203113	DAP-seq	3702	Arabidopsis thaliana	DF1	8	480.0	https://jaspar.elixir.no/matrix/MA1366.2/
+CORE	plants	MA1368.3	MA1368	3	GT-4	Tryptophan cluster factors	Trihelix	Q9LU92	20717979		27203113	DAP-seq	3702	Arabidopsis thaliana	GT-4	12	646.0	https://jaspar.elixir.no/matrix/MA1368.3/
+CORE	plants	MA1661.2	MA1661	2	GTL1	Tryptophan cluster factors	Trihelix	A0A1P8ATX4	21169508		27203113	DAP-seq	3702	Arabidopsis thaliana	GTL1	8	1073.0	https://jaspar.elixir.no/matrix/MA1661.2/
+CORE	plants	MA1662.2	MA1662	2	AT3G10030	Tryptophan cluster factors	Trihelix	Q94JR1	31133749		27203113	DAP-seq	3702	Arabidopsis thaliana	AT3G10030	8	1010.0	https://jaspar.elixir.no/matrix/MA1662.2/
+CORE	plants	MA2039.2	MA2039	2	ASIL2	Tryptophan cluster factors	Trihelix	Q9LJG8	25215497		ReMap		3702	Arabidopsis thaliana	ASIL2	9	1399.0	https://jaspar.elixir.no/matrix/MA2039.2/
+CORE	plants	MA2040.2	MA2040	2	ENAP2	Tryptophan cluster factors	Trihelix	F4K0Q7	25215497	Also known as VFP5	ReMap		3702	Arabidopsis thaliana	ENAP2	9	2298.0	https://jaspar.elixir.no/matrix/MA2040.2/
+CORE	plants	MA0988.2	MA0988	2	PHYPADRAFT_143875	Basic helix-loop-helix factors (bHLH)	bHLH	A9TDF9	21335373		25215497	PBM	3218	Physcomitrium patens	PHYPADRAFT_143875	6	1000.0	https://jaspar.elixir.no/matrix/MA0988.2/
+CORE	plants	MA1011.2	MA1011	2	PHYPADRAFT_72483	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		25215497	PBM	3218	Physcomitrium patens	PHYPADRAFT_72483	6	999.0	https://jaspar.elixir.no/matrix/MA1011.2/
+CORE	plants	MA1021.2	MA1021	2	PHYPADRAFT_48267	Basic helix-loop-helix factors (bHLH)	bHLH		21335373		25215497	PBM	3218	Physcomitrium patens	PHYPADRAFT_48267	7	1001.0	https://jaspar.elixir.no/matrix/MA1021.2/
+CORE	plants	MA2478.1	MA2478	1	PK13314.1	TCP			25215497	Validated by inference and motif similarity with TCP20 (MA1065)	31133749	PBM	3483	Cannabis sativa	PK13314.1	8	998.0	https://jaspar.elixir.no/matrix/MA2478.1/
+CORE	plants	MA2481.1	MA2481	1	PK12011.1	Tryptophan cluster factors	MYB		25215497	Validated by inference and motif similarity with MYB3R1 (MA1178)	31133749	PBM	3483	Cannabis sativa	PK12011.1	5	998.0	https://jaspar.elixir.no/matrix/MA2481.1/
+CORE	plants	MA2482.1	MA2482	1	PK27693.1				25215497	Validated by inference and motif similarity with AT2G38090 (MA1193)	31133749	PBM	3483	Cannabis sativa	PK27693.1	5	999.0	https://jaspar.elixir.no/matrix/MA2482.1/
+CORE	plants	MA2483.1	MA2483	1	PK20543.1	Tryptophan cluster factors	Trihelix		10437822	Validated by inference and motif similarity with GT-1 (MA1020)	31133749	PBM	3483	Cannabis sativa	PK20543.1	6	998.0	https://jaspar.elixir.no/matrix/MA2483.1/
+CORE	plants	MA0054.1	MA0054	1	myb.Ph3	Tryptophan cluster factors	MYB	Q02994	7737128			SELEX	4102	Petunia x hybrida	myb.Ph3	9	70.0	https://jaspar.elixir.no/matrix/MA0054.1/
+CORE	plants	MA0955.2	MA0955	2	POPTR_0002s00440g	C3H(C),C2HC zinc-fingers like factors	SBP		16554053		25215497	PBM	3694	Populus trichocarpa	POPTR_0002s00440g	6	999.0	https://jaspar.elixir.no/matrix/MA0955.2/
+CORE	plants	MA0559.1	MA0559	1	PI	MADS box factors	Type II	P48007	8774892			ChIP-seq	3702	Arabidopsis thaliana	PI	14	558.0	https://jaspar.elixir.no/matrix/MA0559.1/
+CORE	plants	MA0574.1	MA0574	1	MYB15	Tryptophan cluster factors	MYB	Q9LTC4	9628022			SELEX	3702	Arabidopsis thaliana	MYB15	13	100.0	https://jaspar.elixir.no/matrix/MA0574.1/
+CORE	plants	MA0578.1	MA0578	1	SPL8	C3H(C),C2HC zinc-fingers like factors	SBP	Q8GXL3	16095614			SELEX	3702	Arabidopsis thaliana	SPL8	16	30.0	https://jaspar.elixir.no/matrix/MA0578.1/
+CORE	plants	MA0940.1	MA0940	1	AP1	MADS box factors	Type II	P35631	8774892		25361952	ChIP-seq	3702	Arabidopsis thaliana	AP1	13	1622.0	https://jaspar.elixir.no/matrix/MA0940.1/
+CORE	plants	MA0972.1	MA0972	1	CCA1	Tryptophan cluster factors	MYB-related	P92973	19218364		24477691	PBM	3702	Arabidopsis thaliana	CCA1	8	999.0	https://jaspar.elixir.no/matrix/MA0972.1/
+CORE	plants	MA1012.1	MA1012	1	AGL27	MADS box factors	Type II	Q9AT76	24067612		25361952	ChIP-seq	3702	Arabidopsis thaliana	AGL27	14	142.0	https://jaspar.elixir.no/matrix/MA1012.1/
+CORE	plants	MA1036.1	MA1036	1	MYB111	Tryptophan cluster factors	MYB	Q9FJ07	22197883		24477691	PBM	3702	Arabidopsis thaliana	MYB111	8	1000.0	https://jaspar.elixir.no/matrix/MA1036.1/
+CORE	plants	MA1039.1	MA1039	1	MYB4	Tryptophan cluster factors	MYB	Q9SZP1	22197883		25215497	PBM	3702	Arabidopsis thaliana	MYB4	8	999.0	https://jaspar.elixir.no/matrix/MA1039.1/
+CORE	plants	MA1040.1	MA1040	1	MYB46	Tryptophan cluster factors	MYB	Q9LXV2	22197883		24477691	PBM	3702	Arabidopsis thaliana	MYB46	8	1000.0	https://jaspar.elixir.no/matrix/MA1040.1/
+CORE	plants	MA1041.1	MA1041	1	MYB55	Tryptophan cluster factors	MYB	Q9M118	22197883		24477691	PBM	3702	Arabidopsis thaliana	MYB55	8	1000.0	https://jaspar.elixir.no/matrix/MA1041.1/
+CORE	plants	MA1042.1	MA1042	1	MYB59	Tryptophan cluster factors	MYB	Q4JL84	22197883		24477691	PBM	3702	Arabidopsis thaliana	MYB59	8	999.0	https://jaspar.elixir.no/matrix/MA1042.1/
+CORE	plants	MA1169.1	MA1169	1	MYB105	Tryptophan cluster factors	MYB	Q9SEZ4	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	MYB105	13	95.0	https://jaspar.elixir.no/matrix/MA1169.1/
+CORE	plants	MA1188.1	MA1188	1	At3g11280	Tryptophan cluster factors	MYB-related	Q9C773	25215497		27203113	DAP-seq	3702	Arabidopsis thaliana	At3g11280	14	582.0	https://jaspar.elixir.no/matrix/MA1188.1/
+CORE	plants	MA1199.1	MA1199	1	AGL16	MADS box factors	Type II	A2RVQ5	12743119		27203113	DAP-seq	3702	Arabidopsis thaliana	AGL16	15	418.0	https://jaspar.elixir.no/matrix/MA1199.1/
+CORE	plants	MA1203.1	MA1203	1	AGL63	MADS box factors	Type II	Q9SA07	12743119		27203113	DAP-seq	3702	Arabidopsis thaliana	AGL63	15	597.0	https://jaspar.elixir.no/matrix/MA1203.1/
+CORE	plants	MA1204.1	MA1204	1	AGL13	MADS box factors	Type II	Q38837	12743119		27203113	DAP-seq	3702	Arabidopsis thaliana	AGL13	18	219.0	https://jaspar.elixir.no/matrix/MA1204.1/
+CORE	plants	MA1205.1	MA1205	1	AGL6	MADS box factors	Type II	P29386	12743119		27203113	DAP-seq	3702	Arabidopsis thaliana	AGL6	19	482.0	https://jaspar.elixir.no/matrix/MA1205.1/
+CORE	plants	MA1352.1	MA1352	1	TRP1	Tryptophan cluster factors	MYB-related	Q8L7L8	26597966		27203113	DAP-seq	3702	Arabidopsis thaliana	TRP1	21	307.0	https://jaspar.elixir.no/matrix/MA1352.1/
+CORE	plants	MA1354.1	MA1354	1	AT4G12670	Tryptophan cluster factors	MYB-related	Q700D7	26597966		27203113	DAP-seq	3702	Arabidopsis thaliana	AT4G12670	29	42.0	https://jaspar.elixir.no/matrix/MA1354.1/
+CORE	plants	MA1356.1	MA1356	1	TRP2	Tryptophan cluster factors	MYB-related	Q9SNB9	26597966		27203113	DAP-seq	3702	Arabidopsis thaliana	TRP2	21	425.0	https://jaspar.elixir.no/matrix/MA1356.1/
+CORE	plants	MA1738.1	MA1738	1	ATMYB31	Tryptophan cluster factors	MYB	Q9CA52	26484765		27203113	DAP-seq	3702	Arabidopsis thaliana	ATMYB31	15	1000.0	https://jaspar.elixir.no/matrix/MA1738.1/
+CORE	plants	MA2459.1	MA2459	1	EDF3	B3	RAV	Q9LS06	9862967	Validated by inference and motif similarity with RAV1 (MA0582)	25215497	PBM	3702	Arabidopsis thaliana	EDF3	8	999.0	https://jaspar.elixir.no/matrix/MA2459.1/
+CORE	plants	MA2460.1	MA2460	1	MGH6.1	GCM domain factors	NAC	Q9LSI4	24914054	Validated by inference and motif similarity with NAC094 (MA2387)	27203113	DAP-seq	3702	Arabidopsis thaliana	MGH6.1	17	1000.0	https://jaspar.elixir.no/matrix/MA2460.1/
+CORE	plants	MA2461.1	MA2461	1	WOX13	Homeo domain factors	WOX	O81788	32376862		25215497	PBM	3702	Arabidopsis thaliana	WOX13	8	1000.0	https://jaspar.elixir.no/matrix/MA2461.1/
+CORE	plants	MA2344.1	MA2344	1	REV	Homeo domain factors	HD-ZIP	Q9SE43	22578006		GTRD	ChIP-seq	3702	Arabidopsis thaliana	REV	14	385.0	https://jaspar.elixir.no/matrix/MA2344.1/
+CORE	plants	MA2471.1	MA2471	1	SPCH	Basic helix-loop-helix factors (bHLH)	bHLH	Q700C7	28507175		GTRD	ChIP-seq	3702	Arabidopsis thaliana	SPCH	6	9813.0	https://jaspar.elixir.no/matrix/MA2471.1/
+CORE	plants	MA2472.1	MA2472	1	AT3G12910	GCM domain factors	NAC	Q9LSI4	24914054	Validated by inference and motif similarity with NAC094 (MA2387)	27203113	DAP-seq	3702	Arabidopsis thaliana	AT3G12910	17	1000.0	https://jaspar.elixir.no/matrix/MA2472.1/
+CORE	plants	MA2474.1	MA2474	1	HMGB10	Homeo domain factors	ARID	Q9LTT3	17114349		27203113	DAP-seq	3702	Arabidopsis thaliana	HMGB10	6	1000.0	https://jaspar.elixir.no/matrix/MA2474.1/
+CORE	plants	MA2476.1	MA2476	1	KNAT7	Homeo domain factors	TALE-type HD	Q9FPQ8	19442701		25220462	PBM	3702	Arabidopsis thaliana	KNAT7	8	1000.0	https://jaspar.elixir.no/matrix/MA2476.1/
+CORE	plants	MA2477.1	MA2477	1	NGA4	B3	RAV	O82595	9862967		ReMap		3702	Arabidopsis thaliana	NGA4	8	287.0	https://jaspar.elixir.no/matrix/MA2477.1/
+CORE	plants	MA1672.2	MA1672	2	GBF2	Basic leucine zipper factors (bZIP)	Group G	P42775	1563344		27203113	PBM	3702	Arabidopsis thaliana	GBF2	9	7922.0	https://jaspar.elixir.no/matrix/MA1672.2/
+CORE	plants	MA1742.2	MA1742	2	BIZP18	Basic leucine zipper factors (bZIP)	Group I	O22873	33430325		27203113	DAP-seq	3702	Arabidopsis thaliana	BIZP18	10	1000.0	https://jaspar.elixir.no/matrix/MA1742.2/
+CORE	plants	MA0586.3	MA0586	3	SPL14	C3H(C),C2HC zinc-fingers like factors	SBP	Q8RY95	18302343		27203113	DAP-seq	3702	Arabidopsis thaliana	SPL14	7	583.0	https://jaspar.elixir.no/matrix/MA0586.3/
+CORE	plants	MA1056.2	MA1056	2	SPL11	C3H(C),C2HC zinc-fingers like factors	SBP	Q9FZK0	16554053		25215497	PBM	3702	Arabidopsis thaliana	SPL11	8	1000.0	https://jaspar.elixir.no/matrix/MA1056.2/
+CORE	plants	MA1057.2	MA1057	2	SPL12	C3H(C),C2HC zinc-fingers like factors	SBP	Q9S7P5	16554053		25215497	PBM	3702	Arabidopsis thaliana	SPL12	6	1000.0	https://jaspar.elixir.no/matrix/MA1057.2/
+CORE	plants	MA1058.2	MA1058	2	SPL4	C3H(C),C2HC zinc-fingers like factors	SBP	Q9S7A9	16554053		25215497	PBM	3702	Arabidopsis thaliana	SPL4	5	1000.0	https://jaspar.elixir.no/matrix/MA1058.2/
+CORE	plants	MA1059.3	MA1059	3	SPL5	C3H(C),C2HC zinc-fingers like factors	SBP	Q9S758	16554053		27203113	DAP-seq	3702	Arabidopsis thaliana	SPL5	9	598.0	https://jaspar.elixir.no/matrix/MA1059.3/
+CORE	plants	MA1060.2	MA1060	2	SPL7	C3H(C),C2HC zinc-fingers like factors	SBP	Q8S9G8	16554053		24477691	PBM	3702	Arabidopsis thaliana	SPL7	6	1000.0	https://jaspar.elixir.no/matrix/MA1060.2/
+CORE	plants	MA1320.2	MA1320	2	SPL15	C3H(C),C2HC zinc-fingers like factors	SBP	Q9M2Q6	16554053		27203113	DAP-seq	3702	Arabidopsis thaliana	SPL15	8	246.0	https://jaspar.elixir.no/matrix/MA1320.2/
+CORE	plants	MA1321.2	MA1321	2	SPL13A	C3H(C),C2HC zinc-fingers like factors	SBP	B9DI20	16554053		27203113	DAP-seq	3702	Arabidopsis thaliana	SPL13A	8	578.0	https://jaspar.elixir.no/matrix/MA1321.2/
+CORE	plants	MA1799.2	MA1799	2	SPL10	C3H(C),C2HC zinc-fingers like factors	SBP	Q8S9L0	16554053		25220462	PBM	3702	Arabidopsis thaliana	SPL10	6	999.0	https://jaspar.elixir.no/matrix/MA1799.2/
+CORE	plants	MA2479.1	MA2479	1	TCX5	CPP		Q9SZD1	25215497	Validated by inference and motif similarity with TCX6 (MA1380)	25215497	PBM	3702	Arabidopsis thaliana	TCX5	8	999.0	https://jaspar.elixir.no/matrix/MA2479.1/
+CORE	plants	MA0577.4	MA0577	4	SPL3	C3H(C),C2HC zinc-fingers like factors	SBP	P93015	10524240		16554053	SELEX	3702	Arabidopsis thaliana	SPL3	8	950.0	https://jaspar.elixir.no/matrix/MA0577.4/
+CORE	plants	MA1055.3	MA1055	3	SPL1	C3H(C),C2HC zinc-fingers like factors	SBP	Q9SMX9	16554053		24477691	SELEX	3702	Arabidopsis thaliana	SPL1	8	3663.0	https://jaspar.elixir.no/matrix/MA1055.3/
+CORE	plants	MA1322.3	MA1322	3	SPL9	C3H(C),C2HC zinc-fingers like factors	SBP	Q700W2	16554053		10524240	SELEX	3702	Arabidopsis thaliana	SPL9	7	2116.0	https://jaspar.elixir.no/matrix/MA1322.3/
+CORE	plants	MA1353.2	MA1353	2	AT1G72740	Tryptophan cluster factors	MYB-related	F4IEY4	26597966		27203113	DAP-seq	3702	Arabidopsis thaliana	AT1G72740	11	600.0	https://jaspar.elixir.no/matrix/MA1353.2/
+CORE	plants	MA1355.2	MA1355	2	TRB2	Tryptophan cluster factors	MYB-related	Q9FJW5	26597966		27203113	DAP-seq	3702	Arabidopsis thaliana	TRB2	11	598.0	https://jaspar.elixir.no/matrix/MA1355.2/
+CORE	plants	MA2498.1	MA2498	1	LSH1	HC3 zinc ribbon factors	ALOG	Q6NNI3	38412122	EMSA and DAP-seq made by same publication	38412122	DAP-seq	3702	Arabidopsis thaliana	LSH1	8	5169.0	https://jaspar.elixir.no/matrix/MA2498.1/
+CORE	plants	MA2499.1	MA2499	1	LSH2	HC3 zinc ribbon factors		Q9M836	38412122	EMSA and DAP-seq made by same publication	38412122	DAP-seq	3702	Arabidopsis thaliana	LSH2	9	7050.0	https://jaspar.elixir.no/matrix/MA2499.1/
+CORE	plants	MA2500.1	MA2500	1	LSH3	HC3 zinc ribbon factors		O82268	38412122	EMSA and DAP-seq made by same publication	38412122	DAP-seq	3702	Arabidopsis thaliana	LSH3	11	4064.0	https://jaspar.elixir.no/matrix/MA2500.1/
+CORE	plants	MA2502.1	MA2502	1	TMF	HC3 zinc ribbon factors			38412122	EMSA and DAP-seq made by same publication	38412122	DAP-seq	3702	Arabidopsis thaliana	TMF	8	4158.0	https://jaspar.elixir.no/matrix/MA2502.1/
+CORE	plants	MA2505.1	MA2505	1	bZIP59	Basic leucine zipper factors (bZIP)	bZIP	Q04088	35199374	Also known as PosF21	39536759	ChIP-seq	3702	Arabidopsis thaliana	bZIP59	12	861.0	https://jaspar.elixir.no/matrix/MA2505.1/
+CORE	plants	MA2634.1	MA2634	1	EIN3	EIL	EIL	O24606	15811366		36945593	ChIP-seq	3702	Arabidopsis thaliana	EIN3	15	321.0	https://jaspar.elixir.no/matrix/MA2634.1/
+CORE	plants	MA2635.1	MA2635	1	FUL	MADS box factors	Type II	Q38876	39475190	EMSA and DAP-seq made by same publication	39475190	DAP-seq	3702	Arabidopsis thaliana	FUL	16	1009.0	https://jaspar.elixir.no/matrix/MA2635.1/
+CORE	plants	MA2636.1	MA2636	1	FUL::AG	MADS box factors	Type II	Q38876::P17839	39475190	EMSA and DAP-seq made by same publication	39475190	DAP-seq	3702	Arabidopsis thaliana	FUL::AG	18	258.0	https://jaspar.elixir.no/matrix/MA2636.1/
+CORE	plants	MA2637.1	MA2637	1	FUL::AG::SEP3	MADS box factors	Type II	Q38876::P17839::O22456	39475190	EMSA and DAP-seq made by same publication	39475190	DAP-seq	3702	Arabidopsis thaliana	FUL::AG::SEP3	16	1427.0	https://jaspar.elixir.no/matrix/MA2637.1/
+CORE	plants	MA2638.1	MA2638	1	FUL::SEP3	MADS box factors	Type II	Q38876::O22456	39475190	EMSA and DAP-seq made by same publication	39475190	DAP-seq	3702	Arabidopsis thaliana	FUL::SEP3	16	423.0	https://jaspar.elixir.no/matrix/MA2638.1/
+CORE	plants	MA2639.1	MA2639	1	FUL::SOC1	MADS box factors	Type II	Q38876::O64645	39475190	EMSA and DAP-seq made by same publication	39475190	DAP-seq	3702	Arabidopsis thaliana	FUL::SOC1	12	1861.0	https://jaspar.elixir.no/matrix/MA2639.1/
+CORE	plants	MA1776.3	MA1776	3	MYB67	Tryptophan cluster factors	MYB	Q9LTW2	26484765	Also known as MBK21_8	39793584	DAP-seq	3702	Arabidopsis thaliana	MYB67	9	2312.0	https://jaspar.elixir.no/matrix/MA1776.3/
+CORE	plants	MA0566.2	MA0566	2	MYC2	Basic helix-loop-helix factors (bHLH)	bHLH	Q39204	21284757		39588772	ChIP-seq	3702	Arabidopsis thaliana	MYC2	9	1497.0	https://jaspar.elixir.no/matrix/MA0566.2/
+CORE	plants	MA1378.2	MA1378	2	AIL6	AP2/EREBP	AP2	Q52QU2	11058102	Also known as PLT3	38884589	DAP-seq	3702	Arabidopsis thaliana	AIL6	7	729.0	https://jaspar.elixir.no/matrix/MA1378.2/
+CORE	plants	MA2475.1	MA2475	1	HOX6	Homeo domain factors	HD-ZIP	Q9XH35	10732669		25215497	PBM	4530	Oryza sativa	HOX6	6	998.0	https://jaspar.elixir.no/matrix/MA2475.1/
+CORE	plants	MA2501.1	MA2501	1	G1	HC3 zinc ribbon factors		Q8GVZ6	38412122	EMSA and DAP-seq made by same publication	38412122	DAP-seq	4530	Oryza sativa	G1	8	1961.0	https://jaspar.elixir.no/matrix/MA2501.1/
+CORE	plants	MA2473.1	MA2473	1	HB88	Homeo domain factors	WOX	C0P6K0	32376862		25215497	PBM	4577	Zea mays	HB88	7	997.0	https://jaspar.elixir.no/matrix/MA2473.1/
+CORE	plants	MA2604.1	MA2604	1	dof22	Other C4 zinc finger-type factors	DOF	A0A1D6HFT9	25215497	Validated by inference and motif similarity with CDF2	33037196	ChIP-seq	4577	Zea mays	dof22	8	5902.0	https://jaspar.elixir.no/matrix/MA2604.1/
+CORE	plants	MA2605.1	MA2605	1	mybr26	Tryptophan cluster factors	MYB-related	B4FLJ6	27203113	Validated by inference and motif similarity with KUA1	33037196	ChIP-seq	4577	Zea mays	mybr26	8	923.0	https://jaspar.elixir.no/matrix/MA2605.1/
+CORE	plants	MA2606.1	MA2606	1	mybr43	Tryptophan cluster factors	MYB-related	C0PDV3	27203113	Validated by inference and motif similarity with KUA1	33037196	ChIP-seq	4577	Zea mays	mybr43	8	1915.0	https://jaspar.elixir.no/matrix/MA2606.1/
+CORE	plants	MA2607.1	MA2607	1	tcptf23	TCP		C0HEC8	25215497	Validated by inference and motif similarity with TCP5	33037196	ChIP-seq	4577	Zea mays	tcptf23	8	1873.0	https://jaspar.elixir.no/matrix/MA2607.1/
+CORE	plants	MA2608.1	MA2608	1	glk53	Tryptophan cluster factors	GARP_G2-like	A0A060D7H5	27203113	Validated by inference and motif similarity with PHL1	33037196	ChIP-seq	4577	Zea mays	glk53	14	1314.0	https://jaspar.elixir.no/matrix/MA2608.1/
+CORE	plants	MA2609.1	MA2609	1	ereb172	AP2/EREBP	ERF/DREB	A0A060D609	27203113	Validated by inference and motif similarity with ERF122	33037196	ChIP-seq	4577	Zea mays	ereb172	8	12070.0	https://jaspar.elixir.no/matrix/MA2609.1/
+CORE	plants	MA2610.1	MA2610	1	ereb97	AP2/EREBP	ERF/DREB	C4J4G2	27203113	Validated by inference and motif similarity with ERF087	33037196	ChIP-seq	4577	Zea mays	ereb97	10	24366.0	https://jaspar.elixir.no/matrix/MA2610.1/
+CORE	plants	MA2611.1	MA2611	1	ereb209	AP2/EREBP	ERF/DREB	B6TYT8	24477691	Validated by inference and motif similarity with ERF109	33037196	ChIP-seq	4577	Zea mays	ereb209	7	9587.0	https://jaspar.elixir.no/matrix/MA2611.1/
+CORE	plants	MA2612.1	MA2612	1	ereb147	AP2/EREBP	ERF/DREB	A0A1D6N9I7	27203113	Validated by inference and motif similarity with ERF021	33037196	ChIP-seq	4577	Zea mays	ereb147	8	11142.0	https://jaspar.elixir.no/matrix/MA2612.1/
+CORE	plants	MA2613.1	MA2613	1	ereb34	AP2/EREBP	ERF/DREB	B4FPF0	27203113	Validated by inference and motif similarity with ERF095	33037196	ChIP-seq	4577	Zea mays	ereb34	14	1620.0	https://jaspar.elixir.no/matrix/MA2613.1/
+CORE	plants	MA2614.1	MA2614	1	ereb198	AP2/EREBP	ERF/DREB	A0A060D6Q9	27203113	Validated by inference and motif similarity with ERF5	33037196	ChIP-seq	4577	Zea mays	ereb198	12	6332.0	https://jaspar.elixir.no/matrix/MA2614.1/
+CORE	plants	MA2615.1	MA2615	1	ereb109	AP2/EREBP	ERF/DREB	A0A060D1F1	25215497	Validated by inference and motif similarity with ERF094	33037196	ChIP-seq	4577	Zea mays	ereb109	7	18652.0	https://jaspar.elixir.no/matrix/MA2615.1/
+CORE	plants	MA2616.1	MA2616	1	ereb17	AP2/EREBP	ERF/DREB	C4JBG6	27203113	Validated by inference and motif similarity with ERF5	33037196	ChIP-seq	4577	Zea mays	ereb17	14	3211.0	https://jaspar.elixir.no/matrix/MA2616.1/
+CORE	plants	MA2617.1	MA2617	1	ereb54	AP2/EREBP	ERF/DREB	K7TL41	27203113	Validated by inference and motif similarity with ERF086	33037196	ChIP-seq	4577	Zea mays	ereb54	11	8653.0	https://jaspar.elixir.no/matrix/MA2617.1/
+CORE	plants	MA2618.1	MA2618	1	ereb102	AP2/EREBP	ERF/DREB	A0A1D6I4Y7	27203113	Validated by inference and motif similarity with ERF4	33037196	ChIP-seq	4577	Zea mays	ereb102	9	4993.0	https://jaspar.elixir.no/matrix/MA2618.1/
+CORE	plants	MA2619.1	MA2619	1	ereb18	AP2/EREBP	ERF/DREB	B6SIB9	27203113	Validated by inference and motif similarity with ERF5	33037196	ChIP-seq	4577	Zea mays	ereb18	15	1065.0	https://jaspar.elixir.no/matrix/MA2619.1/
+CORE	plants	MA2620.1	MA2620	1	g2	Tryptophan cluster factors	GARP_G2-like	Q9FUL9	33037196	Validated by inference and motif similarity with Zm00001d044785	33037196	ChIP-seq	4577	Zea mays	g2	8	537.0	https://jaspar.elixir.no/matrix/MA2620.1/
+CORE	plants	MA2621.1	MA2621	1	glk25	Tryptophan cluster factors	GARP_G2-like	A0A1D6FSJ7	27203113	Validated by inference and motif similarity with PHL2	33037196	ChIP-seq	4577	Zea mays	glk25	8	5716.0	https://jaspar.elixir.no/matrix/MA2621.1/
+CORE	plants	MA2622.1	MA2622	1	hb34	Homeo domain factors	HD-ZIP	C0PNY4	27203113	Validated by inference and motif similarity with ATHB-53	33037196	ChIP-seq	4577	Zea mays	hb34	9	2108.0	https://jaspar.elixir.no/matrix/MA2622.1/
+CORE	plants	MA2623.1	MA2623	1	hb66	Homeo domain factors	HD-ZIP	A0A060CYX6	27203113	Validated by inference and motif similarity with ATHB-5	33037196	ChIP-seq	4577	Zea mays	hb66	7	12526.0	https://jaspar.elixir.no/matrix/MA2623.1/
+CORE	plants	MA2624.1	MA2624	1	myb37	Tryptophan cluster factors	MYB	A0A060D7S3	27203113	Validated by inference and motif similarity with MYB56	33037196	ChIP-seq	4577	Zea mays	myb37	8	2229.0	https://jaspar.elixir.no/matrix/MA2624.1/
+CORE	plants	MA2625.1	MA2625	1	mybr17	Tryptophan cluster factors	MYB-related	A0A1D6NLI6	25215497	Validated by inference and motif similarity with NID1	33037196	ChIP-seq	4577	Zea mays	mybr17	7	5973.0	https://jaspar.elixir.no/matrix/MA2625.1/
+CORE	plants	MA2626.1	MA2626	1	bzip40	Basic leucine zipper factors (bZIP)	Group S	C0HIB3	27203113	Validated by inference and motif similarity with BZIP2	33037196	ChIP-seq	4577	Zea mays	bzip40	10	5735.0	https://jaspar.elixir.no/matrix/MA2626.1/
+CORE	plants	MA2627.1	MA2627	1	bzip9	Basic leucine zipper factors (bZIP)	Group S	C0PFI4	27203113	Validated by inference and motif similarity with BZIP3	33037196	ChIP-seq	4577	Zea mays	bzip9	7	10009.0	https://jaspar.elixir.no/matrix/MA2627.1/
+CORE	plants	MA2753.1	MA2753	1	cpp8	CPP		B6T6S8	27203113	Validated by inference and motif similarity with TCX3	38922302	ampDAP-seq	4577	Zea mays	cpp8	10	49348.0	https://jaspar.elixir.no/matrix/MA2753.1/
+CORE	plants	MA2754.1	MA2754	1	wrky38	GCM domain factors	WRKY	A0A1D6EP52	11449049	Validated by inference and motif similarity with WRKY30	38922302	ampDAP-seq	4577	Zea mays	wrky38	8	14982.0	https://jaspar.elixir.no/matrix/MA2754.1/
+CORE	plants	MA2755.1	MA2755	1	hsftf24	Heat shock factors	HSF	B4FWC8	8689565	Validated by inference and motif similarity with HSFA1E	38922302	DAP-seq	4577	Zea mays	hsftf24	17	4534.0	https://jaspar.elixir.no/matrix/MA2755.1/
+CORE	plants	MA2756.1	MA2756	1	dfo23	Other C4 zinc finger-type factors	DOF	A0A1D6JC53	27203113	Validated by inference and motif similarity with DOF4.7	38922302	ampDAP-seq	4577	Zea mays	dfo23	11	42224.0	https://jaspar.elixir.no/matrix/MA2756.1/
+CORE	plants	MA2757.1	MA2757	1	pbf1	Other C4 zinc finger-type factors	DOF	A0A096SFL6	27203113	Validated by inference and motif similarity with DOF3.5	38922302	ampDAP-seq	4577	Zea mays	pbf1	7	34690.0	https://jaspar.elixir.no/matrix/MA2757.1/
+CORE	plants	MA2758.1	MA2758	1	ereb122	AP2/EREBP	ERF/DREB	K7W642	24477691	Validated by inference and motif similarity with ERF018	38922302	ampDAP-seq	4577	Zea mays	ereb122	7	60273.0	https://jaspar.elixir.no/matrix/MA2758.1/
+CORE	plants	MA2759.1	MA2759	1	ereb7	AP2/EREBP	ERF/DREB	K7U9V5	27203113	Validated by inference and motif similarity with ERF095	38922302	ampDAP-seq	4577	Zea mays	ereb7	13	5378.0	https://jaspar.elixir.no/matrix/MA2759.1/
+CORE	plants	MA2760.1	MA2760	1	p2	Tryptophan cluster factors	MYB	Q9FR09	27203113	Validated by inference and motif similarity with MYB67	38922302	ampDAP-seq	4577	Zea mays	p2	8	31570.0	https://jaspar.elixir.no/matrix/MA2760.1/
+CORE	plants	MA2761.1	MA2761	1	myb100	Tryptophan cluster factors	MYB	C0PN75	26484765	Validated by inference and motif similarity with MYB108	38922302	ampDAP-seq	4577	Zea mays	myb100	10	9616.0	https://jaspar.elixir.no/matrix/MA2761.1/
+CORE	plants	MA2762.1	MA2762	1	myb53	Tryptophan cluster factors	MYB	A0A060D8J7	27203113	Validated by inference and motif similarity with MYB116	38922302	ampDAP-seq	4577	Zea mays	myb53	10	12122.0	https://jaspar.elixir.no/matrix/MA2762.1/
+CORE	plants	MA2746.1	MA2746	1	HB-HD-ZIP-2A-2	Homeo domain factors	HD-ZIP	A0A3B6B3T1	8253077	Validated by inference and motif similarity with HAT5 (MA0008)	36376315	DAP-seq	4565	Triticum aestivum	HB-HD-ZIP-2A-2	11	957.0	https://jaspar.elixir.no/matrix/MA2746.1/
+CORE	plants	MA2747.1	MA2747	1	TraesCS6A02G290800	Homeo domain factors	HD-ZIP	A0A3B6NTH6	8253077	Validated by inference and motif similarity with HAT5 (MA0008)	36376315	DAP-seq	4565	Triticum aestivum	TraesCS6A02G290800	9	15350.0	https://jaspar.elixir.no/matrix/MA2747.1/
+CORE	plants	MA2748.1	MA2748	1	TraesCS6B02G321100	Homeo domain factors	HD-ZIP	A0A3B6PP87	8253077	Validated by inference and motif similarity with HAT5 (MA0008)	36376315	DAP-seq	4565	Triticum aestivum	TraesCS6B02G321100	9	14458.0	https://jaspar.elixir.no/matrix/MA2748.1/
+CORE	plants	MA2749.1	MA2749	1	TraesCS2D02G576500	GCM domain factors	NAC	A0A3B6DNG4	24914054	Validated by inference and motif similarity with NAC105 (MA2053)	36376315	DAP-seq	4565	Triticum aestivum	TraesCS2D02G576500	8	600.0	https://jaspar.elixir.no/matrix/MA2749.1/
+CORE	plants	MA2750.1	MA2750	1	TraesCS7B02G142200	C3H(C),C2HC zinc-fingers like factors	SBP	A0A3B6SBV4	18302343	Validated by inference and motif similarity with SPL14 (MA0586)	36376315	DAP-seq	4565	Triticum aestivum	TraesCS7B02G142200	9	1319.0	https://jaspar.elixir.no/matrix/MA2750.1/
+CORE	plants	MA2751.1	MA2751	1	TraesCS2B02G304400	Tryptophan cluster factors	Trihelix	A0A3B6C6K4	22236699	Validated by inference and motif similarity with ASR3 (MA1733)	36376315	DAP-seq	4565	Triticum aestivum	TraesCS2B02G304400	10	1766.0	https://jaspar.elixir.no/matrix/MA2751.1/
+CORE	plants	MA2752.1	MA2752	1	TaOBF1b	Basic leucine zipper factors (bZIP)	Group S	A0A9R1HFG4	9680995	Validated by inference and motif similarity with bZIP53 (MA1341)	36376315	DAP-seq	4565	Triticum aestivum	TaOBF1b	15	5725.0	https://jaspar.elixir.no/matrix/MA2752.1/
+CORE	plants	MA2708.1	MA2708	1	SlDof4	Other C4 zinc finger-type factors	DOF	A0A3Q7FPW3	27203113	Validated by inference and motif similarity with DOF3.2	GSE172260	DAP-seq	4081	Solanum lycopersicum	SlDof4	11	755.0	https://jaspar.elixir.no/matrix/MA2708.1/
+CORE	plants	MA2709.1	MA2709	1	SolycHsfA2	Heat shock factors	HSF	A0A3Q7IJA6	8689565	Validated by inference and motif similarity with HSFA1E	GSE172260	DAP-seq	4081	Solanum lycopersicum	SolycHsfA2	15	527.0	https://jaspar.elixir.no/matrix/MA2709.1/
+CORE	plants	MA2710.1	MA2710	1	SolycHsfB1	Heat shock factors	HSF	A0A3Q7FBZ5	27493213	Validated by inference and motif similarity with HSFA6B	GSE172260	DAP-seq	4081	Solanum lycopersicum	SolycHsfB1	8	16035.0	https://jaspar.elixir.no/matrix/MA2710.1/
+CORE	plants	MA2711.1	MA2711	1	SolycHsfB2b	Heat shock factors	HSF	A0A3Q7HTF6	8689565	Validated by inference and motif similarity with HSFC1	GSE172260	DAP-seq	4081	Solanum lycopersicum	SolycHsfB2b	8	5276.0	https://jaspar.elixir.no/matrix/MA2711.1/
+CORE	plants	MA2712.1	MA2712	1	eil1	EIL		A0A3Q7H2D6	27203113	Validated by inference and motif similarity with EIL3	GSE172260	DAP-seq	4081	Solanum lycopersicum	eil1	18	230.0	https://jaspar.elixir.no/matrix/MA2712.1/
+CORE	plants	MA2713.1	MA2713	1	SlDof14	Other C4 zinc finger-type factors	DOF	A0A3Q7FVZ1	10758479	Validated by inference and motif similarity with DOF2.2	GSE172249	DAP-seq	4081	Solanum lycopersicum	SlDof14	7	4217.0	https://jaspar.elixir.no/matrix/MA2713.1/
+CORE	plants	MA2714.1	MA2714	1	APETALA2a	AP2/EREBP	AP2	B2ZP48	24477691	Validated by inference and motif similarity with SMZ	GSE172249	DAP-seq	4081	Solanum lycopersicum	APETALA2a	14	3383.0	https://jaspar.elixir.no/matrix/MA2714.1/
+CORE	plants	MA2715.1	MA2715	1	Solyc03g124110	AP2/EREBP	ERF/DREB	Q674Z8	27203113	Validated by inference and motif similarity with ERF205	GSE172249	DAP-seq	4081	Solanum lycopersicum	Solyc03g124110	15	4350.0	https://jaspar.elixir.no/matrix/MA2715.1/
+CORE	plants	MA2716.1	MA2716	1	dreb3	AP2/EREBP	ERF/DREB	Q8GZE8	27203113	Validated by inference and motif similarity with ERF055	GSE172249	DAP-seq	4081	Solanum lycopersicum	dreb3	10	1338.0	https://jaspar.elixir.no/matrix/MA2716.1/
+CORE	plants	MA2717.1	MA2717	1	eil2	EIL		A0A3Q7ESQ9	27203113	Validated by inference and motif similarity with EIL3	GSE172249	DAP-seq	4081	Solanum lycopersicum	eil2	7	8523.0	https://jaspar.elixir.no/matrix/MA2717.1/
+CORE	plants	MA2718.1	MA2718	1	Sl-ERF_A_3	AP2/EREBP	ERF/DREB	Q8LGR9	27203113	Validated by inference and motif similarity with RAP2-6	GSE172249	DAP-seq	4081	Solanum lycopersicum	Sl-ERF_A_3	17	390.0	https://jaspar.elixir.no/matrix/MA2718.1/
+CORE	plants	MA2719.1	MA2719	1	lat61	Basic helix-loop-helix factors (bHLH)	BES/BZR	A0A3Q7JCZ6	27203113	Validated by inference and motif similarity with BZR1	GSE172249	DAP-seq	4081	Solanum lycopersicum	lat61	10	188.0	https://jaspar.elixir.no/matrix/MA2719.1/
+CORE	plants	MA2720.1	MA2720	1	nacnor	GCM domain factors	NAC	Q56UP7	27203113	Validated by inference and motif similarity with NAC018	GSE172249	DAP-seq	4081	Solanum lycopersicum	nacnor	10	1056.0	https://jaspar.elixir.no/matrix/MA2720.1/
+CORE	plants	MA2721.1	MA2721	1	Sl-ERF_C_6	AP2/EREBP	ERF/DREB	A0A3Q7FLE0	27203113	Validated by inference and motif similarity with ERF5	GSE172249	DAP-seq	4081	Solanum lycopersicum	Sl-ERF_C_6	20	1262.0	https://jaspar.elixir.no/matrix/MA2721.1/
+CORE	plants	MA2722.1	MA2722	1	Sl-ERF_F_2	AP2/EREBP	ERF/DREB	G5EM37	9756931	Validated by inference and motif similarity with ERF115	GSE172249	DAP-seq	4081	Solanum lycopersicum	Sl-ERF_F_2	15	765.0	https://jaspar.elixir.no/matrix/MA2722.1/
+CORE	plants	MA2723.1	MA2723	1	Solyc06g060230	GCM domain factors	NAC	B6D1Q3	27203113	Validated by inference and motif similarity with NAC018	GSE172249	DAP-seq	4081	Solanum lycopersicum	Solyc06g060230	10	888.0	https://jaspar.elixir.no/matrix/MA2723.1/
+CORE	plants	MA2724.1	MA2724	1	SlTCP18	TCP		A0A3Q7F1A0	27203113	Validated by inference and motif similarity with TCP20	GSE172249	DAP-seq	4081	Solanum lycopersicum	SlTCP18	11	9436.0	https://jaspar.elixir.no/matrix/MA2724.1/
+CORE	plants	MA2725.1	MA2725	1	SlWRKY6	GCM domain factors	WRKY	A0A3Q7F586	27203113	Validated by inference and motif similarity with WRKY47	GSE172249	DAP-seq	4081	Solanum lycopersicum	SlWRKY6	9	28328.0	https://jaspar.elixir.no/matrix/MA2725.1/
+CORE	plants	MA2726.1	MA2726	1	SlWRKY41	GCM domain factors	WRKY	D3YEX5	27203113	Validated by inference and motif similarity with WRKY46	GSE172249	DAP-seq	4081	Solanum lycopersicum	SlWRKY41	8	19536.0	https://jaspar.elixir.no/matrix/MA2726.1/
+CORE	plants	MA2727.1	MA2727	1	SolycHsfA7	Heat shock factors	HSF	A0A3Q7I404	8689565	Validated by inference and motif similarity with HSFC1	GSE172249	DAP-seq	4081	Solanum lycopersicum	SolycHsfA7	8	2977.0	https://jaspar.elixir.no/matrix/MA2727.1/
+CORE	plants	MA2728.1	MA2728	1	SolycHsfC1	Heat shock factors	HSF	A0A3Q7J2P4	8689565	Validated by inference and motif similarity with HSFA1E	GSE172249	DAP-seq	4081	Solanum lycopersicum	SolycHsfC1	12	222.0	https://jaspar.elixir.no/matrix/MA2728.1/
+CORE	plants	MA2729.1	MA2729	1	vahox1	Homeo domain factors	HD-ZIP	A0A3Q7FRX5	27203113	Validated by inference and motif similarity with ATHB-53	GSE172249	DAP-seq	4081	Solanum lycopersicum	vahox1	9	1467.0	https://jaspar.elixir.no/matrix/MA2729.1/
+CORE	plants	MA2730.1	MA2730	1	Solyc01g079480	Basic leucine zipper factors (bZIP)	Group S	Q9SPF7	27203113	Validated by inference and motif similarity with BZIP3	GSE172260	DAP-seq	4081	Solanum lycopersicum	Solyc01g079480	10	1064.0	https://jaspar.elixir.no/matrix/MA2730.1/
+CORE	plants	MA2731.1	MA2731	1	sep3	MADS box factors	MIKC	Q7Y039	27203113	Validated by inference and motif similarity with AGL13	GSE172260	DAP-seq	4081	Solanum lycopersicum	sep3	21	47.0	https://jaspar.elixir.no/matrix/MA2731.1/
+CORE	plants	MA2732.1	MA2732	1	Sl-ERF_C_4	AP2/EREBP	ERF/DREB		27203113	Validated by inference and motif similarity with RAP2-6	GSE172260	DAP-seq	4081	Solanum lycopersicum	Sl-ERF_C_4	12	1080.0	https://jaspar.elixir.no/matrix/MA2732.1/
+CORE	plants	MA2733.1	MA2733	1	Sl-ERF_F_4	AP2/EREBP	ERF/DREB	A0A3Q7HF92	27203113	Validated by inference and motif similarity with RAP2-6	GSE172260	DAP-seq	4081	Solanum lycopersicum	Sl-ERF_F_4	19	463.0	https://jaspar.elixir.no/matrix/MA2733.1/
+CORE	plants	MA2734.1	MA2734	1	Sl-ERF_F_5	AP2/EREBP	ERF/DREB	A0A3Q7ICU7	27203113	Validated by inference and motif similarity with ERF9	GSE172260	DAP-seq	4081	Solanum lycopersicum	Sl-ERF_F_5	17	817.0	https://jaspar.elixir.no/matrix/MA2734.1/
+CORE	plants	MA2735.1	MA2735	1	SlbHLH014	Basic helix-loop-helix factors (bHLH)	bHLH	A0A3Q7F6T4	25215497	Validated by inference and motif similarity with BHLH104	GSE172260	DAP-seq	4081	Solanum lycopersicum	SlbHLH014	10	1148.0	https://jaspar.elixir.no/matrix/MA2735.1/
+CORE	plants	MA2736.1	MA2736	1	la3	Basic helix-loop-helix factors (bHLH)	bHLH	A0A3Q7HRZ6	21335373	Validated by inference and motif similarity with MYC3	GSE172260	DAP-seq	4081	Solanum lycopersicum	la3	8	1289.0	https://jaspar.elixir.no/matrix/MA2736.1/
+CORE	plants	MA2737.1	MA2737	1	SlERF36	AP2/EREBP	ERF/DREB	A0A3Q7IBC2	9756931	Validated by inference and motif similarity with ERF076	GSE172260	DAP-seq	4081	Solanum lycopersicum	SlERF36	10	2420.0	https://jaspar.elixir.no/matrix/MA2737.1/
+CORE	plants	MA2738.1	MA2738	1	Cnr	C3H(C),C2HC zinc-fingers like factors	SBP	A0A3Q7F4A8	27203113	Validated by inference and motif similarity with SPL15	GSE172260	DAP-seq	4081	Solanum lycopersicum	Cnr	10	13492.0	https://jaspar.elixir.no/matrix/MA2738.1/
+CORE	plants	MA2739.1	MA2739	1	SlTCP12	TCP		A0A3Q7JKS5	27203113	Validated by inference and motif similarity with TCP20	GSE172260	DAP-seq	4081	Solanum lycopersicum	SlTCP12	11	10183.0	https://jaspar.elixir.no/matrix/MA2739.1/
+CORE	plants	MA2740.1	MA2740	1	SlTCP15	TCP		G3BGV5	27203113	Validated by inference and motif similarity with TCP9	GSE172260	DAP-seq	4081	Solanum lycopersicum	SlTCP15	10	2156.0	https://jaspar.elixir.no/matrix/MA2740.1/
+CORE	plants	MA2741.1	MA2741	1	SlWRKY7	GCM domain factors	WRKY	A0A3Q7GA72	27203113	Validated by inference and motif similarity with WRKY11	GSE172260	DAP-seq	4081	Solanum lycopersicum	SlWRKY7	12	5591.0	https://jaspar.elixir.no/matrix/MA2741.1/
+CORE	plants	MA2742.1	MA2742	1	SlWRKY11	GCM domain factors	WRKY	A0A3Q7HJN8	27203113	Validated by inference and motif similarity with WRKY7	GSE172260	DAP-seq	4081	Solanum lycopersicum	SlWRKY11	10	4648.0	https://jaspar.elixir.no/matrix/MA2742.1/
+CORE	plants	MA2743.1	MA2743	1	SlWRKY23	GCM domain factors	WRKY	A0A3Q7EHD6	11449049	Validated by inference and motif similarity with WRKY45	GSE172260	DAP-seq	4081	Solanum lycopersicum	SlWRKY23	9	17215.0	https://jaspar.elixir.no/matrix/MA2743.1/
+CORE	plants	MA2744.1	MA2744	1	SlWRKY40	GCM domain factors	WRKY	A0A3Q7H007	28011690	Validated by inference and motif similarity with WRKY40	GSE172260	DAP-seq	4081	Solanum lycopersicum	SlWRKY40	8	13044.0	https://jaspar.elixir.no/matrix/MA2744.1/
+CORE	plants	MA2745.1	MA2745	1	SlWRKY81	GCM domain factors	WRKY	I3NN77	27203113	Validated by inference and motif similarity with WRKY55	GSE172260	DAP-seq	4081	Solanum lycopersicum	SlWRKY81	8	16928.0	https://jaspar.elixir.no/matrix/MA2745.1/
+CORE	plants	MA2480.1	MA2480	1	GLYMA-04G093300	Homeo domain factors	PLINC	I1JV50	GSE242528		GSE152314	ChIP-seq	3847	Glycine max	GLYMA-04G093300	6	7885.0	https://jaspar.elixir.no/matrix/MA2480.1/
+CORE	plants	MA2640.1	MA2640	1	GLYMA-19G062000	Tryptophan cluster factors	MYB	A0A0R0ESD1	25215497	Validated by inference and motif similarity with MYB98 (MA1392)	39695844	DAP-seq	3847	Glycine max	GLYMA-19G062000	11	12629.0	https://jaspar.elixir.no/matrix/MA2640.1/
+CORE	plants	MA2641.1	MA2641	1	GLYMA-01G038600	Tryptophan cluster factors	MYB-related	I1J5G9	25215497	Validated by inference and motif similarity with AT5G61620 (MA1189)	39695844	DAP-seq	3847	Glycine max	GLYMA-01G038600	9	69565.0	https://jaspar.elixir.no/matrix/MA2641.1/
+CORE	plants	MA2642.1	MA2642	1	GLYMA-10G230700	Tryptophan cluster factors	MYB-related	K7LKZ8	25215497	Validated by inference and motif similarity with RVE8 (MA1182)	39695844	DAP-seq	3847	Glycine max	GLYMA-10G230700	12	13019.0	https://jaspar.elixir.no/matrix/MA2642.1/
+CORE	plants	MA2643.1	MA2643	1	SNAC23	GCM domain factors	NAC	I1KE01	24477691	Validated by inference and motif similarity with NAC019 (MA1786)	39695844	DAP-seq	3847	Glycine max	SNAC23	9	1364.0	https://jaspar.elixir.no/matrix/MA2643.1/
+CORE	plants	MA2644.1	MA2644	1	GLYMA-14G030700	GCM domain factors	NAC	K7M4P1	22345491	Validated by inference and motif similarity with JUB1 (MA2017.1)	39695844	DAP-seq	3847	Glycine max	GLYMA-14G030700	10	99.0	https://jaspar.elixir.no/matrix/MA2644.1/
+CORE	plants	MA2645.1	MA2645	1	GLYMA-16G042900	GCM domain factors	NAC	A0A0R0FU94	27203113	Validated by inference and motif similarity with NAC087 (MA1791)	39695844	DAP-seq	3847	Glycine max	GLYMA-16G042900	21	351.0	https://jaspar.elixir.no/matrix/MA2645.1/
+CORE	plants	MA2646.1	MA2646	1	GLYMA-11G083900	C3H(C),C2HC zinc-fingers like factors	SBP	K7LNN2	16554053	Validated by inference and motif similarity with SPL5 (MA1059.3)	39695844	DAP-seq	3847	Glycine max	GLYMA-11G083900	7	6712.0	https://jaspar.elixir.no/matrix/MA2646.1/
+CORE	plants	MA2647.1	MA2647	1	GLYMA-12G226000	C3H(C),C2HC zinc-fingers like factors	SBP	I1LV25	16554053	Validated by inference and motif similarity with SPL12 (MA1057.2)	39695844	DAP-seq	3847	Glycine max	GLYMA-12G226000	8	5439.0	https://jaspar.elixir.no/matrix/MA2647.1/
+CORE	plants	MA2648.1	MA2648	1	GLYMA-19G146000	C3H(C),C2HC zinc-fingers like factors	SBP	I1N969	16095614	Validated by inference and motif similarity with SPL9 (MA1322.1)	39695844	DAP-seq	3847	Glycine max	GLYMA-19G146000	9	7517.0	https://jaspar.elixir.no/matrix/MA2648.1/
+CORE	plants	MA2649.1	MA2649	1	GLYMA-08G271900	Basic helix-loop-helix domain factors (bHLH)	bHLH	A0A0R0IT59	21335373	Validated by inference and motif similarity with MYC2 (MA0566.1)	39695844	DAP-seq	3847	Glycine max	GLYMA-08G271900	8	13637.0	https://jaspar.elixir.no/matrix/MA2649.1/
+CORE	plants	MA2650.1	MA2650	1	GLYMA-05G027400	TCP		K7KMJ2	27203113	Validated by inference and motif similarity with TCP14 (MA1283.1)	39695844	DAP-seq	3847	Glycine max	GLYMA-05G027400	11	4890.0	https://jaspar.elixir.no/matrix/MA2650.1/
+CORE	plants	MA2651.1	MA2651	1	GLYMA-20G154400	TCP		K7N3M1	27203113	Validated by inference and motif similarity with TCP9 (MA1285.1)	39695844	DAP-seq	3847	Glycine max	GLYMA-20G154400	9	5762.0	https://jaspar.elixir.no/matrix/MA2651.1/
+CORE	plants	MA2652.1	MA2652	1	GLYMA-01G053800	GCM domain factors	WRKY	K7KMJ2	24477691	Validated by inference and motif similarity with WRKY3 (MA1309.1)	39695844	DAP-seq	3847	Glycine max	GLYMA-01G053800	7	11522.0	https://jaspar.elixir.no/matrix/MA2652.1/
+CORE	plants	MA2653.1	MA2653	1	GLYMA-03G042700	GCM domain factors	WRKY	K7KCS7	27203113	Validated by inference and motif similarity with WRKY33 (MA1301.1)	39695844	DAP-seq	3847	Glycine max	GLYMA-03G042700	10	14071.0	https://jaspar.elixir.no/matrix/MA2653.1/
+CORE	plants	MA2654.1	MA2654	1	GLYMA-05G127600	GCM domain factors	WRKY	I1K304	27203113	Validated by inference and motif similarity with WRKY28 (MA1311.1)	39695844	DAP-seq	3847	Glycine max	GLYMA-05G127600	7	37282.0	https://jaspar.elixir.no/matrix/MA2654.1/
+CORE	plants	MA2655.1	MA2655	1	GLYMA-08G218600	GCM domain factors	WRKY	I1KVM3	27203113	Validated by inference and motif similarity with WRKY40 (MA1085)	39695844	DAP-seq	3847	Glycine max	GLYMA-08G218600	9	51463.0	https://jaspar.elixir.no/matrix/MA2655.1/
+CORE	plants	MA2656.1	MA2656	1	GLYMA-14G006800	GCM domain factors	WRKY	I1M690	27203113	Validated by inference and motif similarity with WRKY20 (MA1295)	39695844	DAP-seq	3847	Glycine max	GLYMA-14G006800	10	10096.0	https://jaspar.elixir.no/matrix/MA2656.1/
+CORE	plants	MA2657.1	MA2657	1	GLYMA-14G028900	GCM domain factors	WRKY	I1M6Y0	27203113	Validated by inference and motif similarity with WRKY28 (MA1311)	39695844	DAP-seq	3847	Glycine max	GLYMA-14G028900	10	29706.0	https://jaspar.elixir.no/matrix/MA2657.1/
+CORE	plants	MA2658.1	MA2658	1	GLYMA-19G094100	GCM domain factors	WRKY	A0A0R4J614	27203113	Validated by inference and motif similarity with WRKY75 (MA1093.1)	39695844	DAP-seq	3847	Glycine max	GLYMA-19G094100	9	15443.0	https://jaspar.elixir.no/matrix/MA2658.1/
+CORE	plants	MA2659.1	MA2659	1	GLYMA-08G281200	Homeo domain factors	PLINC	I1KX97	11247607	Validated by inference and motif similarity with ZHD1 (MA1329)	39695844	DAP-seq	3847	Glycine max	GLYMA-08G281200	24	298.0	https://jaspar.elixir.no/matrix/MA2659.1/
+CORE	plants	MA2660.1	MA2660	1	GLYMA-12G168700	Homeo domain factors	PLINC	K7LVE2	11247607	Validated by inference and motif similarity with ZHD1 (MA1329)	39695844	DAP-seq	3847	Glycine max	GLYMA-12G168700	16	47187.0	https://jaspar.elixir.no/matrix/MA2660.1/
+CORE	plants	MA2661.1	MA2661	1	GLYMA-03G081700	Basic leucine zipper factors (bZIP)	bZIP	I1JM33	12023303	Validated by inference and motif similarity with HY5 (MA0551). Also known as STF4	39695844	DAP-seq	3847	Glycine max	GLYMA-03G081700	10	2682.0	https://jaspar.elixir.no/matrix/MA2661.1/
+CORE	plants	MA2662.1	MA2662	1	GLYMA-13G153200	Basic leucine zipper factors (bZIP)	group A	K7LZZ2	23995083	Validated by inference and motif similarity with ABI5 (MA0931)	39695844	DAP-seq	3847	Glycine max	GLYMA-13G153200	9	5838.0	https://jaspar.elixir.no/matrix/MA2662.1/
+CORE	plants	MA2663.1	MA2663	1	GLYMA-02G261700	AP2/EREBP		I1JID3	23868510	Validated by inference and motif similarity with DREB2C (MA0986). Also known as DREB2A	39695844	DAP-seq	3847	Glycine max	GLYMA-02G261700	11	6639.0	https://jaspar.elixir.no/matrix/MA2663.1/
+CORE	plants	MA2664.1	MA2664	1	GLYMA-03G162700	AP2/EREBP	ERF/DREB	I1JP31	9756931	Validated by inference and motif similarity with ERF15 (MA1231)	39695844	DAP-seq	3847	Glycine max	GLYMA-03G162700	23	2794.0	https://jaspar.elixir.no/matrix/MA2664.1/
+CORE	plants	MA2665.1	MA2665	1	GLYMA-11G053600	AP2/EREBP	ERF/DREB	A0A0R4J4G1	15319480	Validated by inference and motif similarity with ERF010 (MA2011)	39695844	DAP-seq	3847	Glycine max	GLYMA-11G053600	9	6564.0	https://jaspar.elixir.no/matrix/MA2665.1/
+CORE	plants	MA2666.1	MA2666	1	GLYMA-12G117000	AP2/EREBP	ERF/DREB	A0A0R0HB50	9756931	Validated by inference and motif similarity with ERF9 (MA1257)	39695844	DAP-seq	3847	Glycine max	GLYMA-12G117000	17	7376.0	https://jaspar.elixir.no/matrix/MA2666.1/
+CORE	plants	MA2667.1	MA2667	1	GLYMA-13G236500	AP2/EREBP	ERF/DREB	A0A0R4J4U8	9756931	Validated by inference and motif similarity with ERF9 (MA1257)	39695844	DAP-seq	3847	Glycine max	GLYMA-13G236500	12	7822.0	https://jaspar.elixir.no/matrix/MA2667.1/
+CORE	plants	MA2668.1	MA2668	1	GLYMA-20G155100	AP2/EREBP	ERF/DREB	I1NGP6	9952441	Validated by inference and motif similarity with DREB1A (MA0971)	39695844	DAP-seq	3847	Glycine max	GLYMA-20G155100	8	2275.0	https://jaspar.elixir.no/matrix/MA2668.1/
+CORE	plants	MA2669.1	MA2669	1	GLYMA-04G231400	Homeo domain factors	HD-ZIP	I1JYL0	11247607	Validated by inference and motif similarity with ATHB-7 (MA0954)	39695844	DAP-seq	3847	Glycine max	GLYMA-04G231400	12	68.0	https://jaspar.elixir.no/matrix/MA2669.1/
+CORE	plants	MA2670.1	MA2670	1	GLYMA-15G168800	Homeo domain factors	HD-ZIP	I1MH62	8253077	Validated by inference and motif similarity with HAT22 (MA1210)	39695844	DAP-seq	3847	Glycine max	GLYMA-15G168800	9	4564.0	https://jaspar.elixir.no/matrix/MA2670.1/
+CORE	plants	MA2671.1	MA2671	1	GLYMA-19G100900	B3	LAV	K7MXL6	23314941	Proved ortholog by 31842754 (PMID) and validated by motif similarity match with FUS3 (MA0565)	39695844	DAP-seq	3847	Glycine max	GLYMA-19G100900	8	5214.0	https://jaspar.elixir.no/matrix/MA2671.1/
+CORE	plants	MA2672.1	MA2672	1	GLYMA-01G233000	Heat shock factors	HSF	I1JAM5	27493213	Validated by inference and motif similarity with HSFA1B (MA2019)	39695844	DAP-seq	3847	Glycine max	GLYMA-01G233000	10	15911.0	https://jaspar.elixir.no/matrix/MA2672.1/
+CORE	plants	MA2673.1	MA2673	1	GLYMA-15G086400	Heat shock factors	HSF	I1MEV9	8689565	Validated by inference and motif similarity with HSFA4A (MA1759)	39695844	DAP-seq	3847	Glycine max	GLYMA-15G086400	18	2606.0	https://jaspar.elixir.no/matrix/MA2673.1/
+CORE	plants	MA1811.3	MA1811	3	GLYMA-13G317000	Basic leucine zipper factors (bZIP)	bZIP	K7M309	18365246		39695844	DAP-seq	3847	Glycine max	GLYMA-13G317000	12	7260.0	https://jaspar.elixir.no/matrix/MA1811.3/
+CORE	plants	MA1808.3	MA1808	3	GLYMA-06G314400	Basic leucine zipper factors (bZIP)	group A	I1KFN0	18365246		GSE242528	ChIP-seq	3847	Glycine max	GLYMA-06G314400	10	19855.0	https://jaspar.elixir.no/matrix/MA1808.3/

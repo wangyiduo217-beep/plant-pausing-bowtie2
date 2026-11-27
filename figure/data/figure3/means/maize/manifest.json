@@ -1,0 +1,194 @@
+{
+  "schema": "groseq_matching_captum_means_v1",
+  "complete": true,
+  "species": "maize",
+  "created_utc": "2026-11-19T07:15:50.179288+00:00",
+  "profiles_sha256": "a6ee1ffb73b5c65e8174f3937ba7ee941d19abce9101ab9a2c326988bdb38e9b",
+  "script_sha256": "7f5bcc193dd74de082378c251cc6b809f091dcdf357ab13c755ea323a98310f8",
+  "attribution_file": "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/finalization/maize/maize.audited.vds.h5",
+  "attribution_file_stat": {
+    "bytes": 61315,
+    "mtime_ns": 1795072528810019241,
+    "inode": 185599171,
+    "device": 2048
+  },
+  "attribution_file_is_virtual": true,
+  "source_files_stat": {
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/finalization/maize/maize.audited.vds.h5": {
+      "bytes": 61315,
+      "mtime_ns": 1795072528810019241,
+      "inode": 185599171,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000000000_000000256.h5": {
+      "bytes": 11236991,
+      "mtime_ns": 1795058018603034690,
+      "inode": 184690708,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000000256_000004352.h5": {
+      "bytes": 179315792,
+      "mtime_ns": 1795061495887929118,
+      "inode": 184690715,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000004352_000008448.h5": {
+      "bytes": 179327093,
+      "mtime_ns": 1795061409324053009,
+      "inode": 184690716,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000008448_000012544.h5": {
+      "bytes": 179335037,
+      "mtime_ns": 1795061423708027863,
+      "inode": 184690717,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000012544_000016640.h5": {
+      "bytes": 179350502,
+      "mtime_ns": 1795064161186762879,
+      "inode": 184690718,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000016640_000020736.h5": {
+      "bytes": 179341558,
+      "mtime_ns": 1795064145358691796,
+      "inode": 184690719,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000020736_000024832.h5": {
+      "bytes": 179392936,
+      "mtime_ns": 1795064172498813513,
+      "inode": 184690720,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000024832_000028928.h5": {
+      "bytes": 179348066,
+      "mtime_ns": 1795066871847302838,
+      "inode": 184690721,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000028928_000033024.h5": {
+      "bytes": 179363025,
+      "mtime_ns": 1795066869255296563,
+      "inode": 184690722,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000033024_000037120.h5": {
+      "bytes": 179357291,
+      "mtime_ns": 1795066925379432840,
+      "inode": 184690723,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000037120_000041216.h5": {
+      "bytes": 179320447,
+      "mtime_ns": 1795069650910342112,
+      "inode": 184690724,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000041216_000045312.h5": {
+      "bytes": 179297421,
+      "mtime_ns": 1795069603915104234,
+      "inode": 184690725,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000045312_000049408.h5": {
+      "bytes": 179333142,
+      "mtime_ns": 1795069670706035261,
+      "inode": 184690726,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000049408_000053504.h5": {
+      "bytes": 179330879,
+      "mtime_ns": 1795072291569897179,
+      "inode": 184690727,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000053504_000057600.h5": {
+      "bytes": 179354689,
+      "mtime_ns": 1795072370929961975,
+      "inode": 184690728,
+      "device": 2048
+    },
+    "/mnt/HDD8TB/wangyiduo/plant_pausing/results/groseq_fig3b_20261119/formal/maize/shard_000057600_000058335.h5": {
+      "bytes": 32212081,
+      "mtime_ns": 1795069943834494261,
+      "inode": 184690729,
+      "device": 2048
+    }
+  },
+  "source_central_stream_sha256": "1b09ad77c22eb0c34092659b1fdc3ce68391331d04571e8f4fe6f3928d84ed25",
+  "source_h5_sha256": "1dfedb41b3c6e07532737849d106e332964e5062dda130be593b931336ccb618",
+  "source_attrs": {
+    "method": "Captum DeepLIFT Rescale",
+    "precision_policy": "strict_fp32_no_tf32_v1",
+    "checkpoint_sha256": "778b474634aa41fa8c28a761b8b51933830fc308a1c6fa188e58f840503fcd5a"
+  },
+  "n_references": 25,
+  "precision_policy": "strict_fp32_no_tf32_v1",
+  "metadata_sha256": "76203d603789831dd1f419b87fa8aedca5678a6f04edc7ff0499f2e92398530f",
+  "cohort_manifest_sha256": "515e5007efccd2a3e5bd4efc07fad135df2415a8f2cf9634c2e48afe4d656b0e",
+  "technical_gate_sha256": "5e461a0a6611c4d10f9ad8701488d7066e5f92737a6d960c00eb6f850f693250",
+  "figure_manifest_sha256": "c50f7a0a1ee556dce14c8e177f1cbf91da8794a7ca0a230a6d749fd94182907f",
+  "old_reference_profiles_sha256": "7174978566d0420bba9e825ff24fcf0ed1da42429f2698c160066002fa895a9d",
+  "tiles_sha256": "1f68eb8f18215f4c239134fdfecea88553ba4e09e020baf08ef919c5eed2f8a0",
+  "selected_genes_sha256": "0701e63a406a66db1259673ce009ee2e8fac8a223a709d3a250d18196ab0c33a",
+  "n_unique_input_rows_read": 58335,
+  "n_gene_anchor_tiles": 58346,
+  "support_range_bp": [
+    -1050,
+    1050
+  ],
+  "display_range_bp": [
+    -1000,
+    1000
+  ],
+  "central_slice_halfopen": [
+    448,
+    576
+  ],
+  "input_channels": "ACGT",
+  "output_channels": "ACGT",
+  "gene_orientation": "Negative genes reverse positions and complement ACGT channels; contribution signs unchanged",
+  "mean_definition": "Per-base signed sums divided by all valid genes at each position, not base-conditioned or sign-conditioned counts",
+  "duplicate_policy": "No duplicate gene-anchor-position; physical inputs reused across different selected gene-anchor mappings",
+  "masking": "Frozen half-gene mask plus valid full-DNA input; missing DNA excluded, never filled as a zero contribution",
+  "smoothing": {
+    "width_bp": 101,
+    "weights": "equal",
+    "stage": "after position-wise aggregation",
+    "padding": false,
+    "support": "Real central128 support on +/-1050, then valid convolution to +/-1000",
+    "normalization": false
+  },
+  "denominator_checks": {
+    "TSS": {
+      "n_selected_genes": 1792,
+      "n_at_anchor": 1792,
+      "raw_display_n_min": 1394,
+      "raw_display_n_max": 1792,
+      "support_n_min": 1363,
+      "support_n_max": 1792,
+      "full_support_positionwise_equality": true,
+      "gene_ids_sha256": "016a73161436f3804f073a2ab62742ecc9b94e0f3ade2438e904f079b6766806"
+    },
+    "TES": {
+      "n_selected_genes": 1795,
+      "n_at_anchor": 1795,
+      "raw_display_n_min": 1398,
+      "raw_display_n_max": 1795,
+      "support_n_min": 1366,
+      "support_n_max": 1795,
+      "full_support_positionwise_equality": true,
+      "gene_ids_sha256": "b8947d084cd0ceb1025e650795c95f7e454955e85fd3fb7c2219992f2aed5e33"
+    }
+  },
+  "same_old_n_position_verified": true,
+  "duplicate_gene_anchor_position_check_passed": true,
+  "independent_full_run_audit_required": true,
+  "source_metadata_and_inputs_bound": true,
+  "no_model_inference": true,
+  "no_GPU": true,
+  "synthetic_fixture": false,
+  "method_change": "New audited Captum Rescale contributions; old figure used only to freeze cohorts and verify denominators, never to reuse contribution values"
+}

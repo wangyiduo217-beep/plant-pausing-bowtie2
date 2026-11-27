@@ -1,0 +1,108 @@
+{
+  "schema_version": 2,
+  "passed": true,
+  "scope": "Requested selected final figures and component exports; no model inference or downloads.",
+  "figures": [
+    "figure3"
+  ],
+  "root": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\repository",
+  "output": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\verification_outside_checkout\\class_v003",
+  "font_directory": "C:\\Windows\\Fonts",
+  "steps": [
+    {
+      "name": "figure_environment",
+      "command": [
+        "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_maize_motif_diagnosis_20261119\\local_env\\Scripts\\python.exe",
+        "-c",
+        "\nimport importlib.metadata as m, json, os, platform, sys\nnames = json.loads(sys.argv[1])\nversions = {name:m.version(name) for name in names}\nassert versions['pypdf'].split('.')[0] == '6', 'Final figures require pypdf >=6,<7'\nif 'reportlab' in versions:\n    assert versions['reportlab'].split('.')[0] == '4', 'Final figures require reportlab >=4,<5'\nprint('__GROSEQ_REPORT__'+json.dumps(dict(executable=sys.executable,python=platform.python_version(),packages=versions,\n      pythonpath=os.environ.get('PYTHONPATH',''),venv=sys.prefix != sys.base_prefix)))\n",
+        "[\"numpy\", \"matplotlib\", \"Pillow\", \"pypdf\", \"scipy\"]"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "seconds": 0.156,
+      "log": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\verification_outside_checkout\\class_v003\\reproduction_validation\\figure_environment.log"
+    },
+    {
+      "name": "figure_dependency_consistency",
+      "command": [
+        "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_maize_motif_diagnosis_20261119\\local_env\\Scripts\\python.exe",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "seconds": 1.563,
+      "log": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\verification_outside_checkout\\class_v003\\reproduction_validation\\figure_dependency_consistency.log"
+    },
+    {
+      "name": "selected_input_identities",
+      "command": [
+        "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_maize_motif_diagnosis_20261119\\local_env\\Scripts\\python.exe",
+        "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\repository\\figure\\scripts\\verify_selected_final_inputs.py"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "seconds": 0.218,
+      "log": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\verification_outside_checkout\\class_v003\\reproduction_validation\\selected_input_identities.log"
+    },
+    {
+      "name": "figure3_complete_vector_books",
+      "command": [
+        "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_maize_motif_diagnosis_20261119\\local_env\\Scripts\\python.exe",
+        "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\repository\\figure\\plotting\\figure3\\plot_figure3.py",
+        "--output",
+        "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\verification_outside_checkout\\class_v003\\figure3",
+        "--skip-previews",
+        "--font-dir",
+        "C:\\Windows\\Fonts"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "seconds": 437.032,
+      "log": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\verification_outside_checkout\\class_v003\\reproduction_validation\\figure3_complete_vector_books.log"
+    },
+    {
+      "name": "figure3_numeric_all_pages_and_pixels",
+      "command": [
+        "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_maize_motif_diagnosis_20261119\\local_env\\Scripts\\python.exe",
+        "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\repository\\figure\\plotting\\figure3\\verify_figure3.py",
+        "--results",
+        "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\verification_outside_checkout\\class_v003\\figure3",
+        "--pdftoppm",
+        "C:/Users/70896/.cache/codex-runtimes/codex-primary-runtime/dependencies/native/poppler/Library/bin/pdftoppm.exe"
+      ],
+      "returncode": 0,
+      "passed": true,
+      "seconds": 294.75,
+      "log": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\verification_outside_checkout\\class_v003\\reproduction_validation\\figure3_numeric_all_pages_and_pixels.log"
+    }
+  ],
+  "figure_environment": {
+    "executable": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_maize_motif_diagnosis_20261119\\local_env\\Scripts\\python.exe",
+    "python": "3.12.14",
+    "packages": {
+      "numpy": "2.2.6",
+      "matplotlib": "3.11.2",
+      "Pillow": "13.0.0",
+      "pypdf": "6.21.4",
+      "scipy": "1.18.1"
+    },
+    "pythonpath": "C:/Users/70896/Documents/Codex/2026-10-27/x20-5/work/groseq_tss_completion_20261126/final_review_20261127/pdf_pure_dependencies",
+    "venv": true
+  },
+  "figure3_complete_validation": {
+    "report": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\verification_outside_checkout\\class_v003\\figure3\\reproduction_validation.json",
+    "pages": [
+      2,
+      16,
+      124,
+      1,
+      6
+    ],
+    "total_pages": 149,
+    "all_pages_pixel_identical": true,
+    "scope": "Frozen numerical inputs and 68 descriptive PPM display classes, all vector PDF pages/fonts and same-renderer pixel comparison; no new attribution, seqlet extraction, TF-MoDISco motif discovery or Tomtom."
+  },
+  "seconds": 733.719
+}

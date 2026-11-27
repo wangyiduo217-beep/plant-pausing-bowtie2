@@ -1,0 +1,3946 @@
+{
+  "schema": "figure3_class_coloured_reference_previews_v1",
+  "total_pages": 149,
+  "documents": [
+    {
+      "role": "overview",
+      "file": "figure/preview/figure3/TSS_TES_Arial_readability_two_pages_A4.pdf",
+      "bytes": 1150475,
+      "pages": 2,
+      "page_mm": [
+        210,
+        297
+      ],
+      "page_records": [
+        {
+          "page": 1,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/FLBVLU+ArialMT",
+            "/DGZKPD+Arial-BoldMT",
+            "/DDQKPB+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 2,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EURDEX+ArialMT",
+            "/BJPKJD+Arial-BoldMT",
+            "/FXQLJR+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        }
+      ],
+      "sha256": "4d72e64518bcd95ddadedc70d57aa809ce322a91742f3d24f82c8a4b33cdfeea"
+    },
+    {
+      "role": "tree_and_logos",
+      "file": "figure/preview/figure3/TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "bytes": 1925227,
+      "pages": 16,
+      "page_mm": [
+        210,
+        297
+      ],
+      "page_records": [
+        {
+          "page": 1,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 2,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 3,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 4,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 5,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 6,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 7,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 8,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 9,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 10,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 11,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 12,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 13,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 14,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 15,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 16,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/DTKJBB+ArialMT",
+            "/FEEDKI+Arial-BoldMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        }
+      ],
+      "sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "file": "figure/preview/figure3/GROseq_JASPAR_all_significant_pairs.pdf",
+      "bytes": 15227929,
+      "pages": 124,
+      "page_mm": [
+        210,
+        297
+      ],
+      "page_records": [
+        {
+          "page": 1,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 2,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 3,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 4,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 5,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 6,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 7,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 8,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 9,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 10,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 11,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 12,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 13,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 14,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 15,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 16,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 17,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 18,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 19,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 20,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 21,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 22,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 23,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 24,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 25,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 26,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 27,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 28,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 29,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 30,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 31,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 32,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 33,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 34,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 35,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 36,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 37,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 38,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 39,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 40,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 41,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 42,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 43,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 44,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 45,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 46,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 47,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 48,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 49,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 50,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 51,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 52,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 53,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 54,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 55,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 56,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 57,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 58,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 59,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 60,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 61,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 62,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 63,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 64,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 65,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 66,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 67,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 68,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 69,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 70,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 71,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 72,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 73,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 74,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 75,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 76,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 77,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 78,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 79,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 80,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 81,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 82,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 83,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 84,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 85,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 86,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 87,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 88,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 89,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 90,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 91,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 92,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 93,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 94,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 95,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 96,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 97,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 98,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 99,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 100,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 101,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 102,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 103,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 104,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 105,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 106,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 107,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 108,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 109,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 110,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 111,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 112,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 113,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 114,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 115,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 116,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 117,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 118,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 119,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 120,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 121,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 122,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 123,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 124,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EBJXPS+ArialMT",
+            "/HUHOJL+Arial-BoldMT",
+            "/DXHEAF+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        }
+      ],
+      "sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f"
+    },
+    {
+      "role": "class_positions",
+      "file": "figure/preview/figure3/motif_sequence_class_positions_A4.pdf",
+      "bytes": 95305,
+      "pages": 1,
+      "page_mm": [
+        210,
+        297
+      ],
+      "page_records": [
+        {
+          "page": 1,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/EYDZVI+ArialMT",
+            "/FTSYIK+Arial-BoldMT",
+            "/DDQKPB+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        }
+      ],
+      "sha256": "fce92124fceb0a9dd29de50b7652ae2801ef6704b6d959e415ccac2c5b797c3d"
+    },
+    {
+      "role": "all_sequence_classes",
+      "file": "figure/preview/figure3/all68_sequence_class_positions_A4.pdf",
+      "bytes": 189656,
+      "pages": 6,
+      "page_mm": [
+        210,
+        297
+      ],
+      "page_records": [
+        {
+          "page": 1,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/BMQGEF+ArialMT",
+            "/GYGTFK+Arial-BoldMT",
+            "/DDQKPB+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 2,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/BMQGEF+ArialMT",
+            "/GYGTFK+Arial-BoldMT",
+            "/DDQKPB+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 3,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/BMQGEF+ArialMT",
+            "/GYGTFK+Arial-BoldMT",
+            "/DDQKPB+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 4,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/BMQGEF+ArialMT",
+            "/GYGTFK+Arial-BoldMT",
+            "/DDQKPB+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 5,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/BMQGEF+ArialMT",
+            "/GYGTFK+Arial-BoldMT",
+            "/DDQKPB+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        },
+        {
+          "page": 6,
+          "dimensions_mm": [
+            210.00000000000668,
+            296.9999999999902
+          ],
+          "embedded_Arial_fonts": [
+            "/BMQGEF+ArialMT",
+            "/GYGTFK+Arial-BoldMT",
+            "/DDQKPB+Arial-ItalicMT"
+          ],
+          "minimum_ordinary_label_pt": 8.5,
+          "raster_images": 0
+        }
+      ],
+      "sha256": "c3ac964391b4abef1d871c59095dc54afde87e8c8c4e3630cc4a9e290a99489d"
+    }
+  ],
+  "pages": [
+    {
+      "role": "overview",
+      "page": 1,
+      "file": "figure/preview/figure3/full_page_previews/overview/page-1.png",
+      "sha256": "d967086deec31783e72cb614704e6d3fcff733245daa1d793a37e401b41d6986",
+      "bytes": 448121,
+      "source_pdf": "TSS_TES_Arial_readability_two_pages_A4.pdf",
+      "source_pdf_sha256": "4d72e64518bcd95ddadedc70d57aa809ce322a91742f3d24f82c8a4b33cdfeea",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\stage_class_coloured\\v003\\drafts_01\\Figure3_class_coloured_page1_A4_page-1.png"
+    },
+    {
+      "role": "overview",
+      "page": 2,
+      "file": "figure/preview/figure3/full_page_previews/overview/page-2.png",
+      "sha256": "64422e10d0df79f2873ea2ddf291cc2484d1cf9880276d055c2fb2c96b3c877a",
+      "bytes": 360404,
+      "source_pdf": "TSS_TES_Arial_readability_two_pages_A4.pdf",
+      "source_pdf_sha256": "4d72e64518bcd95ddadedc70d57aa809ce322a91742f3d24f82c8a4b33cdfeea",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\overview\\page-2.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 1,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-1.png",
+      "sha256": "bd461555234ad886b64b0ea72af4d7f8521ecf679bf12782459784a8422f264e",
+      "bytes": 111791,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-01.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 2,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-2.png",
+      "sha256": "9ca6382ecfe01d894f72c130478b04abfcfdf129324400b98dc90b237878dbf2",
+      "bytes": 110738,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-02.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 3,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-3.png",
+      "sha256": "3be8fbcfdafa69682244e8a9e591cbada19289a7b2b89ddfc41a5a0fad5fd6f2",
+      "bytes": 112951,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-03.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 4,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-4.png",
+      "sha256": "3e7b6c4615c382f41a22f20e4f4434258742abf2885a16fc206424eaf58c14ad",
+      "bytes": 71634,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-04.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 5,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-5.png",
+      "sha256": "72d138d3502ba402b3ff3e52fb4d2ca457e4e0e342d52325efef57fe5636e2b9",
+      "bytes": 176273,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-05.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 6,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-6.png",
+      "sha256": "bc21d80c33213d32c79f6e28b56995e176ad5203df798e13dda7bc9a285e59bd",
+      "bytes": 177570,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-06.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 7,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-7.png",
+      "sha256": "40a23c049227ce61f8f0e5706a5d1f66ae824b123e567bc42ceb4195e9030607",
+      "bytes": 175755,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-07.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 8,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-8.png",
+      "sha256": "73698774ea9cb25f2fa5af6d3069c29c7e93f956c53c3087536bca575399fce0",
+      "bytes": 182181,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-08.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 9,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-9.png",
+      "sha256": "4ecff1dcca0310f8fd4b9f574882209fc90c1ec5682bad6a22f6c90fc70aa69f",
+      "bytes": 178907,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-09.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 10,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-10.png",
+      "sha256": "700a510ed4a9ea92ea5e2fdc5763dd54197bac00420ebcc5db43748245630d8b",
+      "bytes": 174266,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-10.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 11,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-11.png",
+      "sha256": "768589adb7777d57658d056ad589b3e6528651256030f3e975faf0ce31760af2",
+      "bytes": 175232,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-11.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 12,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-12.png",
+      "sha256": "36cd75a5b4af5dc4a440a38c805a5919d0b559403457011844a2de24a5001256",
+      "bytes": 179015,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-12.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 13,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-13.png",
+      "sha256": "2d6484db25fac3a17c971e5933d14f429500a148a09849ee191262f39d723afe",
+      "bytes": 170914,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-13.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 14,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-14.png",
+      "sha256": "86cf5b07bd1add89efb8c18942906009661fa609bee54f313e9cffc951164d8a",
+      "bytes": 170531,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-14.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 15,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-15.png",
+      "sha256": "a93956987b8dc901b6a2e18d2358706dbee9ab279d1a29806459fab456d34881",
+      "bytes": 173655,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-15.png"
+    },
+    {
+      "role": "tree_and_logos",
+      "page": 16,
+      "file": "figure/preview/figure3/full_page_previews/tree_and_logos/page-16.png",
+      "sha256": "88245020628227779ab64b5ac66f9ef6bbeaebab44478b5740e6a7cf322eb1a9",
+      "bytes": 79875,
+      "source_pdf": "TSS_TES_full_tree_and_all_logos_Arial_A4.pdf",
+      "source_pdf_sha256": "de15611882c78d8497a9df9b22dc63c0e779193fafbce667e7271b1436092fef",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\tree_and_logos\\page-16.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 1,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-1.png",
+      "sha256": "134f682d2c5a622effd14ecb741ec8454d831c85238ce04d3ceacbf0810704d1",
+      "bytes": 205821,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-001.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 2,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-2.png",
+      "sha256": "c43cfd499257423ce63f4a9b130f9e5e12cf35cea3d88d67e0f017b92c087dbf",
+      "bytes": 203396,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-002.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 3,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-3.png",
+      "sha256": "a2f5778dcad1dd3a40c58a832cf8ae74bfda164d4a2a5608e98c339686bc1d84",
+      "bytes": 205145,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-003.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 4,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-4.png",
+      "sha256": "1bc6062151f1e53df2cdf35419c128d5a20297601a16939392c0767d955292b1",
+      "bytes": 204203,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-004.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 5,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-5.png",
+      "sha256": "d5cd733d4ec9cc3b3a79af15a5c3bc4d2046985a450bc311ce7a15fdb4cdbecb",
+      "bytes": 214052,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-005.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 6,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-6.png",
+      "sha256": "97277ee7a05dd926bbf75b496224d4ee4e1a47b4fb3fb5fccf346fafdbe4e106",
+      "bytes": 230263,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-006.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 7,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-7.png",
+      "sha256": "50d60892d07057d2410d325149f020b1fc2bd8b8b0f01782dd9dc17f4c61fa54",
+      "bytes": 226327,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-007.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 8,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-8.png",
+      "sha256": "718aef35686d974b8f51bf8969577702c590993483d07dccdc96f99690f58c79",
+      "bytes": 217799,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-008.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 9,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-9.png",
+      "sha256": "dfca1ff5dc35e12f690c20318323e540bee5d1e65bd3d2c77b5a13bccfe6813a",
+      "bytes": 218932,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-009.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 10,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-10.png",
+      "sha256": "6ec213363ac1e320a7d7993e292be88e9f92589041d3150946371840bee72ebb",
+      "bytes": 235898,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-010.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 11,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-11.png",
+      "sha256": "975f3de7331ba78c9cf12796e6adf1aca5593b81eb939030284053bd148bc2c6",
+      "bytes": 236011,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-011.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 12,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-12.png",
+      "sha256": "6e46ae8eac0e6b2cb139c82d5964a6cff2a77d9d5bf89ccb09979520442f358c",
+      "bytes": 225705,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-012.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 13,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-13.png",
+      "sha256": "edfa57ef5e7dca022d0ba5da93ad42857c8f0d3e1417b9dacade90bc2fbfa94f",
+      "bytes": 234503,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-013.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 14,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-14.png",
+      "sha256": "9eefbc49f505e2e4a59b86818f0b426c5d5fb339c85358840a19bae415d49e5d",
+      "bytes": 227342,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-014.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 15,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-15.png",
+      "sha256": "c03a43cae2d877c577eba3475167b36a18aa9055867786c9d6dec949a511c014",
+      "bytes": 234616,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-015.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 16,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-16.png",
+      "sha256": "c48cfbc33139e5a449d3c563ca67f38af5f0dd3af8d37ab756e36cb37d6ea048",
+      "bytes": 232679,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-016.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 17,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-17.png",
+      "sha256": "0d33218f175e96f9db5c11fd85b73c29379c6be9597985b7b8b833a169993932",
+      "bytes": 226279,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-017.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 18,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-18.png",
+      "sha256": "e96df964e62a96bf3bc6c3212b34a5bb091efaaf2b711f3b545e5e76a7766239",
+      "bytes": 233481,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-018.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 19,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-19.png",
+      "sha256": "b34918de46391a02f75e83a3bcca024e0f91938ad506069dd29554a09936de38",
+      "bytes": 231209,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-019.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 20,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-20.png",
+      "sha256": "7e692f69743c309fcf85f2de6cf3318589f4da34d17357bac8552542ac3bf9b7",
+      "bytes": 228645,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-020.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 21,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-21.png",
+      "sha256": "371fb211cc7c385b402bfb94a400e616533ffff3c41944001e6e4755b70f9aab",
+      "bytes": 221472,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-021.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 22,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-22.png",
+      "sha256": "b2ab10fd9faba3a8104f31682436792c27abd6c52a309eab0504bbfd5287f814",
+      "bytes": 224343,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-022.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 23,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-23.png",
+      "sha256": "5b481fd91801786b1880e22ea1d3d52d3ac2fbad5694808de1b6370ceb80f8bf",
+      "bytes": 223568,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-023.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 24,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-24.png",
+      "sha256": "dce1d4b747568fdaf2e7dd7ce97a99cbaad42db4b3fc4bed96cf21c585a1bfd4",
+      "bytes": 222828,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-024.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 25,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-25.png",
+      "sha256": "0659f24f97bb54ed58ad799e42782cc57243dfa6de8d1e8269f28a60054fc244",
+      "bytes": 224292,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-025.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 26,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-26.png",
+      "sha256": "0ec018c31f81380163606d4fad21399923967de4e28a0cc0bb325979d1479498",
+      "bytes": 217652,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-026.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 27,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-27.png",
+      "sha256": "df98dea931014d1c7389dfc78e9e78c745c2463bc16485a693153da552cec772",
+      "bytes": 224937,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-027.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 28,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-28.png",
+      "sha256": "c804a3b94ee9e0d498519efc156b3f682fd79ecc46501455549748848bbbd49c",
+      "bytes": 232745,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-028.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 29,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-29.png",
+      "sha256": "c617702964a18e9eb2090540b3fe2ba379c19efb4b5478db4000d993c679f5f5",
+      "bytes": 241340,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-029.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 30,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-30.png",
+      "sha256": "e08131206d62ea8b6f44925078a35a15fb1caa3b402745afcc2a0eaf4f767102",
+      "bytes": 234626,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-030.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 31,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-31.png",
+      "sha256": "72e057229db94d9274c3c82732ce2fa66d2f08c1bc06e0d34dfd99dc0ed98b01",
+      "bytes": 236098,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-031.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 32,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-32.png",
+      "sha256": "1340f74692852f3cd8d7d7c4707600d05ddc2f86afccf89080905de370a61790",
+      "bytes": 236053,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-032.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 33,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-33.png",
+      "sha256": "a04937eb6f905aa77050c717bf4901e5ae872e9bd388eb143885f8c7ab5bdbeb",
+      "bytes": 230280,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-033.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 34,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-34.png",
+      "sha256": "2403ffce5ecec76b0310fc467642d3eab9c88b5e94a5e28c645781b2d56687ab",
+      "bytes": 229904,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-034.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 35,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-35.png",
+      "sha256": "50d5c0373bbeaa88c0cde6cdcbbb129cd48ef5a18608efac484c80e14614ab72",
+      "bytes": 232560,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-035.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 36,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-36.png",
+      "sha256": "abf104ddfc4484e5b6efc50a2d5d2b13f3e90400cf0b216adaaf968d9e2caf0a",
+      "bytes": 230707,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-036.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 37,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-37.png",
+      "sha256": "7327055904f1d99cfe1a5d8490d5c105db307a2a56292ece4156e6247710ff99",
+      "bytes": 233670,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-037.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 38,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-38.png",
+      "sha256": "f4b13915dc1153af73a28fd38d7284fc42414aa799f7f51783a7da66e59129e6",
+      "bytes": 225747,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-038.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 39,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-39.png",
+      "sha256": "058a02bea3d9c5785e02858b028e92976088d0e5cf78a809559948fa2edc92ac",
+      "bytes": 221995,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-039.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 40,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-40.png",
+      "sha256": "fcf43edeacb59e77273b2feda0f666207a5aa3a7a9c26d54bdb31071a6bbcd1c",
+      "bytes": 224290,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-040.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 41,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-41.png",
+      "sha256": "d624f4274e3e4c7ae86a4e8e9e81d967d57c6edef0ef3c55fc15c472977dd748",
+      "bytes": 222921,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-041.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 42,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-42.png",
+      "sha256": "dfb895863cda8fca166d884a1bd96adba275229f121a45c12d7226bbf8237358",
+      "bytes": 219619,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-042.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 43,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-43.png",
+      "sha256": "5be4c985e878404ef1e5d83b447314ec85aa6598ae6ca53e282304941b18c50e",
+      "bytes": 223386,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-043.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 44,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-44.png",
+      "sha256": "c8c564d288febc919924ebcb562c6782003250cf6a52bdaf797545b563839f4c",
+      "bytes": 219003,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-044.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 45,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-45.png",
+      "sha256": "a07f4584bf517b09ea2d911196404b4425e120b35f8d6ba181bec2780a8d5f19",
+      "bytes": 222390,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-045.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 46,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-46.png",
+      "sha256": "cbd872451abf86ed0a3236b7abc2fe9b71ef367e2bb270783e5573d6eb66469d",
+      "bytes": 219933,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-046.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 47,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-47.png",
+      "sha256": "b50b0288350443bd794578d6a42e67b093704752ffc6c32037712e08101ceb1b",
+      "bytes": 219659,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-047.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 48,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-48.png",
+      "sha256": "896d79ca13edd96f744c25d9625894f8a7bb6748585a9e6e03dbac6a5d718a3b",
+      "bytes": 220265,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-048.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 49,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-49.png",
+      "sha256": "4bb5c4852dd36cf5ba7247b262159902b0b1df4a879165c2feff1aff32e50490",
+      "bytes": 216488,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-049.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 50,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-50.png",
+      "sha256": "87eff8fa7a8b9c00754b5fdab3d16e4b02ccc5cbb608a4f6c2ad0b26200fb53d",
+      "bytes": 216004,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-050.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 51,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-51.png",
+      "sha256": "e5ad5f107df42e553822d6096740fbc898e7c1371474440299be8d07a6de1927",
+      "bytes": 217088,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-051.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 52,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-52.png",
+      "sha256": "d423a97d651f7acc3c8c404bcbe54c55a360dc95a389e5d18383b459346a7e50",
+      "bytes": 218961,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-052.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 53,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-53.png",
+      "sha256": "ca4ca3a51031de89c2a1f65322fadb5386051e8ecd7c74ad4764627e104123d1",
+      "bytes": 219641,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-053.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 54,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-54.png",
+      "sha256": "84e42f44ea7bc8bc8c3646901317d8ad507571b7ba91359e147f16992eb74d16",
+      "bytes": 215908,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-054.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 55,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-55.png",
+      "sha256": "21aa9b81a7f6bdfd6bb3225b43c38b426fe5f9f6964b5d4b5d50d258270cf72c",
+      "bytes": 220803,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-055.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 56,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-56.png",
+      "sha256": "ace0de47864b48a961e1e978265da74a0a6d91ac7b3aad721ad53b316ed595f3",
+      "bytes": 218689,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-056.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 57,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-57.png",
+      "sha256": "6298023e40ff4e9af1c0a444c89940ce50118acc1d22b255c507361a141a8fc1",
+      "bytes": 216008,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-057.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 58,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-58.png",
+      "sha256": "6d461472fbd3c24fb869b02b5ad7374f156e8f541f4a541cb1b271cc6bc55e5c",
+      "bytes": 217480,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-058.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 59,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-59.png",
+      "sha256": "cd94d3b078dee473f5f06635f1e98e877b178510a60bc55e7c2c521a24c8ec9a",
+      "bytes": 217553,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-059.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 60,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-60.png",
+      "sha256": "57ab31dd280844c3f50f7280d0afd6d1abe8b11c5af64cc50ac1345bdf1f7e98",
+      "bytes": 221077,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-060.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 61,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-61.png",
+      "sha256": "e5e8f185e9ef5cbeb711af47f1228de63991ac15f62a677217a28ced46ac9b45",
+      "bytes": 229008,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-061.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 62,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-62.png",
+      "sha256": "4a27ab9a9485c4c783b907911bfb00a33b5a71f95dd7e519d5d9d2dac647cfae",
+      "bytes": 236445,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-062.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 63,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-63.png",
+      "sha256": "c9b3cf43cab4642cd063000f5b864be29644a3fbd654d2816338e684affc6e49",
+      "bytes": 210202,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-063.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 64,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-64.png",
+      "sha256": "88429a0368a4a6eed2b3c0e26e5b4f506f8a2792fb67d6f798f0bbc3927fd35b",
+      "bytes": 209630,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-064.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 65,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-65.png",
+      "sha256": "fcf959c0721e5c9d369292a313447c8fe4490bc0c0830fe27267ed4e63b4e963",
+      "bytes": 212332,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-065.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 66,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-66.png",
+      "sha256": "906d4581170961ff40344352f06da348b82a25a6920e803ef2578d9a0673a877",
+      "bytes": 238476,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-066.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 67,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-67.png",
+      "sha256": "824f447d06c044b8528d1063147513c7732ba1a663d744c1c8403a6235edbb85",
+      "bytes": 233860,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-067.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 68,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-68.png",
+      "sha256": "86098eacd66cb479ecd6a94be4c38f0f33ed979b905e28009e62ac08d86f8540",
+      "bytes": 237208,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-068.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 69,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-69.png",
+      "sha256": "a2155a4268024dddc72e5462b970287d93546d7e4b091a315b20e0f5f13607cb",
+      "bytes": 238522,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-069.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 70,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-70.png",
+      "sha256": "d0e770bf25196b37e000df5df3330e85aa868deb8f1c57f95a70ddece1ce1e99",
+      "bytes": 234158,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-070.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 71,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-71.png",
+      "sha256": "6792759cb4393f1acc17491ec2c81c7f99b97db5fa1e230c91140d6add255796",
+      "bytes": 234999,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-071.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 72,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-72.png",
+      "sha256": "057110302f703314ff1bceb57c01004183cd6c99c53a91869fba0f7e8435c98b",
+      "bytes": 234229,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-072.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 73,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-73.png",
+      "sha256": "2f7dd3e5e457e31c8b0e9253c7872d4ff00786cf415277236e5f1817c64cc680",
+      "bytes": 228020,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-073.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 74,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-74.png",
+      "sha256": "2ba6120fe49e30df5d47139bd04bad4cf6ff291c4bd4eb8e0f26fe3abf527051",
+      "bytes": 229563,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-074.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 75,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-75.png",
+      "sha256": "ca22572743b308e7d674ab396fe973351b382c8830395f8c0416a1874406d879",
+      "bytes": 225292,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-075.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 76,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-76.png",
+      "sha256": "5a574eca77a377695c132ea5e41ac04a43f5296a3f48a1f1b1c4846a6bc75fd9",
+      "bytes": 228283,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-076.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 77,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-77.png",
+      "sha256": "bea7d9e622a90649db4d010abdb388e0ce7844f3db408df9f1cdf5facd630f88",
+      "bytes": 226481,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-077.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 78,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-78.png",
+      "sha256": "e035d070d996588b63e8b4800840aa5376371d040152e86b34d6a623568222e6",
+      "bytes": 228658,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-078.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 79,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-79.png",
+      "sha256": "4784393f34222224a873f693266fd5624213383741cbc6a0bbcd026fbc5e86e4",
+      "bytes": 228608,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-079.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 80,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-80.png",
+      "sha256": "cbd6460109059bbe19375235b3d3d750f6985b6d639263b1d9e661a3db05593c",
+      "bytes": 230406,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-080.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 81,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-81.png",
+      "sha256": "0219adb9c54a4c1fde94395a1d5760ab9513729db58a4240a67d1c2dbf83ff26",
+      "bytes": 223598,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-081.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 82,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-82.png",
+      "sha256": "f99adad4fd8ee7f8c1a7b1da6fdc349e1d131d55d35dfed4b298a4bc14a28172",
+      "bytes": 217062,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-082.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 83,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-83.png",
+      "sha256": "e6f9f18f02e0aaf385f0740bd3b5ff3e550d1a556cea972faf26cba74ea92648",
+      "bytes": 223285,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-083.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 84,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-84.png",
+      "sha256": "6dde91e0fd1a22cfa07a2a9941ae61bd70ff09c4a4fe1ea701b006ea9f3e4d1f",
+      "bytes": 218081,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-084.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 85,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-85.png",
+      "sha256": "886dc8002cdd0802a66e919e40c4e6e7c4be929c952a49b46007f85731624fef",
+      "bytes": 209776,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-085.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 86,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-86.png",
+      "sha256": "8833ac42dc70ff1ebf369aaacaeccc7af2547e8de0d4cc01bc6cee8968c08765",
+      "bytes": 207232,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-086.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 87,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-87.png",
+      "sha256": "e6d4e41ab5432d757d41dde28ad4db195b7ad0984b74290544e3800f88650944",
+      "bytes": 229370,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-087.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 88,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-88.png",
+      "sha256": "b26b4afdecf5831fb8c34ceb2700e57970e1b26bc4822d15ca8b1eb44a607bf5",
+      "bytes": 233460,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-088.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 89,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-89.png",
+      "sha256": "5585481eeac94514b099b33771b5e69eaafe253a6febb00e65f65a3dc1ad9f37",
+      "bytes": 225233,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-089.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 90,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-90.png",
+      "sha256": "0ae7c8ede8e7f56e28d02030308b730886f0e4145b7df0348458f7f972a77eb7",
+      "bytes": 232448,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-090.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 91,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-91.png",
+      "sha256": "191a7d1e4019343786171025e633efcba57eb17c787b547a034855508194a1ab",
+      "bytes": 230630,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-091.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 92,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-92.png",
+      "sha256": "93feaa3134de94002b70bddfa0c095364a334e0264377643adade8cdc8ea0654",
+      "bytes": 221002,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-092.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 93,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-93.png",
+      "sha256": "2faccb57ded58f977fca276e33084ef43658fd14a3e46f7d2ca216226b005ff3",
+      "bytes": 219796,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-093.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 94,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-94.png",
+      "sha256": "c88c2b0b82d84fed335c50e81b6e330aef4f707978c4d964c238b5ee7bec576c",
+      "bytes": 222283,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-094.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 95,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-95.png",
+      "sha256": "225b2d55bd62499c62148244b57a950a297f07dfc1d49d5006841cfbd9d42642",
+      "bytes": 219491,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-095.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 96,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-96.png",
+      "sha256": "65a123193ebac0b6ff012ae75fc4b231eea661949eb2574306bbad0d65963152",
+      "bytes": 225119,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-096.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 97,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-97.png",
+      "sha256": "84a33cd8a3104d103037c3ac4e4f5529b702375feb4e2d920fc1fefacc056360",
+      "bytes": 217087,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-097.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 98,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-98.png",
+      "sha256": "261d83ab2644ae6042410296863d0591ec3125ac3da72f74a6c7374698658c53",
+      "bytes": 218157,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-098.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 99,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-99.png",
+      "sha256": "7b5a0787dc3002a1a1b091ceb9479316053f2bc2f6a9e38b39c2aadb3f25288f",
+      "bytes": 219871,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-099.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 100,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-100.png",
+      "sha256": "2d86f5061ddfe3747ccd536250c04ae3527829f2d5b5b0810cf0bbd95f5cf3db",
+      "bytes": 218048,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-100.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 101,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-101.png",
+      "sha256": "e6614d6987757bb7e9048bf74de02085dce17dd70fc35f90b45aa9a83be801a5",
+      "bytes": 217258,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-101.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 102,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-102.png",
+      "sha256": "4124d0eb3694027948908f036879ad725f8fc20a0872655ef403bcd09af93b89",
+      "bytes": 214676,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-102.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 103,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-103.png",
+      "sha256": "3b58550c822b84df5f8595f68c7713b69409e4f6b8b78aa611fd2e8ebfc92131",
+      "bytes": 221350,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-103.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 104,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-104.png",
+      "sha256": "82c41ac79c6410a12cd15c7f79cd671508e1912f2d54aa8d022285e6e5d443d7",
+      "bytes": 232003,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-104.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 105,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-105.png",
+      "sha256": "120c82a36c21ad1d3b6fdb4206301d6d20087443d5d24d42c758056c3a26aa1a",
+      "bytes": 233899,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-105.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 106,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-106.png",
+      "sha256": "2705c4df7ed412830b5a1b9c6d824c94fd86aa5d133b669efd30f89d087c1c69",
+      "bytes": 236324,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-106.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 107,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-107.png",
+      "sha256": "ec9939e8610fe8f83ec0704dd3d62e89bf99314f5e8aed166198ab99582932fc",
+      "bytes": 225346,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-107.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 108,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-108.png",
+      "sha256": "508d79588f8a48b735642f4714f9ef571d0c04e805653d64facaafb460f100b1",
+      "bytes": 225801,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-108.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 109,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-109.png",
+      "sha256": "1bb6723eb9bf5a764a18551b6b2247ea0fee164a8264bbb7b188caaf0b1bee2c",
+      "bytes": 229884,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-109.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 110,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-110.png",
+      "sha256": "13b80dfdbd9c29433a6089e5ec5afdc97d84b927dadb7a2a2f8c00ada9299e97",
+      "bytes": 223108,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-110.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 111,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-111.png",
+      "sha256": "e34b5c4d303c56d89ce2f619a044b4d71b59bc6d9fae9818ed75eaa0c61eb94e",
+      "bytes": 223077,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-111.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 112,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-112.png",
+      "sha256": "a70d98986105127b31d6c69c1028d7dc576262cac174cf84f9651d2c2a697ea3",
+      "bytes": 228260,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-112.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 113,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-113.png",
+      "sha256": "9974836227c4b9526f0fd0f52e4bb30e9b787fd7fe7524a454449b74cd6a6651",
+      "bytes": 219336,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-113.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 114,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-114.png",
+      "sha256": "8abdea601ee98373ae0e697a23412a208b3d76229229a72bdf3bf94424889ec6",
+      "bytes": 219898,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-114.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 115,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-115.png",
+      "sha256": "f836f2ef6b52513e372bb79c303ccc3348de9124acd3804967d7a3ad8fa50f49",
+      "bytes": 223662,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-115.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 116,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-116.png",
+      "sha256": "f2460e60f7a465b140934fe677b838034bad68a2dc31fa2ffba19e6b6a90003d",
+      "bytes": 221340,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-116.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 117,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-117.png",
+      "sha256": "955a5a68b51de4f45f25f4f51bee0bfd5c81944a1f90defaa83093b795ee4952",
+      "bytes": 224544,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-117.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 118,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-118.png",
+      "sha256": "861402446d8ef2697eb4a8c0ba2a0154135e4e7afeb33c67ef9a7c12569336c1",
+      "bytes": 221545,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-118.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 119,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-119.png",
+      "sha256": "08cacd7d9bba2ca1776076ffb101ace837f5ae5c2a9bc11910fbe1fb4d5cea9b",
+      "bytes": 215164,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-119.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 120,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-120.png",
+      "sha256": "1aba47e57f9478100762e7c13217926ab7a5ded34b94e5610e1678f209d5c933",
+      "bytes": 216486,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-120.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 121,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-121.png",
+      "sha256": "5d4d948fcdd0755e59be45f903691d375ddaaa7382f3b82940f1efc8412bac8a",
+      "bytes": 218727,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-121.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 122,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-122.png",
+      "sha256": "b48a515bc5b2a38f39a55e7f23cfafcde73f229a1043c2f4ebac07ac76871d7b",
+      "bytes": 216762,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-122.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 123,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-123.png",
+      "sha256": "c73f92974a630785649eb689ce6b4a26210a7a4f9015d62510e54f1836788e90",
+      "bytes": 218916,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-123.png"
+    },
+    {
+      "role": "all_JASPAR_pairs",
+      "page": 124,
+      "file": "figure/preview/figure3/full_page_previews/all_JASPAR_pairs/page-124.png",
+      "sha256": "023104af5b1aeb997404ec9314d18795bdd4e19f122d1e6620344d58f8f76747",
+      "bytes": 143721,
+      "source_pdf": "GROseq_JASPAR_all_significant_pairs.pdf",
+      "source_pdf_sha256": "535bca757206ca98bf340d9e9f66b04b01c5ce7c4244e230dc7be247510ba24f",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\outputs\\GROseq_TSS_TES_Arial排版定稿_20261127\\full_page_previews\\all_JASPAR_pairs\\page-124.png"
+    },
+    {
+      "role": "class_positions",
+      "page": 1,
+      "file": "figure/preview/figure3/full_page_previews/class_positions/page-1.png",
+      "sha256": "ade8da4a2bbdef2927dccf42173ba6147d67fd56c4ae44549deba6bebfc206e5",
+      "bytes": 171063,
+      "source_pdf": "motif_sequence_class_positions_A4.pdf",
+      "source_pdf_sha256": "fce92124fceb0a9dd29de50b7652ae2801ef6704b6d959e415ccac2c5b797c3d",
+      "dpi": 160,
+      "reference_creation": "copied_existing_reviewed_source",
+      "copied_source": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\github_figure3_support60_20261127\\stage_class_coloured\\v003\\drafts_01\\motif_sequence_class_positions_A4_page-1.png"
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 1,
+      "file": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-1.png",
+      "sha256": "f156c9a04d1b12d7b5c66f2edae8a1ff98f47df305eb005156546aec58f96829",
+      "bytes": 159377,
+      "source_pdf": "all68_sequence_class_positions_A4.pdf",
+      "source_pdf_sha256": "c3ac964391b4abef1d871c59095dc54afde87e8c8c4e3630cc4a9e290a99489d",
+      "dpi": 160,
+      "reference_creation": "actually_rendered_new_class_atlas",
+      "copied_source": null
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 2,
+      "file": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-2.png",
+      "sha256": "37bce89bc0b4afdb46089f7f2a4d2812d28cb1af878617da22ee9e618eedcda0",
+      "bytes": 159368,
+      "source_pdf": "all68_sequence_class_positions_A4.pdf",
+      "source_pdf_sha256": "c3ac964391b4abef1d871c59095dc54afde87e8c8c4e3630cc4a9e290a99489d",
+      "dpi": 160,
+      "reference_creation": "actually_rendered_new_class_atlas",
+      "copied_source": null
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 3,
+      "file": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-3.png",
+      "sha256": "8c3d32fd9e6d4d53393892329c986cb6bcff9c505abb706562945ff53e88a8bf",
+      "bytes": 160617,
+      "source_pdf": "all68_sequence_class_positions_A4.pdf",
+      "source_pdf_sha256": "c3ac964391b4abef1d871c59095dc54afde87e8c8c4e3630cc4a9e290a99489d",
+      "dpi": 160,
+      "reference_creation": "actually_rendered_new_class_atlas",
+      "copied_source": null
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 4,
+      "file": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-4.png",
+      "sha256": "12340f47f722eab634053eb208a365a56d0ec3d070110dd7dc5d38889dd94ca3",
+      "bytes": 156305,
+      "source_pdf": "all68_sequence_class_positions_A4.pdf",
+      "source_pdf_sha256": "c3ac964391b4abef1d871c59095dc54afde87e8c8c4e3630cc4a9e290a99489d",
+      "dpi": 160,
+      "reference_creation": "actually_rendered_new_class_atlas",
+      "copied_source": null
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 5,
+      "file": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-5.png",
+      "sha256": "199a824593103b5fc7a002e568f0fa16b216258821b273b80ba143c6a97bbfee",
+      "bytes": 162430,
+      "source_pdf": "all68_sequence_class_positions_A4.pdf",
+      "source_pdf_sha256": "c3ac964391b4abef1d871c59095dc54afde87e8c8c4e3630cc4a9e290a99489d",
+      "dpi": 160,
+      "reference_creation": "actually_rendered_new_class_atlas",
+      "copied_source": null
+    },
+    {
+      "role": "all_sequence_classes",
+      "page": 6,
+      "file": "figure/preview/figure3/full_page_previews/all_sequence_classes/page-6.png",
+      "sha256": "06aafd3ff79051174be3cb746ea85401ce076f5f3f4fb24f00ac5660b0017a4b",
+      "bytes": 135607,
+      "source_pdf": "all68_sequence_class_positions_A4.pdf",
+      "source_pdf_sha256": "c3ac964391b4abef1d871c59095dc54afde87e8c8c4e3630cc4a9e290a99489d",
+      "dpi": 160,
+      "reference_creation": "actually_rendered_new_class_atlas",
+      "copied_source": null
+    }
+  ],
+  "source_reuse": {
+    "unchanged_original_pages": 141,
+    "unchanged_original_PNGs_SHA_exact": true,
+    "two_complete_original_appendix_PDFs_byte_identical": true,
+    "main_page2_content_stream_geometry_text_font_fingerprint_unchanged": true,
+    "main_page1_approved_draft_reused": true,
+    "standalone_approved_draft_reused": true
+  },
+  "new_atlas_pages_rendered": 6,
+  "render_dpi": 160,
+  "ordinary_labels_minimum_pt": 8.5,
+  "font_audits_all_pages": true,
+  "root_main_and_standalone_visual_review": "approved; root message 2026-11-27",
+  "new_six_page_visual_review": "all_six_final_atlas_pages_visually_passed; see atlas_visual_review.json",
+  "formal_portable_numeric_redraw": "not run by author-side reference assembly; release owner will run from repository"
+}

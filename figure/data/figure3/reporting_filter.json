@@ -1,0 +1,1040 @@
+{
+  "schema": "groseq_deepcre_threshold_sensitivity_support60_postfilter_v1",
+  "stage": "post_clustering",
+  "source_cluster_min_support": 30,
+  "reporting_min_support": 60,
+  "candidate_pool_minimum_exclusive": 100,
+  "species": {
+    "arabidopsis": {
+      "stage": "post_clustering",
+      "source_cluster_min_support": 30,
+      "reporting_min_support": 60,
+      "source_discovery_sha256": "2a1ae9a76de64247c33738dbebbf0cd7bcc5f2080054eff6c227daacc40600ea",
+      "source_h5_sha256": "1d0359d49c7947cb9fb3d1adbe8125e8531185abd9fa16dbaa022c579b1e7834",
+      "filtered_h5_sha256": "b5985d66634d070b07dacc51961be8dcc939da398dcacd160c1670ab070bd785",
+      "source_n_patterns": 31,
+      "kept_ids": [
+        "arabidopsis_positive_pattern_0",
+        "arabidopsis_positive_pattern_1",
+        "arabidopsis_positive_pattern_2",
+        "arabidopsis_positive_pattern_3",
+        "arabidopsis_positive_pattern_4",
+        "arabidopsis_positive_pattern_5",
+        "arabidopsis_positive_pattern_6",
+        "arabidopsis_positive_pattern_7",
+        "arabidopsis_positive_pattern_8",
+        "arabidopsis_positive_pattern_9",
+        "arabidopsis_positive_pattern_10",
+        "arabidopsis_positive_pattern_11",
+        "arabidopsis_positive_pattern_12",
+        "arabidopsis_positive_pattern_13",
+        "arabidopsis_positive_pattern_14",
+        "arabidopsis_negative_pattern_0",
+        "arabidopsis_negative_pattern_1",
+        "arabidopsis_negative_pattern_2",
+        "arabidopsis_negative_pattern_3",
+        "arabidopsis_negative_pattern_4",
+        "arabidopsis_negative_pattern_5",
+        "arabidopsis_negative_pattern_6",
+        "arabidopsis_negative_pattern_7",
+        "arabidopsis_negative_pattern_8",
+        "arabidopsis_negative_pattern_9",
+        "arabidopsis_negative_pattern_10",
+        "arabidopsis_negative_pattern_11",
+        "arabidopsis_negative_pattern_12",
+        "arabidopsis_negative_pattern_13"
+      ],
+      "removed_ids": [
+        "arabidopsis_negative_pattern_14",
+        "arabidopsis_negative_pattern_15"
+      ],
+      "source_by_sign": {
+        "positive": 15,
+        "negative": 16
+      },
+      "kept_by_sign": {
+        "positive": 15,
+        "negative": 14
+      },
+      "rows": [
+        {
+          "motif_id": "arabidopsis_positive_pattern_0",
+          "catalogue_id": "At-P1",
+          "sign": "positive",
+          "n_seqlets": 3612,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_1",
+          "catalogue_id": "At-P2",
+          "sign": "positive",
+          "n_seqlets": 3260,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_2",
+          "catalogue_id": "At-P3",
+          "sign": "positive",
+          "n_seqlets": 2623,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_3",
+          "catalogue_id": "At-P4",
+          "sign": "positive",
+          "n_seqlets": 1218,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_4",
+          "catalogue_id": "At-P5",
+          "sign": "positive",
+          "n_seqlets": 1152,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_5",
+          "catalogue_id": "At-P6",
+          "sign": "positive",
+          "n_seqlets": 754,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_6",
+          "catalogue_id": "At-P7",
+          "sign": "positive",
+          "n_seqlets": 724,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_7",
+          "catalogue_id": "At-P8",
+          "sign": "positive",
+          "n_seqlets": 669,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_8",
+          "catalogue_id": "At-P9",
+          "sign": "positive",
+          "n_seqlets": 524,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_9",
+          "catalogue_id": "At-P10",
+          "sign": "positive",
+          "n_seqlets": 354,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_10",
+          "catalogue_id": "At-P11",
+          "sign": "positive",
+          "n_seqlets": 348,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_11",
+          "catalogue_id": "At-P12",
+          "sign": "positive",
+          "n_seqlets": 237,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_12",
+          "catalogue_id": "At-P13",
+          "sign": "positive",
+          "n_seqlets": 172,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_13",
+          "catalogue_id": "At-P14",
+          "sign": "positive",
+          "n_seqlets": 151,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_positive_pattern_14",
+          "catalogue_id": "At-P15",
+          "sign": "positive",
+          "n_seqlets": 141,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_0",
+          "catalogue_id": "At-N1",
+          "sign": "negative",
+          "n_seqlets": 1564,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_1",
+          "catalogue_id": "At-N2",
+          "sign": "negative",
+          "n_seqlets": 1265,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_2",
+          "catalogue_id": "At-N3",
+          "sign": "negative",
+          "n_seqlets": 858,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_3",
+          "catalogue_id": "At-N4",
+          "sign": "negative",
+          "n_seqlets": 473,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_4",
+          "catalogue_id": "At-N5",
+          "sign": "negative",
+          "n_seqlets": 455,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_5",
+          "catalogue_id": "At-N6",
+          "sign": "negative",
+          "n_seqlets": 431,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_6",
+          "catalogue_id": "At-N7",
+          "sign": "negative",
+          "n_seqlets": 371,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_7",
+          "catalogue_id": "At-N8",
+          "sign": "negative",
+          "n_seqlets": 361,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_8",
+          "catalogue_id": "At-N9",
+          "sign": "negative",
+          "n_seqlets": 289,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_9",
+          "catalogue_id": "At-N10",
+          "sign": "negative",
+          "n_seqlets": 286,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_10",
+          "catalogue_id": "At-N11",
+          "sign": "negative",
+          "n_seqlets": 169,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_11",
+          "catalogue_id": "At-N12",
+          "sign": "negative",
+          "n_seqlets": 155,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_12",
+          "catalogue_id": "At-N13",
+          "sign": "negative",
+          "n_seqlets": 107,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_13",
+          "catalogue_id": "At-N14",
+          "sign": "negative",
+          "n_seqlets": 97,
+          "kept": true
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_14",
+          "catalogue_id": "At-N15",
+          "sign": "negative",
+          "n_seqlets": 57,
+          "kept": false
+        },
+        {
+          "motif_id": "arabidopsis_negative_pattern_15",
+          "catalogue_id": "At-N16",
+          "sign": "negative",
+          "n_seqlets": 56,
+          "kept": false
+        }
+      ],
+      "n_kept_supporting_seqlets": 22820,
+      "n_kept_anchor_instances": 27845,
+      "display_instances": {
+        "TSS": {
+          "positive": 7198,
+          "negative": 2437
+        },
+        "TES": {
+          "positive": 6796,
+          "negative": 3497
+        }
+      }
+    },
+    "maize": {
+      "stage": "post_clustering",
+      "source_cluster_min_support": 30,
+      "reporting_min_support": 60,
+      "source_discovery_sha256": "8ab6ce2efe8ccf832a8a1f1275f6ad99ab825d521fda2379ea91a89e85218293",
+      "source_h5_sha256": "0bde0506324501c7d934f9628ebe6b1de6a62e8751bc3f9c37e1a76924fe8995",
+      "filtered_h5_sha256": "4ffd564cf1e208836e2ca127a1ed26502b6d68fccd3cd21bcc68ef67eecf4a0c",
+      "source_n_patterns": 31,
+      "kept_ids": [
+        "maize_positive_pattern_0",
+        "maize_positive_pattern_1",
+        "maize_positive_pattern_2",
+        "maize_positive_pattern_3",
+        "maize_positive_pattern_4",
+        "maize_positive_pattern_5",
+        "maize_positive_pattern_6",
+        "maize_positive_pattern_7",
+        "maize_positive_pattern_8",
+        "maize_positive_pattern_9",
+        "maize_positive_pattern_10",
+        "maize_positive_pattern_11",
+        "maize_positive_pattern_12",
+        "maize_positive_pattern_13",
+        "maize_positive_pattern_14",
+        "maize_negative_pattern_0",
+        "maize_negative_pattern_1",
+        "maize_negative_pattern_2",
+        "maize_negative_pattern_3",
+        "maize_negative_pattern_4",
+        "maize_negative_pattern_5",
+        "maize_negative_pattern_6",
+        "maize_negative_pattern_7",
+        "maize_negative_pattern_8",
+        "maize_negative_pattern_9",
+        "maize_negative_pattern_10",
+        "maize_negative_pattern_11",
+        "maize_negative_pattern_12",
+        "maize_negative_pattern_13",
+        "maize_negative_pattern_14"
+      ],
+      "removed_ids": [
+        "maize_positive_pattern_15"
+      ],
+      "source_by_sign": {
+        "positive": 16,
+        "negative": 15
+      },
+      "kept_by_sign": {
+        "positive": 15,
+        "negative": 15
+      },
+      "rows": [
+        {
+          "motif_id": "maize_positive_pattern_0",
+          "catalogue_id": "Zm-P1",
+          "sign": "positive",
+          "n_seqlets": 2203,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_1",
+          "catalogue_id": "Zm-P2",
+          "sign": "positive",
+          "n_seqlets": 2001,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_2",
+          "catalogue_id": "Zm-P3",
+          "sign": "positive",
+          "n_seqlets": 821,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_3",
+          "catalogue_id": "Zm-P4",
+          "sign": "positive",
+          "n_seqlets": 688,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_4",
+          "catalogue_id": "Zm-P5",
+          "sign": "positive",
+          "n_seqlets": 665,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_5",
+          "catalogue_id": "Zm-P6",
+          "sign": "positive",
+          "n_seqlets": 525,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_6",
+          "catalogue_id": "Zm-P7",
+          "sign": "positive",
+          "n_seqlets": 496,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_7",
+          "catalogue_id": "Zm-P8",
+          "sign": "positive",
+          "n_seqlets": 475,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_8",
+          "catalogue_id": "Zm-P9",
+          "sign": "positive",
+          "n_seqlets": 420,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_9",
+          "catalogue_id": "Zm-P10",
+          "sign": "positive",
+          "n_seqlets": 409,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_10",
+          "catalogue_id": "Zm-P11",
+          "sign": "positive",
+          "n_seqlets": 359,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_11",
+          "catalogue_id": "Zm-P12",
+          "sign": "positive",
+          "n_seqlets": 313,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_12",
+          "catalogue_id": "Zm-P13",
+          "sign": "positive",
+          "n_seqlets": 305,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_13",
+          "catalogue_id": "Zm-P14",
+          "sign": "positive",
+          "n_seqlets": 236,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_14",
+          "catalogue_id": "Zm-P15",
+          "sign": "positive",
+          "n_seqlets": 218,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_positive_pattern_15",
+          "catalogue_id": "Zm-P16",
+          "sign": "positive",
+          "n_seqlets": 31,
+          "kept": false
+        },
+        {
+          "motif_id": "maize_negative_pattern_0",
+          "catalogue_id": "Zm-N1",
+          "sign": "negative",
+          "n_seqlets": 1425,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_1",
+          "catalogue_id": "Zm-N2",
+          "sign": "negative",
+          "n_seqlets": 883,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_2",
+          "catalogue_id": "Zm-N3",
+          "sign": "negative",
+          "n_seqlets": 883,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_3",
+          "catalogue_id": "Zm-N4",
+          "sign": "negative",
+          "n_seqlets": 570,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_4",
+          "catalogue_id": "Zm-N5",
+          "sign": "negative",
+          "n_seqlets": 191,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_5",
+          "catalogue_id": "Zm-N6",
+          "sign": "negative",
+          "n_seqlets": 177,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_6",
+          "catalogue_id": "Zm-N7",
+          "sign": "negative",
+          "n_seqlets": 171,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_7",
+          "catalogue_id": "Zm-N8",
+          "sign": "negative",
+          "n_seqlets": 153,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_8",
+          "catalogue_id": "Zm-N9",
+          "sign": "negative",
+          "n_seqlets": 152,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_9",
+          "catalogue_id": "Zm-N10",
+          "sign": "negative",
+          "n_seqlets": 136,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_10",
+          "catalogue_id": "Zm-N11",
+          "sign": "negative",
+          "n_seqlets": 122,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_11",
+          "catalogue_id": "Zm-N12",
+          "sign": "negative",
+          "n_seqlets": 86,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_12",
+          "catalogue_id": "Zm-N13",
+          "sign": "negative",
+          "n_seqlets": 78,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_13",
+          "catalogue_id": "Zm-N14",
+          "sign": "negative",
+          "n_seqlets": 69,
+          "kept": true
+        },
+        {
+          "motif_id": "maize_negative_pattern_14",
+          "catalogue_id": "Zm-N15",
+          "sign": "negative",
+          "n_seqlets": 66,
+          "kept": true
+        }
+      ],
+      "n_kept_supporting_seqlets": 15296,
+      "n_kept_anchor_instances": 15733,
+      "display_instances": {
+        "TSS": {
+          "positive": 4173,
+          "negative": 1933
+        },
+        "TES": {
+          "positive": 3147,
+          "negative": 2235
+        }
+      }
+    },
+    "wheat": {
+      "stage": "post_clustering",
+      "source_cluster_min_support": 30,
+      "reporting_min_support": 60,
+      "source_discovery_sha256": "61a6198edeced0aa9547c67c5c8bd39ce79038e3910cde638a31f24158f55260",
+      "source_h5_sha256": "d95f758bfe34bafc5e45aa4e3328d9ee8995bd6d63857da7adc77afe7dcc2253",
+      "filtered_h5_sha256": "b123199aa1dd32d3e89ce16306bba61cdcdc6642bca35e8696978ca129e5caf8",
+      "source_n_patterns": 53,
+      "kept_ids": [
+        "wheat_positive_pattern_0",
+        "wheat_positive_pattern_1",
+        "wheat_positive_pattern_2",
+        "wheat_positive_pattern_3",
+        "wheat_positive_pattern_4",
+        "wheat_positive_pattern_5",
+        "wheat_positive_pattern_6",
+        "wheat_positive_pattern_7",
+        "wheat_positive_pattern_8",
+        "wheat_positive_pattern_9",
+        "wheat_positive_pattern_10",
+        "wheat_positive_pattern_11",
+        "wheat_positive_pattern_12",
+        "wheat_positive_pattern_13",
+        "wheat_positive_pattern_14",
+        "wheat_positive_pattern_15",
+        "wheat_positive_pattern_16",
+        "wheat_positive_pattern_17",
+        "wheat_positive_pattern_18",
+        "wheat_positive_pattern_19",
+        "wheat_positive_pattern_20",
+        "wheat_positive_pattern_21",
+        "wheat_positive_pattern_22",
+        "wheat_negative_pattern_0",
+        "wheat_negative_pattern_1",
+        "wheat_negative_pattern_2",
+        "wheat_negative_pattern_3",
+        "wheat_negative_pattern_4",
+        "wheat_negative_pattern_5",
+        "wheat_negative_pattern_6",
+        "wheat_negative_pattern_7",
+        "wheat_negative_pattern_8",
+        "wheat_negative_pattern_9",
+        "wheat_negative_pattern_10",
+        "wheat_negative_pattern_11",
+        "wheat_negative_pattern_12",
+        "wheat_negative_pattern_13",
+        "wheat_negative_pattern_14",
+        "wheat_negative_pattern_15",
+        "wheat_negative_pattern_16",
+        "wheat_negative_pattern_17",
+        "wheat_negative_pattern_18",
+        "wheat_negative_pattern_19",
+        "wheat_negative_pattern_20",
+        "wheat_negative_pattern_21",
+        "wheat_negative_pattern_22",
+        "wheat_negative_pattern_23",
+        "wheat_negative_pattern_24",
+        "wheat_negative_pattern_25",
+        "wheat_negative_pattern_26",
+        "wheat_negative_pattern_27",
+        "wheat_negative_pattern_28"
+      ],
+      "removed_ids": [
+        "wheat_negative_pattern_29"
+      ],
+      "source_by_sign": {
+        "positive": 23,
+        "negative": 30
+      },
+      "kept_by_sign": {
+        "positive": 23,
+        "negative": 29
+      },
+      "rows": [
+        {
+          "motif_id": "wheat_positive_pattern_0",
+          "catalogue_id": "Ta-P1",
+          "sign": "positive",
+          "n_seqlets": 4820,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_1",
+          "catalogue_id": "Ta-P2",
+          "sign": "positive",
+          "n_seqlets": 4123,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_2",
+          "catalogue_id": "Ta-P3",
+          "sign": "positive",
+          "n_seqlets": 1743,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_3",
+          "catalogue_id": "Ta-P4",
+          "sign": "positive",
+          "n_seqlets": 1335,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_4",
+          "catalogue_id": "Ta-P5",
+          "sign": "positive",
+          "n_seqlets": 839,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_5",
+          "catalogue_id": "Ta-P6",
+          "sign": "positive",
+          "n_seqlets": 795,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_6",
+          "catalogue_id": "Ta-P7",
+          "sign": "positive",
+          "n_seqlets": 768,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_7",
+          "catalogue_id": "Ta-P8",
+          "sign": "positive",
+          "n_seqlets": 741,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_8",
+          "catalogue_id": "Ta-P9",
+          "sign": "positive",
+          "n_seqlets": 732,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_9",
+          "catalogue_id": "Ta-P10",
+          "sign": "positive",
+          "n_seqlets": 682,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_10",
+          "catalogue_id": "Ta-P11",
+          "sign": "positive",
+          "n_seqlets": 680,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_11",
+          "catalogue_id": "Ta-P12",
+          "sign": "positive",
+          "n_seqlets": 634,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_12",
+          "catalogue_id": "Ta-P13",
+          "sign": "positive",
+          "n_seqlets": 599,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_13",
+          "catalogue_id": "Ta-P14",
+          "sign": "positive",
+          "n_seqlets": 578,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_14",
+          "catalogue_id": "Ta-P15",
+          "sign": "positive",
+          "n_seqlets": 571,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_15",
+          "catalogue_id": "Ta-P16",
+          "sign": "positive",
+          "n_seqlets": 555,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_16",
+          "catalogue_id": "Ta-P17",
+          "sign": "positive",
+          "n_seqlets": 543,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_17",
+          "catalogue_id": "Ta-P18",
+          "sign": "positive",
+          "n_seqlets": 505,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_18",
+          "catalogue_id": "Ta-P19",
+          "sign": "positive",
+          "n_seqlets": 451,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_19",
+          "catalogue_id": "Ta-P20",
+          "sign": "positive",
+          "n_seqlets": 212,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_20",
+          "catalogue_id": "Ta-P21",
+          "sign": "positive",
+          "n_seqlets": 172,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_21",
+          "catalogue_id": "Ta-P22",
+          "sign": "positive",
+          "n_seqlets": 87,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_positive_pattern_22",
+          "catalogue_id": "Ta-P23",
+          "sign": "positive",
+          "n_seqlets": 71,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_0",
+          "catalogue_id": "Ta-N1",
+          "sign": "negative",
+          "n_seqlets": 1930,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_1",
+          "catalogue_id": "Ta-N2",
+          "sign": "negative",
+          "n_seqlets": 1898,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_2",
+          "catalogue_id": "Ta-N3",
+          "sign": "negative",
+          "n_seqlets": 843,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_3",
+          "catalogue_id": "Ta-N4",
+          "sign": "negative",
+          "n_seqlets": 810,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_4",
+          "catalogue_id": "Ta-N5",
+          "sign": "negative",
+          "n_seqlets": 692,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_5",
+          "catalogue_id": "Ta-N6",
+          "sign": "negative",
+          "n_seqlets": 581,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_6",
+          "catalogue_id": "Ta-N7",
+          "sign": "negative",
+          "n_seqlets": 535,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_7",
+          "catalogue_id": "Ta-N8",
+          "sign": "negative",
+          "n_seqlets": 514,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_8",
+          "catalogue_id": "Ta-N9",
+          "sign": "negative",
+          "n_seqlets": 441,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_9",
+          "catalogue_id": "Ta-N10",
+          "sign": "negative",
+          "n_seqlets": 418,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_10",
+          "catalogue_id": "Ta-N11",
+          "sign": "negative",
+          "n_seqlets": 408,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_11",
+          "catalogue_id": "Ta-N12",
+          "sign": "negative",
+          "n_seqlets": 405,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_12",
+          "catalogue_id": "Ta-N13",
+          "sign": "negative",
+          "n_seqlets": 359,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_13",
+          "catalogue_id": "Ta-N14",
+          "sign": "negative",
+          "n_seqlets": 357,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_14",
+          "catalogue_id": "Ta-N15",
+          "sign": "negative",
+          "n_seqlets": 350,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_15",
+          "catalogue_id": "Ta-N16",
+          "sign": "negative",
+          "n_seqlets": 308,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_16",
+          "catalogue_id": "Ta-N17",
+          "sign": "negative",
+          "n_seqlets": 292,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_17",
+          "catalogue_id": "Ta-N18",
+          "sign": "negative",
+          "n_seqlets": 278,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_18",
+          "catalogue_id": "Ta-N19",
+          "sign": "negative",
+          "n_seqlets": 275,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_19",
+          "catalogue_id": "Ta-N20",
+          "sign": "negative",
+          "n_seqlets": 274,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_20",
+          "catalogue_id": "Ta-N21",
+          "sign": "negative",
+          "n_seqlets": 263,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_21",
+          "catalogue_id": "Ta-N22",
+          "sign": "negative",
+          "n_seqlets": 256,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_22",
+          "catalogue_id": "Ta-N23",
+          "sign": "negative",
+          "n_seqlets": 225,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_23",
+          "catalogue_id": "Ta-N24",
+          "sign": "negative",
+          "n_seqlets": 199,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_24",
+          "catalogue_id": "Ta-N25",
+          "sign": "negative",
+          "n_seqlets": 177,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_25",
+          "catalogue_id": "Ta-N26",
+          "sign": "negative",
+          "n_seqlets": 168,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_26",
+          "catalogue_id": "Ta-N27",
+          "sign": "negative",
+          "n_seqlets": 132,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_27",
+          "catalogue_id": "Ta-N28",
+          "sign": "negative",
+          "n_seqlets": 69,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_28",
+          "catalogue_id": "Ta-N29",
+          "sign": "negative",
+          "n_seqlets": 60,
+          "kept": true
+        },
+        {
+          "motif_id": "wheat_negative_pattern_29",
+          "catalogue_id": "Ta-N30",
+          "sign": "negative",
+          "n_seqlets": 40,
+          "kept": false
+        }
+      ],
+      "n_kept_supporting_seqlets": 35753,
+      "n_kept_anchor_instances": 36921,
+      "display_instances": {
+        "TSS": {
+          "positive": 8702,
+          "negative": 3905
+        },
+        "TES": {
+          "positive": 8883,
+          "negative": 7422
+        }
+      }
+    }
+  },
+  "parent": "C:\\Users\\70896\\Documents\\Codex\\2026-10-27\\x20-5\\work\\groseq_deepcre_support60_20261125\\parent_completed_products",
+  "complete_species": [
+    "arabidopsis",
+    "maize",
+    "wheat"
+  ]
+}

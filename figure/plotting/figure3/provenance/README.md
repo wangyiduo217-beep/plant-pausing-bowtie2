@@ -1,0 +1,1 @@
+This is the original one-time author-workspace export script, retained for source audit. It validates completed source records and exports frozen plot inputs. It is not the portable reproduction entry and intentionally uses the original project layout. Use ../plot_figure3.py for repository-only reconstruction. No upstream scientific computation was run during export.

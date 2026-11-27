@@ -1,38 +1,697 @@
 {
-  "paths_relative_to": "repository root for repository_path; original project for source_project_relative",
-  "files": [
+  "schema": "figure3_v003_class_manuscript_publication_source_v1",
+  "paths_relative_to": "repository root",
+  "selected_DOCX_sha256": "a97a1a695d2ac0971c9733eb2f4f67f37ff0c02ffbf0cab93f1f21b0bc61f287",
+  "editorial_version": "editorial_class_v004",
+  "body_paragraphs": 53,
+  "selected_rendered_pages": 8,
+  "author_approval": "pending",
+  "final_journal_submission_acceptance": "not_claimed",
+  "copied_reference_files": [
     {
-      "source_project_relative": "outputs/GROseq_贡献与motif完整Methods_Results_20261122/GROseq_attribution_and_motif_Methods_Results.docx",
-      "repository_path": "figure/docs/figure3/GROseq_attribution_and_motif_Methods_Results.docx",
-      "bytes": 43727,
-      "sha256": "7ab2d7eafaf63280e3035384475758bb3d8f73fc5243ee47e2006adca1c9bffa",
-      "original_bytes_preserved": true
+      "repository_relative": "figure/docs/figure3/GROseq_DeepCRE_support60_TPJ_Methods_Results.docx",
+      "bytes": 48444,
+      "sha256": "a97a1a695d2ac0971c9733eb2f4f67f37ff0c02ffbf0cab93f1f21b0bc61f287"
     },
     {
-      "source_project_relative": "outputs/GROseq_贡献与motif完整Methods_Results_20261122/GROseq_attribution_and_motif_Methods_Results.txt",
-      "repository_path": "figure/docs/figure3/GROseq_attribution_and_motif_Methods_Results.txt",
-      "bytes": 16701,
-      "sha256": "2eb3f790ae8ff187679d41a5965cb1c75b04cf9733e7a147e191359f13c7b016",
-      "original_bytes_preserved": true
+      "repository_relative": "figure/docs/figure3/GROseq_DeepCRE_support60_TPJ_Methods_Results.txt",
+      "bytes": 32173,
+      "sha256": "9d8254e100f734ccfc7f3cb93f0ff7867a2f266d32d7ef1bd4087e6ea732f2f3"
     },
     {
-      "source_project_relative": "outputs/GROseq_贡献与motif完整Methods_Results_20261122/source/manuscript_content.json",
-      "repository_path": "figure/docs/figure3/source/manuscript_content.json",
-      "bytes": 17686,
-      "sha256": "efd79c8e205ee229a13daa4c8059f77b1bcd43d28ff838204af2a0789e157cdf",
-      "original_bytes_preserved": true
+      "repository_relative": "figure/docs/figure3/manuscript_paragraphs.json",
+      "bytes": 32395,
+      "sha256": "93e3e93a16111c099bcb8dce2c5f576360e2ab1991f782262f877c15811a522c"
     },
     {
-      "source_project_relative": "outputs/GROseq_贡献与motif完整Methods_Results_20261122/scripts/build_manuscript.py",
-      "repository_path": "figure/plotting/figure3/build_manuscript.py",
-      "bytes": 8710,
-      "sha256": "e466ccc2bbb6177d1aa671ebf82af78ab93f565896021ed291386aff682658ec",
-      "original_bytes_preserved": true
+      "repository_relative": "figure/docs/figure3/figure_legends.txt",
+      "bytes": 4090,
+      "sha256": "b63ea8dbe4b8b254b856cb75c034fdcfa21ecadd91213c74a78cfaa7932ab634"
+    },
+    {
+      "repository_relative": "figure/docs/figure3/verification/root_manuscript_visual_review.json",
+      "bytes": 1609,
+      "sha256": "b6501ede92b99fc3edbdb09d17ed6c41dc2e9385dd5a133b6a11834bd28cb480"
+    },
+    {
+      "repository_relative": "figure/docs/figure3/manuscript_layout.pdf",
+      "bytes": 192590,
+      "sha256": "a0576b5caf49e8d70824c30ac4f71381fb4fa0a2df7e07b0642a32ab38ee8f91"
+    },
+    {
+      "repository_relative": "figure/docs/figure3/manuscript_preview/page-1.png",
+      "bytes": 395040,
+      "sha256": "f11d8d7fb7a1eb828d16557bd0ba0c8c0da7e5c13671595600729a579c5eac32"
+    },
+    {
+      "repository_relative": "figure/docs/figure3/manuscript_preview/page-2.png",
+      "bytes": 422205,
+      "sha256": "43fb0ff93620b899eafd71d7f26994803f448776b05f9df9b49f07a843f3af17"
+    },
+    {
+      "repository_relative": "figure/docs/figure3/manuscript_preview/page-3.png",
+      "bytes": 422409,
+      "sha256": "197c32abfa8d5f179d9f74dadcd2e14e32187434af72d39e94e65ad967014a3e"
+    },
+    {
+      "repository_relative": "figure/docs/figure3/manuscript_preview/page-4.png",
+      "bytes": 415580,
+      "sha256": "509f42d6eac70f1ba3a7f89b46dfeba509b01b2c8added9d65401f50c5e815d0"
+    },
+    {
+      "repository_relative": "figure/docs/figure3/manuscript_preview/page-5.png",
+      "bytes": 433705,
+      "sha256": "b8abbe402a480070faf128adfaf492091946621b704b6aab93ef28737a5fceda"
+    },
+    {
+      "repository_relative": "figure/docs/figure3/manuscript_preview/page-6.png",
+      "bytes": 417689,
+      "sha256": "21f18dac9781bb74d652a0421f1d098c4a7faec774a4e036afca1f07d190fa66"
+    },
+    {
+      "repository_relative": "figure/docs/figure3/manuscript_preview/page-7.png",
+      "bytes": 401249,
+      "sha256": "16c3d9dcc12146a377efa5a9b5f3f14383c802946983c37853cc659103fda2ed"
+    },
+    {
+      "repository_relative": "figure/docs/figure3/manuscript_preview/page-8.png",
+      "bytes": 155411,
+      "sha256": "cdd291cc0fe4d5fe7a032e5c9a82007543b6fc9cb30f6e4964a57946532ddf91"
     }
   ],
-  "source_delivery_manifest_sha256": "c31350d85cbbe59950df8333647055ef5158ccd4807f5f28f605f75c9a3a8ae1",
-  "source_integration_change_record_sha256": "694cad7749df7bc06e95ef1fb06005b9fb0535e62aba9c4ee250484660363797",
-  "scientific_review_sha256": "4da969cee5fd18761dad7eda2e9a28dbe060d23bddf0da0b243c2872b136de11",
-  "visual_review_sha256": "3959705cc5a9ed986b04743171ce86ec22aa74aa04a95f81ff35bb50fac8b5a9",
-  "scientific_scope": "Six expanded attribution paragraphs plus inherited motif Methods; Results preserved verbatim. No scientific calculations were rerun."
+  "source_DOCX_parts": [
+    {
+      "name": "[Content_Types].xml",
+      "bytes": 1738,
+      "sha256": "66c84fb7a6aa3c4ead49f895e4a7044df1fb57de1ed76d09b2686e91f5bed5b4",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "_rels/.rels",
+      "bytes": 734,
+      "sha256": "a9ae57efe9186f07d48303bcac5d54c7e359bf3f503939c03ad2954e5c59a5c4",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "docProps/core.xml",
+      "bytes": 851,
+      "sha256": "4e53dedce943ced3b09cb12720f4245977ad1f6b4dfb562d056ead33f05011f5",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "docProps/app.xml",
+      "bytes": 1132,
+      "sha256": "be664981c3141cddfc59362beb287ebf20d0773660e2dd6faac5968a5930a081",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "word/document.xml",
+      "bytes": 39847,
+      "sha256": "c5ba1b2c423ba68c49cef6837c175c92e077918cb70c0d0461102d202f070377",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "word/_rels/document.xml.rels",
+      "bytes": 1227,
+      "sha256": "1e7f0eb144a98e199249314f61ff32a8de2a27e56d8e9ee6b524e1c6b235d377",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "word/styles.xml",
+      "bytes": 349711,
+      "sha256": "a68d273c9201d9dbe4043a2dfe1920c163088290b08bea2fc13337d82464b266",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "word/stylesWithEffects.xml",
+      "bytes": 438131,
+      "sha256": "463ae0928cf0d84775dbf8cf18d6c3029f6707c81bf590f6d6dd8757a5e93f15",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "word/settings.xml",
+      "bytes": 2535,
+      "sha256": "51a0d348fe85965c66e4748a03c3c0d055d78455514f03cb121c334af7d73689",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "word/webSettings.xml",
+      "bytes": 438,
+      "sha256": "349d36de7434d09f86987ff671d8814964a0588c1e630c06e562cda7e75e9f95",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "word/fontTable.xml",
+      "bytes": 2811,
+      "sha256": "79385fb7f60247507ecaffc292e9ebd52ea0657b8634f629ba6fccc54011d6bb",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "word/theme/theme1.xml",
+      "bytes": 10939,
+      "sha256": "e3a8ab7db9ca7afca56f5f2820a56e8b660016c647773555b060b0a02ac76941",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "customXml/item1.xml",
+      "bytes": 262,
+      "sha256": "a86086ffc5d8e83ebd6c71a55d1d2efaa31b137977f5f3a752366e1023612144",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "customXml/_rels/item1.xml.rels",
+      "bytes": 295,
+      "sha256": "1ca6c9a64edcebe24ee703a54403611b322d96da33371779e742d2d3f7ed7a6c",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "customXml/itemProps1.xml",
+      "bytes": 354,
+      "sha256": "c542307b13ec29a8b546217bb37936ab4822e044b265d2952985ec3d6afed24e",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "word/numbering.xml",
+      "bytes": 5513,
+      "sha256": "70976f19cbcd896e51890859fe6ecb3467a5a7ad0c040160fedc5a1993cb09ce",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    },
+    {
+      "name": "docProps/thumbnail.jpeg",
+      "bytes": 8324,
+      "sha256": "96367138dc44ce09bf2c8f0f8e49348a1478d2c5c0af69bbc2bbc38b63cdcead",
+      "date_time": [
+        2026,
+        11,
+        27,
+        10,
+        36,
+        22
+      ],
+      "compress_type": 8,
+      "comment_hex": "",
+      "extra_hex": "",
+      "create_system": 0,
+      "create_version": 20,
+      "extract_version": 20,
+      "internal_attr": 0,
+      "external_attr": 25165824,
+      "flag_bits": 0,
+      "volume": 0
+    }
+  ],
+  "generated_documentation_and_sources": [
+    {
+      "path": "figure/docs/figure3/calculation_protocol.md",
+      "sha256": "4a4896a3ae358b38f31d813e777047243521f19bb641585173fba0af165d30ab",
+      "bytes": 14466
+    },
+    {
+      "path": "figure/docs/figure3/figure_legends.txt",
+      "sha256": "b63ea8dbe4b8b254b856cb75c034fdcfa21ecadd91213c74a78cfaa7932ab634",
+      "bytes": 4090
+    },
+    {
+      "path": "figure/docs/figure3/GROseq_DeepCRE_support60_TPJ_Methods_Results.docx",
+      "sha256": "a97a1a695d2ac0971c9733eb2f4f67f37ff0c02ffbf0cab93f1f21b0bc61f287",
+      "bytes": 48444
+    },
+    {
+      "path": "figure/docs/figure3/GROseq_DeepCRE_support60_TPJ_Methods_Results.txt",
+      "sha256": "9d8254e100f734ccfc7f3cb93f0ff7867a2f266d32d7ef1bd4087e6ea732f2f3",
+      "bytes": 32173
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_layout.md",
+      "sha256": "cc0904642e2f6e341f90a705c9500da9ce51c34a5837206cacc4c6b874f24a49",
+      "bytes": 999
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_layout.pdf",
+      "sha256": "a0576b5caf49e8d70824c30ac4f71381fb4fa0a2df7e07b0642a32ab38ee8f91",
+      "bytes": 192590
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_paragraphs.json",
+      "sha256": "93e3e93a16111c099bcb8dce2c5f576360e2ab1991f782262f877c15811a522c",
+      "bytes": 32395
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_preview/page-1.png",
+      "sha256": "f11d8d7fb7a1eb828d16557bd0ba0c8c0da7e5c13671595600729a579c5eac32",
+      "bytes": 395040
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_preview/page-2.png",
+      "sha256": "43fb0ff93620b899eafd71d7f26994803f448776b05f9df9b49f07a843f3af17",
+      "bytes": 422205
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_preview/page-3.png",
+      "sha256": "197c32abfa8d5f179d9f74dadcd2e14e32187434af72d39e94e65ad967014a3e",
+      "bytes": 422409
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_preview/page-4.png",
+      "sha256": "509f42d6eac70f1ba3a7f89b46dfeba509b01b2c8added9d65401f50c5e815d0",
+      "bytes": 415580
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_preview/page-5.png",
+      "sha256": "b8abbe402a480070faf128adfaf492091946621b704b6aab93ef28737a5fceda",
+      "bytes": 433705
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_preview/page-6.png",
+      "sha256": "21f18dac9781bb74d652a0421f1d098c4a7faec774a4e036afca1f07d190fa66",
+      "bytes": 417689
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_preview/page-7.png",
+      "sha256": "16c3d9dcc12146a377efa5a9b5f3f14383c802946983c37853cc659103fda2ed",
+      "bytes": 401249
+    },
+    {
+      "path": "figure/docs/figure3/manuscript_preview/page-8.png",
+      "sha256": "cdd291cc0fe4d5fe7a032e5c9a82007543b6fc9cb30f6e4964a57946532ddf91",
+      "bytes": 155411
+    },
+    {
+      "path": "figure/docs/figure3/Methods_Results.md",
+      "sha256": "50da718864dfa6c43220c994fa2ca230cf700e98e5bb94f993779b6a29c09a08",
+      "bytes": 32240
+    },
+    {
+      "path": "figure/docs/figure3/README.md",
+      "sha256": "69b706589abb4ad2ea48f830c09c981e7d5de798887c1b37e36335003398249a",
+      "bytes": 4069
+    },
+    {
+      "path": "figure/docs/figure3/rebuild_manuscript.py",
+      "sha256": "368ba8bcfc67a304fc68b90c9ed5f42b324c4afad4312672301a3e818de65d4c",
+      "bytes": 3477
+    },
+    {
+      "path": "figure/docs/figure3/results_explanation_zh.txt",
+      "sha256": "2c954391d90eb21c7e6c0a1611815c8e4e92fe523fab0e2105c02ba9f8264e1c",
+      "bytes": 3248
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/[Content_Types].xml",
+      "sha256": "66c84fb7a6aa3c4ead49f895e4a7044df1fb57de1ed76d09b2686e91f5bed5b4",
+      "bytes": 1738
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/_rels/.rels",
+      "sha256": "a9ae57efe9186f07d48303bcac5d54c7e359bf3f503939c03ad2954e5c59a5c4",
+      "bytes": 734
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/customXml/_rels/item1.xml.rels",
+      "sha256": "1ca6c9a64edcebe24ee703a54403611b322d96da33371779e742d2d3f7ed7a6c",
+      "bytes": 295
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/customXml/item1.xml",
+      "sha256": "a86086ffc5d8e83ebd6c71a55d1d2efaa31b137977f5f3a752366e1023612144",
+      "bytes": 262
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/customXml/itemProps1.xml",
+      "sha256": "c542307b13ec29a8b546217bb37936ab4822e044b265d2952985ec3d6afed24e",
+      "bytes": 354
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/docProps/app.xml",
+      "sha256": "be664981c3141cddfc59362beb287ebf20d0773660e2dd6faac5968a5930a081",
+      "bytes": 1132
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/docProps/core.xml",
+      "sha256": "4e53dedce943ced3b09cb12720f4245977ad1f6b4dfb562d056ead33f05011f5",
+      "bytes": 851
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/docProps/thumbnail.jpeg",
+      "sha256": "96367138dc44ce09bf2c8f0f8e49348a1478d2c5c0af69bbc2bbc38b63cdcead",
+      "bytes": 8324
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/_rels/document.xml.rels",
+      "sha256": "1e7f0eb144a98e199249314f61ff32a8de2a27e56d8e9ee6b524e1c6b235d377",
+      "bytes": 1227
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/document.xml",
+      "sha256": "c5ba1b2c423ba68c49cef6837c175c92e077918cb70c0d0461102d202f070377",
+      "bytes": 39847
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/fontTable.xml",
+      "sha256": "79385fb7f60247507ecaffc292e9ebd52ea0657b8634f629ba6fccc54011d6bb",
+      "bytes": 2811
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/numbering.xml",
+      "sha256": "70976f19cbcd896e51890859fe6ecb3467a5a7ad0c040160fedc5a1993cb09ce",
+      "bytes": 5513
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/settings.xml",
+      "sha256": "51a0d348fe85965c66e4748a03c3c0d055d78455514f03cb121c334af7d73689",
+      "bytes": 2535
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/styles.xml",
+      "sha256": "a68d273c9201d9dbe4043a2dfe1920c163088290b08bea2fc13337d82464b266",
+      "bytes": 349711
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/stylesWithEffects.xml",
+      "sha256": "463ae0928cf0d84775dbf8cf18d6c3029f6707c81bf590f6d6dd8757a5e93f15",
+      "bytes": 438131
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/theme/theme1.xml",
+      "sha256": "e3a8ab7db9ca7afca56f5f2820a56e8b660016c647773555b060b0a02ac76941",
+      "bytes": 10939
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_parts/word/webSettings.xml",
+      "sha256": "349d36de7434d09f86987ff671d8814964a0588c1e630c06e562cda7e75e9f95",
+      "bytes": 438
+    },
+    {
+      "path": "figure/docs/figure3/source/docx_zip_manifest.json",
+      "sha256": "65c8fe9a2a93427a390ea74c799e21712f77f64f49b2f7550a8cb4ff30caf0cf",
+      "bytes": 9233
+    },
+    {
+      "path": "figure/docs/figure3/source/manuscript_revision.json",
+      "sha256": "fd595b2ccc39a1895c6505688bc3168b92e808f5883566045630ceefea91c5ac",
+      "bytes": 1489
+    },
+    {
+      "path": "figure/docs/figure3/verification/root_manuscript_visual_review.json",
+      "sha256": "b6501ede92b99fc3edbdb09d17ed6c41dc2e9385dd5a133b6a11834bd28cb480",
+      "bytes": 1609
+    }
+  ],
+  "root_visual_review": {
+    "path": "figure/docs/figure3/verification/root_manuscript_visual_review.json",
+    "sha256": "b6501ede92b99fc3edbdb09d17ed6c41dc2e9385dd5a133b6a11834bd28cb480",
+    "pages": 8,
+    "actual_full_page_images_viewed": true
+  },
+  "upstream_scientific_statistics_recomputed": false,
+  "new_derived_display_classification_and_aggregation": true,
+  "class_data_source_bindings": [
+    {
+      "path": "figure/data/figure3/sequence_classes/classification.json",
+      "sha256": "a4da9e22ef13a97947296dc65f383c32f6c45b4051531eec759da6ac8848f656",
+      "bytes": 2747104
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/class_position_counts_verification.json",
+      "sha256": "d2a8ee835afdaea446657be8b8a694ae7027da2f1aa057fa82e2c631fbaf4978",
+      "bytes": 8690
+    },
+    {
+      "path": "figure/data/figure3/sequence_classes/class_colours.json",
+      "sha256": "eab8fb84962bf383a8b7829b5dc41d4759278a795d26194ff8e3702a5bf65b72",
+      "bytes": 15727
+    }
+  ]
 }

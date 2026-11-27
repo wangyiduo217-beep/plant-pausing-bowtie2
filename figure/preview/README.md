@@ -35,15 +35,15 @@ The module exports all 14 panels separately.
 Panels a–c combine pooled Pearson r, micro AUROC and P85 micro Jaccard without
 normalization. Panels d–f show the three selected 100-kb genomic examples.
 
-## Figure 3 — Contributions, motif similarity and JASPAR alignments
+## Figure 3 — Support-60 contributions, motif profiles and JASPAR similarities
 
-[![Figure 3 page 1 including complete caption](figure3/page1_A4_preview.png)](figure3/GROseq_primary_integrated_two_pages_A4.pdf)
+[![Complete Figure 3 overview page 1](figure3/full_page_previews/overview/page-1.png)](figure3/TSS_TES_Arial_readability_two_pages_A4.pdf)
 
-[![Figure 3 page 2 including complete caption](figure3/page2_A4_preview.png)](figure3/GROseq_primary_integrated_two_pages_A4.pdf)
+[![Complete Figure 3 overview page 2](figure3/full_page_previews/overview/page-2.png)](figure3/TSS_TES_Arial_readability_two_pages_A4.pdf)
 
-[Selected two-page A4 PDF](figure3/GROseq_primary_integrated_two_pages_A4.pdf) · [Standalone artwork and full gallery](figure3/README.md) · [Drawing entry](../plotting/figure3/README.md) · [Frozen data](../data/figure3/README.md) · [Methods/Results](../docs/figure3/README.md)
+[Two-page overview PDF](figure3/TSS_TES_Arial_readability_two_pages_A4.pdf) · [Complete 149-page galleries and all five PDFs](figure3/README.md) · [Drawing entry](../plotting/figure3/README.md) · [Frozen data](../data/figure3/README.md) · [Methods/Results](../docs/figure3/README.md) · [Preserved v001](figure3/versions/v001/README.md)
 
-The primary >100/at-least-30 catalogue contains seven motifs and five C classes. Page 1 shows all 48 contribution curves, raw 50-bp motif instances, the frozen background tree and seven original logos. Page 2 shows all 22 significant JASPAR pairs with complete matrices and actual offsets/RCs. These are sequence similarities, not direct TF binding or function evidence. Both captions and the original page-specific panel letters are preserved.
+The catalogue contains 111 motifs, 73,869 supporting seqlets and 494 qualifying JASPAR query/reference pairs (25 matched queries; 117 distinct reference profiles). Overview page 1 shows contributions and signed raw 50-bp positional counts coloured by the top 12 sequence classes plus grey Other. Overview page 2 shows six representative pairs selected by species and contribution sign. The companion 16-page tree/logo and 124-page alignment books retain all profiles and qualifying pairs; a full-width positional sheet and six-page full 68-class atlas complete the 149 pages embedded in the linked galleries. Query/reference logos show sequence information in bits, not attribution. Database similarity does not establish binding or regulatory function.
 
 ## Figure S1 — Regional correlation and mean signal
 

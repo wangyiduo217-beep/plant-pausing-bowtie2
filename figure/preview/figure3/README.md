@@ -1,17 +1,17 @@
-# Figure 3: two-page integrated primary result
+# Figure 3
 
-[Selected two-page A4 PDF](GROseq_primary_integrated_two_pages_A4.pdf) · [Plotting entry](../../plotting/figure3/README.md) · [Frozen data](../../data/figure3/README.md) · [Methods/Results](../../docs/figure3/README.md)
+The current support-60 catalogue contains **111 motifs** and **494 significant JASPAR query–reference pairs**. Its positional display uses **68 descriptive sequence classes**, with the **top 12 plus grey Other** in the main view. The main two-page figure and complete appendices comprise **149 figure pages**.
 
-## Page 1: contributions, positions, tree and all seven motifs
+[View every complete page](complete_gallery.md) · [Plotting code](../../plotting/figure3/README.md) · [Frozen data and complete class tables](../../data/figure3/README.md) · [Methods and Results](../../docs/figure3/README.md)
 
-[![Figure 3 page 1, full A4 including caption](page1_A4_preview.png)](GROseq_primary_integrated_two_pages_A4.pdf)
+| PDF | Pages |
+|---|---:|
+| [Two-page main overview](TSS_TES_Arial_readability_two_pages_A4.pdf) | 2 |
+| [All 111 motifs and the saved tree](TSS_TES_full_tree_and_all_logos_Arial_A4.pdf) | 16 |
+| [All 494 qualifying JASPAR pairs](GROseq_JASPAR_all_significant_pairs.pdf) | 124 |
+| [Full-width position display: 12 classes plus Other](motif_sequence_class_positions_A4.pdf) | 1 |
+| [All 68 sequence classes separately](all68_sequence_class_positions_A4.pdf) | 6 |
 
-[183 x 170 mm vector PDF](GROseq_primary_integrated_page1_artwork_183x170mm.pdf) · [Editable SVG](GROseq_primary_integrated_page1_artwork_183x170mm.svg) · [300-dpi PNG](GROseq_primary_integrated_page1_artwork_183x170mm.png) · [Caption](../../plotting/figure3/page1_figure_caption.txt)
+Colours identify descriptive motif sequence classes. Bar heights count eligible initial-seqlet-centre–gene-anchor instances; the negative half mirrors the counts associated with negative model contribution. Other combines 56 distinct classes for display, without removing their counts. Sequence similarity does not establish TF identity, binding or function.
 
-## Page 2: all 22 complete JASPAR alignments
-
-[![Figure 3 page 2, full A4 including caption](page2_A4_preview.png)](GROseq_primary_integrated_two_pages_A4.pdf)
-
-[183 x 170 mm vector PDF](GROseq_primary_integrated_page2_artwork_183x170mm.pdf) · [Editable SVG](GROseq_primary_integrated_page2_artwork_183x170mm.svg) · [300-dpi PNG](GROseq_primary_integrated_page2_artwork_183x170mm.png) · [Caption](../../plotting/figure3/page2_figure_caption.txt)
-
-The PDF bytes, page-specific panel letters (page 1 a-e, page 2 a-c), original review footer and scientific values are preserved exactly from the selected file. The repository assigns this complete two-page result to Figure 3. The former 183 x 190 mm version remains in Git history and the research archive, not as a second current entry.
+Earlier versions remain available: [published seven-motif v001](versions/v001/README.md) and [unpublished 111-motif two-colour v002](versions/v002/README.md). Their original files and scientific interpretation are preserved.

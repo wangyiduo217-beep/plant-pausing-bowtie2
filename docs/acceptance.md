@@ -43,7 +43,7 @@ Require exit code zero and `"passed": true` in `reproducibility/acceptance/summa
 | --- | --- | --- |
 | Figure 1 | Model/workflow, tracks, correlations and ROC/PR | `figure/plotting/figure1/` |
 | Figure 2 | Cross-species radar metrics and tracks | `figure/plotting/figure2/` |
-| Figure 3 | Contributions, motif tree and all JASPAR alignments; two A4 pages | `figure/plotting/figure3/` |
+| Figure 3 | Support-60: 111 motifs/494 JASPAR pairs; A4 PDFs 2/16/124/1/6 pages | `figure/plotting/figure3/` |
 | Figure S1 | Regional signal and correlations | `figure/plotting/figureS1/` |
 | Figure S2 | CPM decile correlations, grouped strands | `figure/plotting/figureS2/` |
 
@@ -76,9 +76,9 @@ The default selects Figure 1, Figure 2, Figure 3, Figure S1 and Figure S2. To re
 python figure/plotting/reproduce_all.py --figures figure3 --font-dir /absolute/path/to/Arial
 ```
 
-`--figures` accepts one or more figure directory names. The report records only requested figures as reproduced. Figure 3 reads 70 saved arrays, 420 count records, seven motif PPMs, the frozen tree and 22 full JASPAR alignments. It outputs the selected two-page A4 result and two 183 x 170 mm vector artwork pages. It does not rerun attribution, motif discovery, class assignment, database matching or gene-level statistics. See the [Figure 3 module](../figure/plotting/figure3/README.md) and [Methods/Results package](../figure/docs/figure3/README.md).
+`--figures` accepts one or more figure directory names. The report records only requested figures as reproduced. Figure 3 reads the frozen 48 contribution curves, signed 50-bp count vectors and member tables, 111 PPMs, saved linkage and all 494 qualifying JASPAR alignments. It outputs A4 PDFs with 2, 16, 124, 1 and 6 pages, with complete canonical previews produced during the same-renderer verification step. It does not rerun attribution, motif discovery, class assignment, database matching or gene-level statistics. See the [Figure 3 module](../figure/plotting/figure3/README.md) and [Methods/Results package](../figure/docs/figure3/README.md).
 
-Figure 1 first redraws its numerical source tracks/scatters, then passes the generated source PDF to the assembler. Original vector assets remain authoritative for workflow/model panels; ROC/PR uses saved vertices. The runner also produces Figure 2 and its components, Figure 3, Figure S1, and Figure S2 and its components when selected. Figure 2's rendered values are checked against input summaries. Builders perform their numerical/layout checks. The final check requires nonempty PDFs with extractable embedded Arial text and figure-specific page counts/dimensions: two A4 pages plus both 183 x 170 mm artworks for Figure 3, and single A4 pages for the other four selected reference layouts. Structural checks do not replace visual review or claim pixel equivalence.
+Figure 1 first redraws its numerical source tracks/scatters, then passes the generated source PDF to the assembler. Original vector assets remain authoritative for workflow/model panels; ROC/PR uses saved vertices. The runner also produces Figure 2 and its components, Figure 3, Figure S1, and Figure S2 and its components when selected. Figure 2's rendered values are checked against input summaries. Builders perform their numerical/layout checks. The final check requires nonempty PDFs with extractable embedded Arial text and figure-specific page counts/dimensions: A4 PDFs containing 2/16/124/1/6 pages for Figure 3, and single A4 pages for the other four selected reference layouts. Structural checks do not replace visual review or claim pixel equivalence.
 
 Raw-input HiLearn ROC/PR recalculation remains available under `figure/plotting/figure1/roc_pr/plot_publication_roc_pr.py`, with additional HiLearn dependencies described there. It is a separate analysis and is not automatically run.
 
@@ -102,7 +102,7 @@ The combined summary embeds the figure report only after all steps succeed. Mode
 | Predictions and per-species checks | `model/results/pretrained_example/` |
 | Figure 1 and regenerated source panels | `figure/results/figure1/` |
 | Figure 2 and components | `figure/results/figure2/` |
-| Figure 3 two-page A4 and artwork pages | `figure/results/figure3/` |
+| Figure 3 overview, complete appendices and all 149 page previews | `figure/results/figure3/` |
 | Figure S1 and components | `figure/results/figureS1/` |
 | Figure S2 and components | `figure/results/figureS2/` |
 | Standalone figure logs/summary | `figure/results/reproduction_validation/` |
@@ -112,3 +112,8 @@ The combined summary embeds the figure report only after all steps succeed. Mode
 The figure runner accepts `--output-dir` and `--report-dir`. The model checker accepts `--output-dir` for its acceptance logs.
 
 The [v0.4.0 release](https://github.com/wangyiduo217-beep/plant-pausing-bowtie2/releases/tag/groplant-v0.4.0-20261112) and [v0.3.3 release](https://github.com/wangyiduo217-beep/plant-pausing-bowtie2/releases/tag/groplant-v0.3.3-20261112) preserve historical installation/download/inference evidence for their exact revisions. They do not certify this later figure runner or its separate plotting environment. Current-run logs establish which checks actually ran on the current source. The Figure 3 addition preserves the previous four modules and records Figure 3 reproduction separately; it does not imply a new run of all historical model checks.
+
+
+### Current Figure 3 update
+
+The current release preserves the earlier seven-motif Figure 3 under explicit `versions/v001/` snapshots. The current drawing entry uses the selected support-60 catalogue (111 motifs/494 significant pairs). The Figure 3-only batch validates the current input identities and all 149 PDF pages, with separate numerical, font/layout and pixel-comparison receipts. This plotting update does not rerun other figures, download models, start server work or replace their prior validation claims. The 68 descriptive sequence classes use top 12 plus Other in the main display and a complete six-page atlas. The main overview, full appendices and updated editable Methods/Results manuscript are linked from the Figure 3 preview/docs indexes.

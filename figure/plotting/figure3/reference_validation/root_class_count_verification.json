@@ -1,0 +1,40 @@
+{
+  "checks": {
+    "counts": true,
+    "class_ids": true,
+    "species": true,
+    "signs": true,
+    "concatenated_bin_starts": true
+  },
+  "axis_key_mapping": {
+    "counts": "counts",
+    "class_ids": "class_ids",
+    "species": "species",
+    "signs": "contribution_signs",
+    "concatenated_bin_starts": "bin_starts"
+  },
+  "shape": [
+    68,
+    3,
+    2,
+    60
+  ],
+  "total": 60328,
+  "top12": 33230,
+  "Other": 27098,
+  "top12_ids": [
+    "SC24",
+    "SC13",
+    "SC27",
+    "SC01",
+    "SC02",
+    "SC03",
+    "SC48",
+    "SC36",
+    "SC05",
+    "SC54",
+    "SC07",
+    "SC25"
+  ],
+  "counts_array_sha256": "64d195c41ea3afa56b21256acb1c585c872bf737a76dd1ff7807c9290976fc62"
+}

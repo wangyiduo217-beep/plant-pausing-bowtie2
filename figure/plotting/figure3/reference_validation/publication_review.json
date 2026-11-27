@@ -1,94 +1,40 @@
 {
-  "schema": "figure3_integrated_publication_review_v1",
+  "schema": "figure3_v003_final_root_publication_review",
   "passed": true,
-  "base_commit": "f7941de3014e6cdf1491d48531344e1cd2d935b1",
-  "publication_state": "Verified locally; remote publication is recorded separately after push/readback.",
-  "paths_relative_to": "repository root",
-  "selected_reference": "figure/preview/figure3/GROseq_primary_integrated_two_pages_A4.pdf",
-  "selected_pdf_sha256": "08dc45c40b91b763c39c2b521f9b5685dde2d8c991a3c3a1e528b0494c74e202",
-  "entrypoint": "figure/plotting/figure3/plot_figure3.py",
-  "batch_entrypoint": "figure/plotting/reproduce_all.py",
-  "batch": {
-    "launched_from_outside_repository": true,
-    "figures": [
-      "figure3"
-    ],
-    "steps": [
-      {
-        "name": "figure_environment",
-        "passed": true
-      },
-      {
-        "name": "figure_dependency_consistency",
-        "passed": true
-      },
-      {
-        "name": "selected_input_identities",
-        "passed": true
-      },
-      {
-        "name": "figure3_two_page_integrated",
-        "passed": true
-      },
-      {
-        "name": "figure3_PDF_structure",
-        "passed": true
-      }
-    ],
-    "python": "3.12.14",
-    "packages": {
-      "numpy": "2.5.4",
-      "matplotlib": "3.11.2",
-      "Pillow": "13.0.0",
-      "pypdf": "6.21.4",
-      "reportlab": "4.4.9"
-    }
-  },
-  "exact_numeric_and_text_mapping": true,
+  "checked_utc": "2026-11-27T02:52:41.018062+00:00",
+  "base_commit": "64ede5ef308b2cc364d1c99a674e7b636052f4ad",
+  "all_149_pages_pixel_identical": true,
+  "pdf_page_counts": [
+    2,
+    16,
+    124,
+    1,
+    6
+  ],
+  "dpi": 160,
+  "numeric_classes": 68,
+  "independent_class_bin_cells": 24480,
+  "top12_instances": 33230,
+  "Other_instances": 27098,
   "raw_curves": 48,
-  "raw_bar_rows": 420,
-  "motifs": 7,
-  "tree_leaves": 7,
-  "JASPAR_pairs": 22,
-  "unique_reference_profiles": 14,
-  "PDF_pages_pixel_identical": 4,
-  "PDF_comparison_dpi": 180,
-  "PNG_300dpi_pixel_identical": 2,
-  "Methods_Results_docx_txt_source_and_builder_byte_preserved": true,
-  "document_rebuild": {
-    "passed": true,
-    "launched_from_outside_repository": true,
-    "all_docx_zip_payloads_identical": true,
-    "archive_entries_checked": 17,
-    "docx_zip_timestamps_may_differ": true,
-    "plain_text_byte_identical": true,
-    "reference_source_scientific_and_visual_reviews_reused": true,
-    "no_new_document_content_or_layout_change": true
+  "motifs": 111,
+  "supporting_seqlets": 73869,
+  "significant_pairs": 494,
+  "DOCX_byte_identical": true,
+  "DOCX_payloads": 17,
+  "manuscript_paragraphs": 53,
+  "manuscript_pages_visually_checked": 8,
+  "historical_v001_original_files": 42,
+  "original_v002_preserved": true,
+  "model_and_other_four_figures_unchanged": true,
+  "new_display_derivation": "Descriptive PPM grouping and class count aggregation only",
+  "no_new_attribution_extraction_TFMoDISco_motif_discovery_or_Tomtom": true,
+  "source_evidence_sha256": {
+    "summary.json": "f9488d128cea467efa5119e9c3a1ba91e613c6b1acdfcf99cf15ccc7fba4dbe1",
+    "reproduction_validation.json": "777cbddfaca1231ebe944792851224dc5969d5afae6eec408e210ebfffc03ebd",
+    "manuscript_rebuild_validation.json": "cc1c835269cf44e7fc744cbf38e3d17e7e1a417cda4973e8d6c2b65d317d494a",
+    "independent_release_review_class_v003.json": "998323494b1fba0e1ec924ec91b83f16b7f51196691fc7c053dbc29a3320019a",
+    "final_visual_review.json": "477a381c95264da7b9764cea96eb039227a940736c56a5ad87bfcce5c4733b79"
   },
-  "protected_paths_unchanged": [
-    "model",
-    "figure/data/figure1",
-    "figure/data/figure2",
-    "figure/data/figureS1",
-    "figure/data/figureS2",
-    "figure/data/regional",
-    "figure/plotting/figure1",
-    "figure/plotting/figure2",
-    "figure/plotting/figureS1",
-    "figure/plotting/figureS2",
-    "figure/preview/figure1",
-    "figure/preview/figure2",
-    "figure/preview/figureS1",
-    "figure/preview/figureS2"
-  ],
-  "scientific_computations_rerun": false,
-  "server_or_running_task_operations": false,
-  "evidence": [
-    "figure/plotting/figure3/reference_validation/reproduction_validation.json",
-    "figure/plotting/figure3/reference_validation/visual_review.json",
-    "figure/docs/figure3/verification/scientific_review_summary.json",
-    "figure/docs/figure3/verification/document_visual_review_summary.json"
-  ],
-  "README_local_links_checked": 161,
-  "private_machine_paths_absent_in_public_text_files": 30
+  "scopes": "Actual complete repository-only Figure3 batch; all figures other than Figure3 were preserved, not rerun. Author review/final TPJ width pending. Remote publication is a separate subsequent receipt."
 }

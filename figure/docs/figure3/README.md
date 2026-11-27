@@ -1,19 +1,39 @@
-# Figure 3 Methods and Results
+# Figure 3 — Methods, Results and reproducibility notes
 
-[Editable DOCX](GROseq_attribution_and_motif_Methods_Results.docx) · [UTF-8 plain text](GROseq_attribution_and_motif_Methods_Results.txt) · [Complete source JSON](source/manuscript_content.json) · [Source identity mapping](source_manifest.json)
+This selected version contains **111 motifs** (53 positive and 58 negative), **73,869 supporting seqlets**, and **494 significant JASPAR pairs** from 25 queries. For positional display, its motifs form **68 descriptive sequence-similarity classes**. The main stacks show the 12 most frequent classes individually and combine the remaining 56 as **Other**, a display aggregate. Class colours are shared across species; positive and negative instances extend above and below zero.
 
-The complete manuscript methods cover gene/anchor selection, genomic orientation, 1024-bp model context and central-128-bp attribution, DeepLIFT Rescale with 25 dinucleotide references/strict FP32, reference-weighted hypothetical and actual contributions, the all-valid-gene n(x) denominator, seqlets, support filtering, long-PCC sequence classes, raw positional counts and JASPAR comparison. The Results text is preserved from the reviewed motif manuscript. No scientific computation is performed by document building.
+[Current figures and all 149 complete figure pages](../../preview/figure3/README.md) · [Frozen data and derivation](../../data/figure3/README.md) · [Plotting entry](../../plotting/figure3/README.md)
 
-The original reviewed DOCX/TXT and source JSON are preserved byte-for-byte. The five-page Letter layout uses 1-inch margins, black Times New Roman 11 pt body, 1.10 line spacing and italic Latin names; Results and References each begin on a new page. Both the scientific and full five-page visual review passed; [science summary](verification/scientific_review_summary.json) and [visual summary](verification/document_visual_review_summary.json) retain the original evidence hashes. Internal Word/QA PDF/PNG files are not duplicated here.
+| Material | File |
+|---|---|
+| Editable English Methods and Results | [Word DOCX](GROseq_DeepCRE_support60_TPJ_Methods_Results.docx) |
+| Plain-text English manuscript | [TXT](GROseq_DeepCRE_support60_TPJ_Methods_Results.txt) |
+| Browser-readable manuscript | [Methods and Results](Methods_Results.md) |
+| Exact 53-paragraph text source | [JSON](manuscript_paragraphs.json) |
+| All eight formatted manuscript pages | [Complete gallery](manuscript_layout.md) · [PDF](manuscript_layout.pdf) |
+| Chinese explanation | [TXT](results_explanation_zh.txt) |
+| Figure legends, including both positional appendices | [TXT](figure_legends.txt) |
+| Purposes, principles, parameters, formats and scope | [Calculation protocol](calculation_protocol.md) |
+| Exact DOCX XML/asset source and identities | [Source parts](source/docx_zip_manifest.json) |
+| Limited changes from the preceding manuscript | [Revision record](source/manuscript_revision.json) |
+| Publication identities and actual eight-page layout review | [Manifest](source_manifest.json) |
 
-## Rebuild the document from any directory
+The Word/TXT are unchanged bytes from `editorial_class_v004`. Its 53 paragraphs comprise the prior 52-paragraph manuscript plus one independent class-method paragraph; only the positional Methods and Results paragraphs were updated, and the other 50 source paragraph XML nodes were retained. The selected DOCX was actually rendered as eight pages and every page was viewed. Original q values, references, attribution methods, retained motif identities and supporting seqlets remain unchanged. This revision did compute descriptive display classes and class-specific positional counts; it did not rerun the upstream model, attribution, candidate extraction, motif-discovery clustering or Tomtom search.
 
-Install `figure/plotting/figure3/requirements-documents.txt`, then run:
+## Rebuild the editable document
+
+From the repository root, or using an absolute script path from another working directory:
 
 ```sh
-python /path/to/repository/figure/plotting/figure3/build_manuscript.py --input /path/to/repository/figure/docs/figure3/source/manuscript_content.json --output /path/to/results/manuscript --results-new-page --references-new-page --line-spacing 1.10
+python figure/docs/figure3/rebuild_manuscript.py --output-dir figure/results/figure3/manuscript
 ```
 
-The builder emits editable DOCX/TXT and its content/format checks. It does not need Word or LibreOffice to create these files. The main figure batch entry redraws the figures only; document generation is an explicit separate entry. Regenerated ZIP metadata may change DOCX file bytes; compare its paragraph and XML content with the reviewed reference, then render again if scientific text or layout settings change.
+This Python-standard-library entry reassembles the selected DOCX from its 17 exact SHA-bound ZIP payloads and regenerates TXT from its 53-paragraph source. It verifies every rebuilt payload against the selected reference. ZIP metadata/compression can vary between Python versions; unchanged XML/style/asset payloads and paragraph text are the document-reproduction criterion. It writes new outputs and never overwrites references.
 
-The Figure 3 background tree is separately defined in the [plotting guide](../../plotting/figure3/README.md): frozen Smith-Waterman/ALLR distance-profile rows -> Euclidean distances -> average linkage. The five C colors are independently assigned long-PCC classes, not a cut of that tree. Document integration does not change either rule or the selected two-page Figure 3.
+The document rebuild itself performs no numerical analysis. The [plotting entry](../../plotting/figure3/README.md) independently reproduces the selected figures from the frozen arrays, PPMs, alignment rows, class assignment and colour tables.
+
+## Review and publication state
+
+English prose, figure legends and the AI-use disclosure remain editable author-review drafts. Author scientific approval, full-manuscript integration and final journal production-width acceptance are separate from numerical and all-page layout checks. Submission or acceptance by The Plant Journal is not asserted.
+
+Historical Windows/server paths and actual execution logs remain in the author's frozen local result archive. Public inputs and commands use repository-relative locations or explicit output parameters; no credentials, SSH arguments, monitoring instructions or live-job controls are needed for drawing or document reproduction.
